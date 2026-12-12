@@ -1,0 +1,5 @@
+originais/
+*.pdf
+packs/
+node_modules/
+__pycache__/

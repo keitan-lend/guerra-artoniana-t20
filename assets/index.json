@@ -1,0 +1,1106 @@
+[
+ {
+  "cap": "geral",
+  "kind": "tokens",
+  "file": "aventura-geral/tokens/p007-01.webp",
+  "page": 7,
+  "w": 400,
+  "h": 400
+ },
+ {
+  "cap": "geral",
+  "kind": "tokens",
+  "file": "aventura-geral/tokens/p008-02.webp",
+  "page": 8,
+  "w": 387,
+  "h": 387
+ },
+ {
+  "cap": "geral",
+  "kind": "tokens",
+  "file": "aventura-geral/tokens/p010-03.webp",
+  "page": 10,
+  "w": 400,
+  "h": 400
+ },
+ {
+  "cap": "geral",
+  "kind": "handouts",
+  "file": "aventura-geral/handouts/p011-04.webp",
+  "page": 11,
+  "w": 458,
+  "h": 916
+ },
+ {
+  "cap": "geral",
+  "kind": "handouts",
+  "file": "aventura-geral/handouts/p016-05.webp",
+  "page": 16,
+  "w": 237,
+  "h": 237
+ },
+ {
+  "cap": "geral",
+  "kind": "handouts",
+  "file": "aventura-geral/handouts/p016-06.webp",
+  "page": 16,
+  "w": 237,
+  "h": 237
+ },
+ {
+  "cap": "geral",
+  "kind": "handouts",
+  "file": "aventura-geral/handouts/p017-07.webp",
+  "page": 17,
+  "w": 237,
+  "h": 237
+ },
+ {
+  "cap": "01",
+  "kind": "handouts",
+  "file": "aventura-01/handouts/p022-01.webp",
+  "page": 22,
+  "w": 1213,
+  "h": 797
+ },
+ {
+  "cap": "01",
+  "kind": "tokens",
+  "file": "aventura-01/tokens/p024-02.webp",
+  "page": 24,
+  "w": 400,
+  "h": 400
+ },
+ {
+  "cap": "01",
+  "kind": "tokens",
+  "file": "aventura-01/tokens/p026-03.webp",
+  "page": 26,
+  "w": 400,
+  "h": 400
+ },
+ {
+  "cap": "01",
+  "kind": "tokens",
+  "file": "aventura-01/tokens/p028-04.webp",
+  "page": 28,
+  "w": 400,
+  "h": 400
+ },
+ {
+  "cap": "01",
+  "kind": "handouts",
+  "file": "aventura-01/handouts/p031-05.webp",
+  "page": 31,
+  "w": 1213,
+  "h": 891
+ },
+ {
+  "cap": "01",
+  "kind": "tokens",
+  "file": "aventura-01/tokens/p032-06.webp",
+  "page": 32,
+  "w": 400,
+  "h": 400
+ },
+ {
+  "cap": "01",
+  "kind": "tokens",
+  "file": "aventura-01/tokens/p033-07.webp",
+  "page": 33,
+  "w": 400,
+  "h": 400
+ },
+ {
+  "cap": "01",
+  "kind": "tokens",
+  "file": "aventura-01/tokens/p035-08.webp",
+  "page": 35,
+  "w": 400,
+  "h": 400
+ },
+ {
+  "cap": "01",
+  "kind": "tokens",
+  "file": "aventura-01/tokens/p035-09.webp",
+  "page": 35,
+  "w": 400,
+  "h": 400
+ },
+ {
+  "cap": "02",
+  "kind": "handouts",
+  "file": "aventura-02/handouts/p036-01.webp",
+  "page": 36,
+  "w": 1213,
+  "h": 853
+ },
+ {
+  "cap": "02",
+  "kind": "handouts",
+  "file": "aventura-02/handouts/p039-02.webp",
+  "page": 39,
+  "w": 548,
+  "h": 557
+ },
+ {
+  "cap": "02",
+  "kind": "tokens",
+  "file": "aventura-02/tokens/p039-03.webp",
+  "page": 39,
+  "w": 400,
+  "h": 400
+ },
+ {
+  "cap": "02",
+  "kind": "handouts",
+  "file": "aventura-02/handouts/p045-04.webp",
+  "page": 45,
+  "w": 901,
+  "h": 1099
+ },
+ {
+  "cap": "02",
+  "kind": "tokens",
+  "file": "aventura-02/tokens/p045-05.webp",
+  "page": 45,
+  "w": 400,
+  "h": 400
+ },
+ {
+  "cap": "02",
+  "kind": "handouts",
+  "file": "aventura-02/handouts/p047-06.webp",
+  "page": 47,
+  "w": 1216,
+  "h": 801
+ },
+ {
+  "cap": "03",
+  "kind": "handouts",
+  "file": "aventura-03/handouts/p048-01.webp",
+  "page": 48,
+  "w": 1216,
+  "h": 797
+ },
+ {
+  "cap": "03",
+  "kind": "handouts",
+  "file": "aventura-03/handouts/p051-02.webp",
+  "page": 51,
+  "w": 495,
+  "h": 537
+ },
+ {
+  "cap": "03",
+  "kind": "tokens",
+  "file": "aventura-03/tokens/p051-03.webp",
+  "page": 51,
+  "w": 400,
+  "h": 400
+ },
+ {
+  "cap": "03",
+  "kind": "tokens",
+  "file": "aventura-03/tokens/p052-04.webp",
+  "page": 52,
+  "w": 400,
+  "h": 400
+ },
+ {
+  "cap": "03",
+  "kind": "tokens",
+  "file": "aventura-03/tokens/p053-05.webp",
+  "page": 53,
+  "w": 400,
+  "h": 400
+ },
+ {
+  "cap": "03",
+  "kind": "tokens",
+  "file": "aventura-03/tokens/p054-06.webp",
+  "page": 54,
+  "w": 400,
+  "h": 400
+ },
+ {
+  "cap": "03",
+  "kind": "tokens",
+  "file": "aventura-03/tokens/p056-07.webp",
+  "page": 56,
+  "w": 400,
+  "h": 400
+ },
+ {
+  "cap": "03",
+  "kind": "handouts",
+  "file": "aventura-03/handouts/p059-08.webp",
+  "page": 59,
+  "w": 479,
+  "h": 479
+ },
+ {
+  "cap": "03",
+  "kind": "tokens",
+  "file": "aventura-03/tokens/p059-09.webp",
+  "page": 59,
+  "w": 400,
+  "h": 400
+ },
+ {
+  "cap": "03",
+  "kind": "handouts",
+  "file": "aventura-03/handouts/p059-10.webp",
+  "page": 59,
+  "w": 393,
+  "h": 452
+ },
+ {
+  "cap": "03",
+  "kind": "tokens",
+  "file": "aventura-03/tokens/p059-11.webp",
+  "page": 59,
+  "w": 400,
+  "h": 400
+ },
+ {
+  "cap": "03",
+  "kind": "tokens",
+  "file": "aventura-03/tokens/p060-12.webp",
+  "page": 60,
+  "w": 400,
+  "h": 400
+ },
+ {
+  "cap": "03",
+  "kind": "tokens",
+  "file": "aventura-03/tokens/p061-13.webp",
+  "page": 61,
+  "w": 400,
+  "h": 400
+ },
+ {
+  "cap": "04",
+  "kind": "handouts",
+  "file": "aventura-04/handouts/p062-01.webp",
+  "page": 62,
+  "w": 1213,
+  "h": 798
+ },
+ {
+  "cap": "04",
+  "kind": "handouts",
+  "file": "aventura-04/handouts/p069-02.webp",
+  "page": 69,
+  "w": 1213,
+  "h": 889
+ },
+ {
+  "cap": "04",
+  "kind": "tokens",
+  "file": "aventura-04/tokens/p075-03.webp",
+  "page": 75,
+  "w": 400,
+  "h": 400
+ },
+ {
+  "cap": "05",
+  "kind": "handouts",
+  "file": "aventura-05/handouts/p076-01.webp",
+  "page": 76,
+  "w": 1213,
+  "h": 797
+ },
+ {
+  "cap": "05",
+  "kind": "handouts",
+  "file": "aventura-05/handouts/p078-02.webp",
+  "page": 78,
+  "w": 500,
+  "h": 930
+ },
+ {
+  "cap": "05",
+  "kind": "tokens",
+  "file": "aventura-05/tokens/p078-03.webp",
+  "page": 78,
+  "w": 400,
+  "h": 400
+ },
+ {
+  "cap": "05",
+  "kind": "tokens",
+  "file": "aventura-05/tokens/p082-04.webp",
+  "page": 82,
+  "w": 387,
+  "h": 387
+ },
+ {
+  "cap": "05",
+  "kind": "tokens",
+  "file": "aventura-05/tokens/p085-05.webp",
+  "page": 85,
+  "w": 400,
+  "h": 400
+ },
+ {
+  "cap": "05",
+  "kind": "tokens",
+  "file": "aventura-05/tokens/p088-06.webp",
+  "page": 88,
+  "w": 400,
+  "h": 400
+ },
+ {
+  "cap": "05",
+  "kind": "tokens",
+  "file": "aventura-05/tokens/p088-07.webp",
+  "page": 88,
+  "w": 400,
+  "h": 400
+ },
+ {
+  "cap": "05",
+  "kind": "handouts",
+  "file": "aventura-05/handouts/p089-08.webp",
+  "page": 89,
+  "w": 933,
+  "h": 1074
+ },
+ {
+  "cap": "05",
+  "kind": "tokens",
+  "file": "aventura-05/tokens/p089-09.webp",
+  "page": 89,
+  "w": 400,
+  "h": 400
+ },
+ {
+  "cap": "05",
+  "kind": "handouts",
+  "file": "aventura-05/handouts/p092-10.webp",
+  "page": 92,
+  "w": 848,
+  "h": 1600
+ },
+ {
+  "cap": "05",
+  "kind": "tokens",
+  "file": "aventura-05/tokens/p093-11.webp",
+  "page": 93,
+  "w": 400,
+  "h": 400
+ },
+ {
+  "cap": "06",
+  "kind": "handouts",
+  "file": "aventura-06/handouts/p094-01.webp",
+  "page": 94,
+  "w": 1214,
+  "h": 797
+ },
+ {
+  "cap": "06",
+  "kind": "tokens",
+  "file": "aventura-06/tokens/p098-02.webp",
+  "page": 98,
+  "w": 400,
+  "h": 400
+ },
+ {
+  "cap": "06",
+  "kind": "tokens",
+  "file": "aventura-06/tokens/p098-03.webp",
+  "page": 98,
+  "w": 400,
+  "h": 400
+ },
+ {
+  "cap": "06",
+  "kind": "tokens",
+  "file": "aventura-06/tokens/p101-04.webp",
+  "page": 101,
+  "w": 400,
+  "h": 400
+ },
+ {
+  "cap": "06",
+  "kind": "tokens",
+  "file": "aventura-06/tokens/p103-05.webp",
+  "page": 103,
+  "w": 400,
+  "h": 400
+ },
+ {
+  "cap": "06",
+  "kind": "handouts",
+  "file": "aventura-06/handouts/p107-06.webp",
+  "page": 107,
+  "w": 461,
+  "h": 210
+ },
+ {
+  "cap": "07",
+  "kind": "handouts",
+  "file": "aventura-07/handouts/p108-01.webp",
+  "page": 108,
+  "w": 1214,
+  "h": 824
+ },
+ {
+  "cap": "07",
+  "kind": "handouts",
+  "file": "aventura-07/handouts/p110-02.webp",
+  "page": 110,
+  "w": 478,
+  "h": 563
+ },
+ {
+  "cap": "07",
+  "kind": "tokens",
+  "file": "aventura-07/tokens/p110-03.webp",
+  "page": 110,
+  "w": 400,
+  "h": 400
+ },
+ {
+  "cap": "07",
+  "kind": "handouts",
+  "file": "aventura-07/handouts/p111-04.webp",
+  "page": 111,
+  "w": 461,
+  "h": 205
+ },
+ {
+  "cap": "07",
+  "kind": "handouts",
+  "file": "aventura-07/handouts/p113-05.webp",
+  "page": 113,
+  "w": 486,
+  "h": 531
+ },
+ {
+  "cap": "07",
+  "kind": "tokens",
+  "file": "aventura-07/tokens/p113-06.webp",
+  "page": 113,
+  "w": 400,
+  "h": 400
+ },
+ {
+  "cap": "07",
+  "kind": "tokens",
+  "file": "aventura-07/tokens/p115-07.webp",
+  "page": 115,
+  "w": 400,
+  "h": 400
+ },
+ {
+  "cap": "07",
+  "kind": "tokens",
+  "file": "aventura-07/tokens/p116-08.webp",
+  "page": 116,
+  "w": 400,
+  "h": 400
+ },
+ {
+  "cap": "07",
+  "kind": "handouts",
+  "file": "aventura-07/handouts/p121-09.webp",
+  "page": 121,
+  "w": 692,
+  "h": 1137
+ },
+ {
+  "cap": "07",
+  "kind": "tokens",
+  "file": "aventura-07/tokens/p123-10.webp",
+  "page": 123,
+  "w": 400,
+  "h": 400
+ },
+ {
+  "cap": "07",
+  "kind": "tokens",
+  "file": "aventura-07/tokens/p123-11.webp",
+  "page": 123,
+  "w": 400,
+  "h": 400
+ },
+ {
+  "cap": "08",
+  "kind": "handouts",
+  "file": "aventura-08/handouts/p130-01.webp",
+  "page": 130,
+  "w": 1213,
+  "h": 798
+ },
+ {
+  "cap": "09",
+  "kind": "handouts",
+  "file": "aventura-09/handouts/p132-01.webp",
+  "page": 132,
+  "w": 1214,
+  "h": 698
+ },
+ {
+  "cap": "09",
+  "kind": "handouts",
+  "file": "aventura-09/handouts/p135-02.webp",
+  "page": 135,
+  "w": 1216,
+  "h": 703
+ },
+ {
+  "cap": "10",
+  "kind": "tokens",
+  "file": "aventura-10/tokens/p136-01.webp",
+  "page": 136,
+  "w": 400,
+  "h": 400
+ },
+ {
+  "cap": "10",
+  "kind": "tokens",
+  "file": "aventura-10/tokens/p138-02.webp",
+  "page": 138,
+  "w": 400,
+  "h": 400
+ },
+ {
+  "cap": "10",
+  "kind": "tokens",
+  "file": "aventura-10/tokens/p139-03.webp",
+  "page": 139,
+  "w": 400,
+  "h": 400
+ },
+ {
+  "cap": "10",
+  "kind": "tokens",
+  "file": "aventura-10/tokens/p141-04.webp",
+  "page": 141,
+  "w": 400,
+  "h": 400
+ },
+ {
+  "cap": "11",
+  "kind": "handouts",
+  "file": "aventura-11/handouts/p148-01.webp",
+  "page": 148,
+  "w": 1216,
+  "h": 797
+ },
+ {
+  "cap": "11",
+  "kind": "tokens",
+  "file": "aventura-11/tokens/p154-02.webp",
+  "page": 154,
+  "w": 400,
+  "h": 400
+ },
+ {
+  "cap": "11",
+  "kind": "handouts",
+  "file": "aventura-11/handouts/p155-03.webp",
+  "page": 155,
+  "w": 1213,
+  "h": 877
+ },
+ {
+  "cap": "11",
+  "kind": "tokens",
+  "file": "aventura-11/tokens/p161-04.webp",
+  "page": 161,
+  "w": 400,
+  "h": 400
+ },
+ {
+  "cap": "12",
+  "kind": "handouts",
+  "file": "aventura-12/handouts/p162-01.webp",
+  "page": 162,
+  "w": 1215,
+  "h": 797
+ },
+ {
+  "cap": "12",
+  "kind": "tokens",
+  "file": "aventura-12/tokens/p167-02.webp",
+  "page": 167,
+  "w": 229,
+  "h": 229
+ },
+ {
+  "cap": "12",
+  "kind": "tokens",
+  "file": "aventura-12/tokens/p169-03.webp",
+  "page": 169,
+  "w": 400,
+  "h": 400
+ },
+ {
+  "cap": "12",
+  "kind": "tokens",
+  "file": "aventura-12/tokens/p171-04.webp",
+  "page": 171,
+  "w": 400,
+  "h": 400
+ },
+ {
+  "cap": "13a",
+  "kind": "handouts",
+  "file": "aventura-13a/handouts/p172-01.webp",
+  "page": 172,
+  "w": 1216,
+  "h": 795
+ },
+ {
+  "cap": "13a",
+  "kind": "tokens",
+  "file": "aventura-13a/tokens/p175-02.webp",
+  "page": 175,
+  "w": 400,
+  "h": 400
+ },
+ {
+  "cap": "13a",
+  "kind": "tokens",
+  "file": "aventura-13a/tokens/p183-03.webp",
+  "page": 183,
+  "w": 400,
+  "h": 400
+ },
+ {
+  "cap": "13a",
+  "kind": "tokens",
+  "file": "aventura-13a/tokens/p184-04.webp",
+  "page": 184,
+  "w": 400,
+  "h": 400
+ },
+ {
+  "cap": "13a",
+  "kind": "tokens",
+  "file": "aventura-13a/tokens/p186-05.webp",
+  "page": 186,
+  "w": 400,
+  "h": 400
+ },
+ {
+  "cap": "13a",
+  "kind": "tokens",
+  "file": "aventura-13a/tokens/p188-06.webp",
+  "page": 188,
+  "w": 400,
+  "h": 400
+ },
+ {
+  "cap": "13b",
+  "kind": "handouts",
+  "file": "aventura-13b/handouts/p190-01.webp",
+  "page": 190,
+  "w": 1213,
+  "h": 798
+ },
+ {
+  "cap": "13b",
+  "kind": "tokens",
+  "file": "aventura-13b/tokens/p193-02.webp",
+  "page": 193,
+  "w": 400,
+  "h": 400
+ },
+ {
+  "cap": "13b",
+  "kind": "tokens",
+  "file": "aventura-13b/tokens/p195-03.webp",
+  "page": 195,
+  "w": 400,
+  "h": 400
+ },
+ {
+  "cap": "13b",
+  "kind": "tokens",
+  "file": "aventura-13b/tokens/p196-04.webp",
+  "page": 196,
+  "w": 326,
+  "h": 326
+ },
+ {
+  "cap": "13b",
+  "kind": "tokens",
+  "file": "aventura-13b/tokens/p200-05.webp",
+  "page": 200,
+  "w": 400,
+  "h": 400
+ },
+ {
+  "cap": "13b",
+  "kind": "tokens",
+  "file": "aventura-13b/tokens/p201-06.webp",
+  "page": 201,
+  "w": 400,
+  "h": 400
+ },
+ {
+  "cap": "13b",
+  "kind": "tokens",
+  "file": "aventura-13b/tokens/p209-07.webp",
+  "page": 209,
+  "w": 400,
+  "h": 400
+ },
+ {
+  "cap": "13c",
+  "kind": "handouts",
+  "file": "aventura-13c/handouts/p212-01.webp",
+  "page": 212,
+  "w": 1213,
+  "h": 797
+ },
+ {
+  "cap": "13c",
+  "kind": "tokens",
+  "file": "aventura-13c/tokens/p216-02.webp",
+  "page": 216,
+  "w": 400,
+  "h": 400
+ },
+ {
+  "cap": "13c",
+  "kind": "tokens",
+  "file": "aventura-13c/tokens/p216-03.webp",
+  "page": 216,
+  "w": 400,
+  "h": 400
+ },
+ {
+  "cap": "13c",
+  "kind": "tokens",
+  "file": "aventura-13c/tokens/p223-04.webp",
+  "page": 223,
+  "w": 400,
+  "h": 400
+ },
+ {
+  "cap": "14",
+  "kind": "handouts",
+  "file": "aventura-14/handouts/p228-01.webp",
+  "page": 228,
+  "w": 1216,
+  "h": 838
+ },
+ {
+  "cap": "14",
+  "kind": "tokens",
+  "file": "aventura-14/tokens/p231-02.webp",
+  "page": 231,
+  "w": 400,
+  "h": 400
+ },
+ {
+  "cap": "14",
+  "kind": "tokens",
+  "file": "aventura-14/tokens/p239-03.webp",
+  "page": 239,
+  "w": 400,
+  "h": 400
+ },
+ {
+  "cap": "14",
+  "kind": "tokens",
+  "file": "aventura-14/tokens/p241-04.webp",
+  "page": 241,
+  "w": 400,
+  "h": 400
+ },
+ {
+  "cap": "14",
+  "kind": "tokens",
+  "file": "aventura-14/tokens/p243-05.webp",
+  "page": 243,
+  "w": 400,
+  "h": 400
+ },
+ {
+  "cap": "14",
+  "kind": "tokens",
+  "file": "aventura-14/tokens/p246-06.webp",
+  "page": 246,
+  "w": 400,
+  "h": 400
+ },
+ {
+  "cap": "14",
+  "kind": "tokens",
+  "file": "aventura-14/tokens/p249-07.webp",
+  "page": 249,
+  "w": 400,
+  "h": 400
+ },
+ {
+  "cap": "15",
+  "kind": "handouts",
+  "file": "aventura-15/handouts/p250-01.webp",
+  "page": 250,
+  "w": 1213,
+  "h": 791
+ },
+ {
+  "cap": "15",
+  "kind": "handouts",
+  "file": "aventura-15/handouts/p251-02.webp",
+  "page": 251,
+  "w": 461,
+  "h": 282
+ },
+ {
+  "cap": "15",
+  "kind": "tokens",
+  "file": "aventura-15/tokens/p252-03.webp",
+  "page": 252,
+  "w": 400,
+  "h": 400
+ },
+ {
+  "cap": "15",
+  "kind": "tokens",
+  "file": "aventura-15/tokens/p261-04.webp",
+  "page": 261,
+  "w": 400,
+  "h": 400
+ },
+ {
+  "cap": "15",
+  "kind": "handouts",
+  "file": "aventura-15/handouts/p263-05.webp",
+  "page": 263,
+  "w": 1424,
+  "h": 1360
+ },
+ {
+  "cap": "15",
+  "kind": "handouts",
+  "file": "aventura-15/handouts/p263-06.webp",
+  "page": 263,
+  "w": 859,
+  "h": 1015
+ },
+ {
+  "cap": "15",
+  "kind": "tokens",
+  "file": "aventura-15/tokens/p263-07.webp",
+  "page": 263,
+  "w": 400,
+  "h": 400
+ },
+ {
+  "cap": "16",
+  "kind": "handouts",
+  "file": "aventura-16/handouts/p266-01.webp",
+  "page": 266,
+  "w": 1213,
+  "h": 798
+ },
+ {
+  "cap": "16",
+  "kind": "tokens",
+  "file": "aventura-16/tokens/p272-02.webp",
+  "page": 272,
+  "w": 400,
+  "h": 400
+ },
+ {
+  "cap": "16",
+  "kind": "tokens",
+  "file": "aventura-16/tokens/p276-03.webp",
+  "page": 276,
+  "w": 400,
+  "h": 400
+ },
+ {
+  "cap": "16",
+  "kind": "handouts",
+  "file": "aventura-16/handouts/p283-04.webp",
+  "page": 283,
+  "w": 1213,
+  "h": 1029
+ },
+ {
+  "cap": "16",
+  "kind": "handouts",
+  "file": "aventura-16/handouts/p284-05.webp",
+  "page": 284,
+  "w": 532,
+  "h": 217
+ },
+ {
+  "cap": "geral",
+  "kind": "tokens",
+  "file": "aventura-geral/tokens/p288-08.webp",
+  "page": 288,
+  "w": 400,
+  "h": 400
+ },
+ {
+  "cap": "geral",
+  "kind": "handouts",
+  "file": "aventura-geral/handouts/p289-09.webp",
+  "page": 289,
+  "w": 1216,
+  "h": 657
+ },
+ {
+  "cap": "17",
+  "kind": "handouts",
+  "file": "aventura-17/handouts/p294-01.webp",
+  "page": 294,
+  "w": 1213,
+  "h": 798
+ },
+ {
+  "cap": "17",
+  "kind": "tokens",
+  "file": "aventura-17/tokens/p296-02.webp",
+  "page": 296,
+  "w": 400,
+  "h": 400
+ },
+ {
+  "cap": "17",
+  "kind": "tokens",
+  "file": "aventura-17/tokens/p301-03.webp",
+  "page": 301,
+  "w": 400,
+  "h": 400
+ },
+ {
+  "cap": "17",
+  "kind": "tokens",
+  "file": "aventura-17/tokens/p303-04.webp",
+  "page": 303,
+  "w": 400,
+  "h": 400
+ },
+ {
+  "cap": "17",
+  "kind": "tokens",
+  "file": "aventura-17/tokens/p307-05.webp",
+  "page": 307,
+  "w": 400,
+  "h": 400
+ },
+ {
+  "cap": "18",
+  "kind": "handouts",
+  "file": "aventura-18/handouts/p308-01.webp",
+  "page": 308,
+  "w": 1213,
+  "h": 797
+ },
+ {
+  "cap": "18",
+  "kind": "tokens",
+  "file": "aventura-18/tokens/p311-02.webp",
+  "page": 311,
+  "w": 400,
+  "h": 400
+ },
+ {
+  "cap": "19a",
+  "kind": "handouts",
+  "file": "aventura-19a/handouts/p318-01.webp",
+  "page": 318,
+  "w": 1213,
+  "h": 797
+ },
+ {
+  "cap": "19a",
+  "kind": "tokens",
+  "file": "aventura-19a/tokens/p320-02.webp",
+  "page": 320,
+  "w": 400,
+  "h": 400
+ },
+ {
+  "cap": "19a",
+  "kind": "handouts",
+  "file": "aventura-19a/handouts/p323-03.webp",
+  "page": 323,
+  "w": 1216,
+  "h": 741
+ },
+ {
+  "cap": "19a",
+  "kind": "tokens",
+  "file": "aventura-19a/tokens/p327-04.webp",
+  "page": 327,
+  "w": 400,
+  "h": 400
+ },
+ {
+  "cap": "19b",
+  "kind": "handouts",
+  "file": "aventura-19b/handouts/p332-01.webp",
+  "page": 332,
+  "w": 1213,
+  "h": 797
+ },
+ {
+  "cap": "20",
+  "kind": "handouts",
+  "file": "aventura-20/handouts/p342-01.webp",
+  "page": 342,
+  "w": 1213,
+  "h": 798
+ },
+ {
+  "cap": "20",
+  "kind": "handouts",
+  "file": "aventura-20/handouts/p355-02.webp",
+  "page": 355,
+  "w": 1213,
+  "h": 866
+ },
+ {
+  "cap": "20",
+  "kind": "tokens",
+  "file": "aventura-20/tokens/p356-03.webp",
+  "page": 356,
+  "w": 400,
+  "h": 400
+ },
+ {
+  "cap": "geral",
+  "kind": "handouts",
+  "file": "aventura-geral/handouts/p361-10.webp",
+  "page": 361,
+  "w": 1213,
+  "h": 773
+ },
+ {
+  "cap": "geral",
+  "kind": "handouts",
+  "file": "aventura-geral/handouts/p371-11.webp",
+  "page": 371,
+  "w": 461,
+  "h": 250
+ },
+ {
+  "cap": "geral",
+  "kind": "tokens",
+  "file": "aventura-geral/tokens/p375-12.webp",
+  "page": 375,
+  "w": 400,
+  "h": 400
+ },
+ {
+  "cap": "geral",
+  "kind": "handouts",
+  "file": "aventura-geral/handouts/p400-13.webp",
+  "page": 400,
+  "w": 1600,
+  "h": 1193
+ }
+]

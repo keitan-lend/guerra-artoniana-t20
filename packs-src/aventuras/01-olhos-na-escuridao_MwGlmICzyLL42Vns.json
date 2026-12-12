@@ -1,0 +1,2226 @@
+{
+  "_key": "!adventures!MwGlmICzyLL42Vns",
+  "name": "Olhos na Escuridão",
+  "img": "modules/guerra-artoniana-t20/assets/aventura-01/capa.webp",
+  "caption": "Jornada Heroica: Guerra Artoniana, Aventura 01 - Olhos na Escuridão",
+  "description": "<p style=\"text-align:justify\"></p>",
+  "actors": [
+    {
+      "_id": "CQ0J3n1Xc0Awe4Xa",
+      "name": "Defeituoso Menor",
+      "type": "npc",
+      "img": "modules/guerra-artoniana-t20/assets/aventura-01/tokens/defeituoso-menor.webp",
+      "system": {
+        "atributos": {
+          "for": {
+            "value": 0,
+            "bonus": 0,
+            "base": 1,
+            "racial": 0
+          },
+          "des": {
+            "value": 0,
+            "bonus": 0,
+            "base": 2,
+            "racial": 0
+          },
+          "con": {
+            "value": 0,
+            "bonus": 0,
+            "base": 1,
+            "racial": 0
+          },
+          "int": {
+            "value": 0,
+            "bonus": 0,
+            "base": 0,
+            "racial": 0
+          },
+          "sab": {
+            "value": 0,
+            "bonus": 0,
+            "base": -1,
+            "racial": 0
+          },
+          "car": {
+            "value": 0,
+            "bonus": 0,
+            "base": 0,
+            "racial": 0
+          }
+        },
+        "attributes": {
+          "cd": 20,
+          "pv": {
+            "value": 5,
+            "min": -500,
+            "max": 5,
+            "temp": 0
+          },
+          "pm": {
+            "value": 0,
+            "min": 0,
+            "max": 0,
+            "temp": 0
+          },
+          "movement": {
+            "burrow": {
+              "base": 0,
+              "bonus": []
+            },
+            "climb": {
+              "base": 0,
+              "bonus": []
+            },
+            "fly": {
+              "base": 0,
+              "bonus": []
+            },
+            "swim": {
+              "base": 0,
+              "bonus": []
+            },
+            "walk": {
+              "base": 12,
+              "bonus": []
+            },
+            "unit": "m",
+            "hover": false,
+            "tags": []
+          },
+          "defesa": {
+            "base": 11,
+            "value": 0,
+            "outros": 0,
+            "atributo": "des",
+            "pda": 0,
+            "bonus": [],
+            "condi": 0
+          },
+          "sentidos": {
+            "value": [
+              "faro",
+              "escuro"
+            ],
+            "custom": ""
+          },
+          "conjuracao": "int",
+          "nivel": {
+            "value": 1,
+            "xp": {
+              "value": 0,
+              "pct": 0,
+              "proximo": 0
+            }
+          },
+          "nd": "1/4",
+          "carga": {
+            "value": 0,
+            "base": 10,
+            "bonus": [],
+            "max": 0,
+            "pct": 0,
+            "encumbered": false,
+            "atributo": "for",
+            "limit": 0
+          },
+          "treino": 0
+        },
+        "detalhes": {
+          "biography": {
+            "value": "",
+            "public": ""
+          },
+          "raca": "Humano",
+          "tipo": "hum",
+          "divindade": "",
+          "equipamento": "",
+          "resistencias": "",
+          "tesouro": "Nenhum.",
+          "role": "solo",
+          "origem": "",
+          "ataquescac": "Duas garras +7 (1d4+3). Mordiscar Ao acertar seus dois ataques de garra, o defeituoso menor aplica uma mordida sobre a parte ferida, causando +1d6 pontos de dano.",
+          "movimento": "",
+          "ataquesad": ""
+        },
+        "tracos": {
+          "tamanho": "med",
+          "resistencias": {
+            "perda": {
+              "value": 0,
+              "base": 0,
+              "bonus": [],
+              "imunidade": false,
+              "vulnerabilidade": false,
+              "excecao": 0,
+              "danoPorDado": false
+            },
+            "acido": {
+              "value": 0,
+              "base": 0,
+              "bonus": [],
+              "imunidade": false,
+              "vulnerabilidade": false,
+              "excecao": 0,
+              "danoPorDado": false
+            },
+            "corte": {
+              "value": 0,
+              "base": 0,
+              "bonus": [],
+              "imunidade": false,
+              "vulnerabilidade": false,
+              "excecao": 0,
+              "danoPorDado": false
+            },
+            "eletricidade": {
+              "value": 0,
+              "base": 0,
+              "bonus": [],
+              "imunidade": false,
+              "vulnerabilidade": false,
+              "excecao": 0,
+              "danoPorDado": false
+            },
+            "essencia": {
+              "value": 0,
+              "base": 0,
+              "bonus": [],
+              "imunidade": false,
+              "vulnerabilidade": false,
+              "excecao": 0,
+              "danoPorDado": false
+            },
+            "fogo": {
+              "value": 0,
+              "base": 0,
+              "bonus": [],
+              "imunidade": false,
+              "vulnerabilidade": false,
+              "excecao": 0,
+              "danoPorDado": false
+            },
+            "frio": {
+              "value": 0,
+              "base": 0,
+              "bonus": [],
+              "imunidade": false,
+              "vulnerabilidade": false,
+              "excecao": 0,
+              "danoPorDado": false
+            },
+            "impacto": {
+              "value": 0,
+              "base": 0,
+              "bonus": [],
+              "imunidade": false,
+              "vulnerabilidade": false,
+              "excecao": 0,
+              "danoPorDado": false
+            },
+            "luz": {
+              "value": 0,
+              "base": 0,
+              "bonus": [],
+              "imunidade": false,
+              "vulnerabilidade": false,
+              "excecao": 0,
+              "danoPorDado": false
+            },
+            "psiquico": {
+              "value": 0,
+              "base": 0,
+              "bonus": [],
+              "imunidade": false,
+              "vulnerabilidade": false,
+              "excecao": 0,
+              "danoPorDado": false
+            },
+            "perfuracao": {
+              "value": 0,
+              "base": 0,
+              "bonus": [],
+              "imunidade": false,
+              "vulnerabilidade": false,
+              "excecao": 0,
+              "danoPorDado": false
+            },
+            "trevas": {
+              "value": 0,
+              "base": 0,
+              "bonus": [],
+              "imunidade": false,
+              "vulnerabilidade": false,
+              "excecao": 0,
+              "danoPorDado": false
+            },
+            "dano": {
+              "value": 0,
+              "imunidade": false,
+              "vulnerabilidade": false,
+              "base": 0,
+              "bonus": [],
+              "excecao": 0,
+              "danoPorDado": false
+            }
+          },
+          "ic": {
+            "value": [],
+            "custom": ""
+          },
+          "idiomas": {
+            "value": [
+              "comum"
+            ]
+          },
+          "profArmaduras": {
+            "value": []
+          },
+          "profArmas": {
+            "value": []
+          }
+        },
+        "dinheiro": {
+          "tl": 0,
+          "to": 0,
+          "tp": 0,
+          "tc": 0
+        },
+        "resources": {
+          "primary": {
+            "value": 0,
+            "max": 0,
+            "label": "Recurso 1"
+          },
+          "secondary": {
+            "value": 0,
+            "max": 0,
+            "label": "Recurso 2"
+          },
+          "tertiary": {
+            "value": 0,
+            "max": 0,
+            "label": "Recurso 3"
+          },
+          "deathsave": {
+            "value": 0,
+            "max": 3,
+            "label": "Falha na Morte"
+          },
+          "shadow": {
+            "value": 0,
+            "max": 5,
+            "label": "Pontos de Sombra"
+          },
+          "catarse": {
+            "value": 0,
+            "max": 3,
+            "label": "Catarse"
+          }
+        },
+        "pericias": {
+          "acro": {
+            "atributo": "des",
+            "outros": 0,
+            "treinado": false,
+            "st": false,
+            "pda": false,
+            "size": false,
+            "custom": false,
+            "label": ""
+          },
+          "ades": {
+            "atributo": "car",
+            "outros": 0,
+            "treinado": false,
+            "st": false,
+            "pda": false,
+            "size": false,
+            "custom": false,
+            "label": ""
+          },
+          "atle": {
+            "atributo": "for",
+            "outros": 0,
+            "treinado": false,
+            "st": false,
+            "pda": false,
+            "size": false,
+            "custom": false,
+            "label": ""
+          },
+          "atua": {
+            "atributo": "car",
+            "outros": 0,
+            "treinado": false,
+            "st": false,
+            "pda": false,
+            "size": false,
+            "custom": false,
+            "label": ""
+          },
+          "cava": {
+            "atributo": "des",
+            "outros": 0,
+            "treinado": false,
+            "st": false,
+            "pda": false,
+            "size": false,
+            "custom": false,
+            "label": ""
+          },
+          "conh": {
+            "atributo": "int",
+            "outros": 0,
+            "treinado": false,
+            "st": false,
+            "pda": false,
+            "size": false,
+            "custom": false,
+            "label": ""
+          },
+          "cura": {
+            "atributo": "sab",
+            "outros": 0,
+            "treinado": false,
+            "st": false,
+            "pda": false,
+            "size": false,
+            "custom": false,
+            "label": ""
+          },
+          "dipl": {
+            "atributo": "car",
+            "outros": 0,
+            "treinado": false,
+            "st": false,
+            "pda": false,
+            "size": false,
+            "custom": false,
+            "label": ""
+          },
+          "enga": {
+            "atributo": "car",
+            "outros": 0,
+            "treinado": false,
+            "st": false,
+            "pda": false,
+            "size": false,
+            "custom": false,
+            "label": ""
+          },
+          "fort": {
+            "value": 1,
+            "atributo": "con",
+            "outros": 0,
+            "treinado": false
+          },
+          "furt": {
+            "value": 4,
+            "atributo": "des",
+            "outros": 1,
+            "treinado": true
+          },
+          "guer": {
+            "atributo": "int",
+            "outros": 0,
+            "treinado": false,
+            "st": false,
+            "pda": false,
+            "size": false,
+            "custom": false,
+            "label": ""
+          },
+          "inic": {
+            "value": 4,
+            "atributo": "des",
+            "outros": 0,
+            "treinado": true
+          },
+          "inti": {
+            "atributo": "car",
+            "outros": 0,
+            "treinado": false,
+            "st": false,
+            "pda": false,
+            "size": false,
+            "custom": false,
+            "label": ""
+          },
+          "intu": {
+            "atributo": "sab",
+            "outros": 0,
+            "treinado": false,
+            "label": "",
+            "st": false,
+            "pda": false,
+            "size": false,
+            "custom": false
+          },
+          "inve": {
+            "atributo": "int",
+            "outros": 0,
+            "treinado": false,
+            "st": false,
+            "pda": false,
+            "size": false,
+            "custom": false,
+            "label": ""
+          },
+          "joga": {
+            "atributo": "car",
+            "outros": 0,
+            "treinado": false,
+            "st": false,
+            "pda": false,
+            "size": false,
+            "custom": false,
+            "label": ""
+          },
+          "ladi": {
+            "atributo": "des",
+            "outros": 0,
+            "treinado": false,
+            "st": false,
+            "pda": false,
+            "size": false,
+            "custom": false,
+            "label": ""
+          },
+          "luta": {
+            "atributo": "for",
+            "outros": 7,
+            "treinado": true,
+            "st": false,
+            "pda": false,
+            "size": false,
+            "custom": false,
+            "label": ""
+          },
+          "mist": {
+            "atributo": "int",
+            "outros": 0,
+            "treinado": false,
+            "st": false,
+            "pda": false,
+            "size": false,
+            "custom": false,
+            "label": ""
+          },
+          "nobr": {
+            "atributo": "int",
+            "outros": 0,
+            "treinado": false,
+            "st": false,
+            "pda": false,
+            "size": false,
+            "custom": false,
+            "label": ""
+          },
+          "ofi0": {
+            "atributo": "int",
+            "outros": 0,
+            "treinado": false,
+            "st": false,
+            "pda": false,
+            "size": false,
+            "custom": false,
+            "label": ""
+          },
+          "perc": {
+            "value": 1,
+            "atributo": "sab",
+            "outros": 0,
+            "treinado": true
+          },
+          "pilo": {
+            "atributo": "des",
+            "outros": 0,
+            "treinado": false,
+            "st": false,
+            "pda": false,
+            "size": false,
+            "custom": false,
+            "label": ""
+          },
+          "pont": {
+            "atributo": "des",
+            "outros": 0,
+            "treinado": false,
+            "st": false,
+            "pda": false,
+            "size": false,
+            "custom": false,
+            "label": ""
+          },
+          "refl": {
+            "value": 2,
+            "atributo": "des",
+            "outros": 1,
+            "treinado": false
+          },
+          "reli": {
+            "atributo": "sab",
+            "outros": 0,
+            "treinado": false,
+            "st": false,
+            "pda": false,
+            "size": false,
+            "custom": false,
+            "label": ""
+          },
+          "sobr": {
+            "atributo": "sab",
+            "outros": 0,
+            "treinado": false,
+            "st": false,
+            "pda": false,
+            "size": false,
+            "custom": false,
+            "label": ""
+          },
+          "vont": {
+            "value": -1,
+            "atributo": "sab",
+            "outros": 0,
+            "treinado": false
+          },
+          "_pc0": {
+            "atributo": "for",
+            "outros": 0,
+            "treinado": false,
+            "st": false,
+            "pda": false,
+            "size": false,
+            "custom": false,
+            "label": ""
+          }
+        },
+        "modificadores": {
+          "atributos": {
+            "geral": [
+              ""
+            ],
+            "fisicos": [
+              ""
+            ],
+            "mentais": [
+              ""
+            ],
+            "for": [
+              ""
+            ],
+            "des": [
+              ""
+            ],
+            "con": [
+              ""
+            ],
+            "int": [
+              ""
+            ],
+            "sab": [
+              ""
+            ],
+            "car": [
+              ""
+            ]
+          },
+          "dano": {
+            "geral": [
+              ""
+            ],
+            "cac": [
+              ""
+            ],
+            "ad": [
+              ""
+            ],
+            "mag": [
+              ""
+            ],
+            "alq": [
+              ""
+            ]
+          },
+          "custoPM": 0,
+          "pericias": {
+            "geral": [
+              ""
+            ],
+            "semataque": [
+              ""
+            ],
+            "ataque": [
+              ""
+            ],
+            "resistencia": [
+              ""
+            ],
+            "atr": {
+              "for": [
+                ""
+              ],
+              "des": [
+                ""
+              ],
+              "con": [
+                ""
+              ],
+              "int": [
+                ""
+              ],
+              "sab": [
+                ""
+              ],
+              "car": [
+                ""
+              ]
+            }
+          },
+          "ataque": {
+            "geral": [],
+            "cac": [],
+            "ad": []
+          },
+          "cura": {
+            "geral": [],
+            "mag": [],
+            "alq": []
+          }
+        },
+        "name": "Defeituoso Menor ND 1/4"
+      },
+      "items": [
+        {
+          "name": "Garra",
+          "type": "arma",
+          "img": "systems/tormenta20/icons/itens/equipamentos/adaga.webp",
+          "effects": [],
+          "folder": null,
+          "sort": 100000,
+          "flags": {},
+          "system": {
+            "description": {
+              "value": "<section class=\"secret\">Garra</section>",
+              "unidentified": ""
+            },
+            "source": "Tormenta20 — Edição Jogo do Ano, p. 146",
+            "equipado": 1,
+            "equipado2": {
+              "slot": 0,
+              "type": "hand"
+            },
+            "carregado": true,
+            "peso": 0.5,
+            "espacos": 1,
+            "qtd": 2,
+            "preco": 2,
+            "pv": {
+              "value": 0,
+              "max": 0
+            },
+            "rd": 0,
+            "rolls": [
+              {
+                "name": "Ataque",
+                "key": "ataque0",
+                "type": "ataque",
+                "parts": [
+                  [
+                    "1d20",
+                    "",
+                    ""
+                  ],
+                  [
+                    "luta",
+                    "",
+                    ""
+                  ],
+                  [
+                    null,
+                    "",
+                    ""
+                  ]
+                ],
+                "adaptavel": "",
+                "versatil": ""
+              },
+              {
+                "name": "Dano",
+                "key": "dano1",
+                "type": "dano",
+                "parts": [
+                  [
+                    "1d4+3",
+                    "perfuracao",
+                    "weapon"
+                  ],
+                  [
+                    "",
+                    "",
+                    ""
+                  ]
+                ],
+                "versatil": "",
+                "adaptavel": ""
+              }
+            ],
+            "criticoM": 19,
+            "criticoX": 2,
+            "alcance": "short",
+            "tipoUso": "sim",
+            "propriedades": {
+              "ada": false,
+              "agi": false,
+              "alo": false,
+              "arr": true,
+              "dst": false,
+              "dup": false,
+              "mun": false,
+              "ver": false,
+              "adaptavel": false,
+              "agil": false,
+              "alongada": false,
+              "arremesso": true,
+              "ataqueDistancia": false,
+              "duasMaos": false,
+              "dupla": false,
+              "leve": true,
+              "municao": false,
+              "versatil": false,
+              "des": false
+            },
+            "ativacao": {
+              "custo": null,
+              "condicao": "",
+              "execucao": "",
+              "qtd": "",
+              "special": ""
+            },
+            "chatFlavor": "",
+            "consume": {
+              "type": "",
+              "target": "",
+              "amount": null,
+              "mpMultiplier": false
+            },
+            "proposito": "corpo-a-corpo",
+            "origin": "",
+            "tags": [],
+            "chatGif": "",
+            "upgrades": {
+              "melhoria1": "",
+              "melhoria2": "",
+              "melhoria3": "",
+              "melhoria4": "",
+              "material": "",
+              "encanto1": "",
+              "encanto2": "",
+              "encanto3": ""
+            },
+            "ataques": 0,
+            "proficiencia": "simples",
+            "empunhadura": "leve",
+            "size": "normal",
+            "rolltags": [],
+            "automationtags": [],
+            "enableAutoUpgrades": true
+          },
+          "ownership": {
+            "default": 0
+          },
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          },
+          "_id": "CI5HWdlmwkYvbXYt"
+        }
+      ],
+      "effects": [],
+      "folder": "Ec5wueZ88B3RRSqD",
+      "sort": 0,
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "prototypeToken": {
+        "flags": {},
+        "name": "Defeituoso Menor",
+        "displayName": 0,
+        "width": 1,
+        "height": 1,
+        "lockRotation": false,
+        "rotation": 0,
+        "actorLink": false,
+        "disposition": -1,
+        "displayBars": 0,
+        "bar1": {
+          "attribute": "attributes.pv"
+        },
+        "bar2": {
+          "attribute": "attributes.pm"
+        },
+        "randomImg": false,
+        "alpha": 1,
+        "light": {
+          "dim": 0,
+          "bright": 0,
+          "angle": 360,
+          "color": null,
+          "alpha": 1,
+          "animation": {
+            "speed": 5,
+            "intensity": 5,
+            "type": null,
+            "reverse": false
+          },
+          "coloration": 1,
+          "attenuation": 0.5,
+          "luminosity": 0.5,
+          "saturation": 0,
+          "contrast": 0,
+          "shadows": 0,
+          "darkness": {
+            "min": 0,
+            "max": 1
+          },
+          "negative": false,
+          "priority": 0
+        },
+        "texture": {
+          "src": "modules/guerra-artoniana-t20/assets/aventura-01/tokens/defeituoso-menor.webp",
+          "tint": "#ffffff",
+          "scaleX": 1.2,
+          "scaleY": 1.2,
+          "anchorX": 0.5,
+          "anchorY": 0.5,
+          "fit": "contain",
+          "alphaThreshold": 0.75
+        },
+        "sight": {
+          "angle": 360,
+          "enabled": true,
+          "range": 30,
+          "brightness": 1,
+          "visionMode": "basic",
+          "color": null,
+          "attenuation": 0.1,
+          "saturation": 0,
+          "contrast": 0
+        },
+        "detectionModes": {},
+        "appendNumber": false,
+        "prependAdjective": false,
+        "occludable": {
+          "radius": 0
+        },
+        "ring": {
+          "enabled": false,
+          "colors": {
+            "ring": null,
+            "background": null
+          },
+          "effects": 1,
+          "subject": {
+            "scale": 1,
+            "texture": null
+          }
+        },
+        "turnMarker": {
+          "mode": 1,
+          "animation": null,
+          "src": null,
+          "disposition": false
+        },
+        "movementAction": null,
+        "depth": 2
+      },
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "_id": "9wwWjWoMvzBxei3U",
+      "name": "Trobo",
+      "type": "npc",
+      "img": "modules/guerra-artoniana-t20/assets/aventura-01/tokens/trobo.webp",
+      "system": {
+        "atributos": {
+          "for": {
+            "value": 0,
+            "bonus": 0,
+            "base": 4,
+            "racial": 0
+          },
+          "des": {
+            "value": 0,
+            "bonus": 0,
+            "base": 2,
+            "racial": 0
+          },
+          "con": {
+            "value": 0,
+            "bonus": 0,
+            "base": 1,
+            "racial": 0
+          },
+          "int": {
+            "value": 0,
+            "bonus": 0,
+            "base": -4,
+            "racial": 0
+          },
+          "sab": {
+            "value": 0,
+            "bonus": 0,
+            "base": 1,
+            "racial": 0
+          },
+          "car": {
+            "value": 0,
+            "bonus": 0,
+            "base": -2,
+            "racial": 0
+          }
+        },
+        "attributes": {
+          "cd": 20,
+          "pv": {
+            "value": 15,
+            "min": -500,
+            "max": 15,
+            "temp": 0
+          },
+          "pm": {
+            "value": 0,
+            "min": 0,
+            "max": 0,
+            "temp": 0
+          },
+          "movement": {
+            "burrow": {
+              "base": 0,
+              "bonus": []
+            },
+            "climb": {
+              "base": 0,
+              "bonus": []
+            },
+            "fly": {
+              "base": 0,
+              "bonus": []
+            },
+            "swim": {
+              "base": 0,
+              "bonus": []
+            },
+            "walk": {
+              "base": 15,
+              "bonus": []
+            },
+            "unit": "m",
+            "hover": false,
+            "tags": []
+          },
+          "defesa": {
+            "base": 12,
+            "value": 0,
+            "outros": 0,
+            "atributo": "des",
+            "pda": 0,
+            "bonus": [],
+            "condi": 0
+          },
+          "sentidos": {
+            "value": [
+              "penumbra"
+            ],
+            "custom": ""
+          },
+          "conjuracao": "int",
+          "nivel": {
+            "value": 1,
+            "xp": {
+              "value": 0,
+              "pct": 0,
+              "proximo": 0
+            }
+          },
+          "nd": "1",
+          "carga": {
+            "value": 0,
+            "base": 10,
+            "bonus": [],
+            "max": 0,
+            "pct": 0,
+            "encumbered": false,
+            "atributo": "for",
+            "limit": 0
+          },
+          "treino": 0
+        },
+        "detalhes": {
+          "biography": {
+            "value": "",
+            "public": ""
+          },
+          "raca": "",
+          "tipo": "ani",
+          "divindade": "",
+          "equipamento": "",
+          "resistencias": "resistência a magia +5",
+          "tesouro": "Nenhum.",
+          "role": "solo",
+          "origem": "",
+          "ataquescac": "Mordida +11 (2d4+8).",
+          "movimento": "",
+          "ataquesad": ""
+        },
+        "tracos": {
+          "tamanho": "gra",
+          "resistencias": {
+            "perda": {
+              "value": 0,
+              "base": 0,
+              "bonus": [],
+              "imunidade": false,
+              "vulnerabilidade": false,
+              "excecao": 0,
+              "danoPorDado": false
+            },
+            "acido": {
+              "value": 0,
+              "base": 0,
+              "bonus": [],
+              "imunidade": false,
+              "vulnerabilidade": false,
+              "excecao": 0,
+              "danoPorDado": false
+            },
+            "corte": {
+              "value": 0,
+              "base": 0,
+              "bonus": [],
+              "imunidade": false,
+              "vulnerabilidade": false,
+              "excecao": 0,
+              "danoPorDado": false
+            },
+            "eletricidade": {
+              "value": 0,
+              "base": 0,
+              "bonus": [],
+              "imunidade": false,
+              "vulnerabilidade": false,
+              "excecao": 0,
+              "danoPorDado": false
+            },
+            "essencia": {
+              "value": 0,
+              "base": 0,
+              "bonus": [],
+              "imunidade": false,
+              "vulnerabilidade": false,
+              "excecao": 0,
+              "danoPorDado": false
+            },
+            "fogo": {
+              "value": 0,
+              "base": 0,
+              "bonus": [],
+              "imunidade": false,
+              "vulnerabilidade": false,
+              "excecao": 0,
+              "danoPorDado": false
+            },
+            "frio": {
+              "value": 0,
+              "base": 0,
+              "bonus": [],
+              "imunidade": false,
+              "vulnerabilidade": false,
+              "excecao": 0,
+              "danoPorDado": false
+            },
+            "impacto": {
+              "value": 0,
+              "base": 0,
+              "bonus": [],
+              "imunidade": false,
+              "vulnerabilidade": false,
+              "excecao": 0,
+              "danoPorDado": false
+            },
+            "luz": {
+              "value": 0,
+              "base": 0,
+              "bonus": [],
+              "imunidade": false,
+              "vulnerabilidade": false,
+              "excecao": 0,
+              "danoPorDado": false
+            },
+            "psiquico": {
+              "value": 0,
+              "base": 0,
+              "bonus": [],
+              "imunidade": false,
+              "vulnerabilidade": false,
+              "excecao": 0,
+              "danoPorDado": false
+            },
+            "perfuracao": {
+              "value": 0,
+              "base": 0,
+              "bonus": [],
+              "imunidade": false,
+              "vulnerabilidade": false,
+              "excecao": 0,
+              "danoPorDado": false
+            },
+            "trevas": {
+              "value": 0,
+              "base": 0,
+              "bonus": [],
+              "imunidade": false,
+              "vulnerabilidade": false,
+              "excecao": 0,
+              "danoPorDado": false
+            },
+            "dano": {
+              "value": 0,
+              "imunidade": false,
+              "vulnerabilidade": false,
+              "base": 0,
+              "bonus": [],
+              "excecao": 0,
+              "danoPorDado": false
+            }
+          },
+          "ic": {
+            "value": [],
+            "custom": ""
+          },
+          "idiomas": {
+            "value": [
+              "comum"
+            ]
+          },
+          "profArmaduras": {
+            "value": []
+          },
+          "profArmas": {
+            "value": []
+          }
+        },
+        "dinheiro": {
+          "tl": 0,
+          "to": 0,
+          "tp": 0,
+          "tc": 0
+        },
+        "resources": {
+          "primary": {
+            "value": 0,
+            "max": 0,
+            "label": "Recurso 1"
+          },
+          "secondary": {
+            "value": 0,
+            "max": 0,
+            "label": "Recurso 2"
+          },
+          "tertiary": {
+            "value": 0,
+            "max": 0,
+            "label": "Recurso 3"
+          },
+          "deathsave": {
+            "value": 0,
+            "max": 3,
+            "label": "Falha na Morte"
+          },
+          "shadow": {
+            "value": 0,
+            "max": 5,
+            "label": "Pontos de Sombra"
+          },
+          "catarse": {
+            "value": 0,
+            "max": 3,
+            "label": "Catarse"
+          }
+        },
+        "pericias": {
+          "acro": {
+            "atributo": "des",
+            "outros": 0,
+            "treinado": false,
+            "st": false,
+            "pda": false,
+            "size": false,
+            "custom": false,
+            "label": ""
+          },
+          "ades": {
+            "atributo": "car",
+            "outros": 0,
+            "treinado": false,
+            "st": false,
+            "pda": false,
+            "size": false,
+            "custom": false,
+            "label": ""
+          },
+          "atle": {
+            "atributo": "for",
+            "outros": 0,
+            "treinado": false,
+            "st": false,
+            "pda": false,
+            "size": false,
+            "custom": false,
+            "label": ""
+          },
+          "atua": {
+            "atributo": "car",
+            "outros": 0,
+            "treinado": false,
+            "st": false,
+            "pda": false,
+            "size": false,
+            "custom": false,
+            "label": ""
+          },
+          "cava": {
+            "atributo": "des",
+            "outros": 0,
+            "treinado": false,
+            "st": false,
+            "pda": false,
+            "size": false,
+            "custom": false,
+            "label": ""
+          },
+          "conh": {
+            "atributo": "int",
+            "outros": 0,
+            "treinado": false,
+            "st": false,
+            "pda": false,
+            "size": false,
+            "custom": false,
+            "label": ""
+          },
+          "cura": {
+            "atributo": "sab",
+            "outros": 0,
+            "treinado": false,
+            "st": false,
+            "pda": false,
+            "size": false,
+            "custom": false,
+            "label": ""
+          },
+          "dipl": {
+            "atributo": "car",
+            "outros": 0,
+            "treinado": false,
+            "st": false,
+            "pda": false,
+            "size": false,
+            "custom": false,
+            "label": ""
+          },
+          "enga": {
+            "atributo": "car",
+            "outros": 0,
+            "treinado": false,
+            "st": false,
+            "pda": false,
+            "size": false,
+            "custom": false,
+            "label": ""
+          },
+          "fort": {
+            "value": 3,
+            "atributo": "con",
+            "outros": 2,
+            "treinado": true
+          },
+          "furt": {
+            "atributo": "des",
+            "outros": 0,
+            "treinado": false,
+            "st": false,
+            "pda": false,
+            "size": false,
+            "custom": false,
+            "label": ""
+          },
+          "guer": {
+            "atributo": "int",
+            "outros": 0,
+            "treinado": false,
+            "st": false,
+            "pda": false,
+            "size": false,
+            "custom": false,
+            "label": ""
+          },
+          "inic": {
+            "value": 4,
+            "atributo": "des",
+            "outros": 0,
+            "treinado": true
+          },
+          "inti": {
+            "atributo": "car",
+            "outros": 0,
+            "treinado": false,
+            "st": false,
+            "pda": false,
+            "size": false,
+            "custom": false,
+            "label": ""
+          },
+          "intu": {
+            "atributo": "sab",
+            "outros": 0,
+            "treinado": false,
+            "label": "",
+            "st": false,
+            "pda": false,
+            "size": false,
+            "custom": false
+          },
+          "inve": {
+            "atributo": "int",
+            "outros": 0,
+            "treinado": false,
+            "st": false,
+            "pda": false,
+            "size": false,
+            "custom": false,
+            "label": ""
+          },
+          "joga": {
+            "atributo": "car",
+            "outros": 0,
+            "treinado": false,
+            "st": false,
+            "pda": false,
+            "size": false,
+            "custom": false,
+            "label": ""
+          },
+          "ladi": {
+            "atributo": "des",
+            "outros": 0,
+            "treinado": false,
+            "st": false,
+            "pda": false,
+            "size": false,
+            "custom": false,
+            "label": ""
+          },
+          "luta": {
+            "atributo": "for",
+            "outros": 7,
+            "treinado": true,
+            "st": false,
+            "pda": false,
+            "size": false,
+            "custom": false,
+            "label": ""
+          },
+          "mist": {
+            "atributo": "int",
+            "outros": 0,
+            "treinado": false,
+            "st": false,
+            "pda": false,
+            "size": false,
+            "custom": false,
+            "label": ""
+          },
+          "nobr": {
+            "atributo": "int",
+            "outros": 0,
+            "treinado": false,
+            "st": false,
+            "pda": false,
+            "size": false,
+            "custom": false,
+            "label": ""
+          },
+          "ofi0": {
+            "atributo": "int",
+            "outros": 0,
+            "treinado": false,
+            "st": false,
+            "pda": false,
+            "size": false,
+            "custom": false,
+            "label": ""
+          },
+          "perc": {
+            "value": 3,
+            "atributo": "sab",
+            "outros": 2,
+            "treinado": true
+          },
+          "pilo": {
+            "atributo": "des",
+            "outros": 0,
+            "treinado": false,
+            "st": false,
+            "pda": false,
+            "size": false,
+            "custom": false,
+            "label": ""
+          },
+          "pont": {
+            "atributo": "des",
+            "outros": 0,
+            "treinado": false,
+            "st": false,
+            "pda": false,
+            "size": false,
+            "custom": false,
+            "label": ""
+          },
+          "refl": {
+            "value": 4,
+            "atributo": "des",
+            "outros": 4,
+            "treinado": true
+          },
+          "reli": {
+            "atributo": "sab",
+            "outros": 0,
+            "treinado": false,
+            "st": false,
+            "pda": false,
+            "size": false,
+            "custom": false,
+            "label": ""
+          },
+          "sobr": {
+            "atributo": "sab",
+            "outros": 0,
+            "treinado": false,
+            "st": false,
+            "pda": false,
+            "size": false,
+            "custom": false,
+            "label": ""
+          },
+          "vont": {
+            "value": 3,
+            "atributo": "sab",
+            "outros": 0,
+            "treinado": true
+          },
+          "_pc0": {
+            "atributo": "for",
+            "outros": 0,
+            "treinado": false,
+            "st": false,
+            "pda": false,
+            "size": false,
+            "custom": false,
+            "label": ""
+          }
+        },
+        "modificadores": {
+          "atributos": {
+            "geral": [
+              ""
+            ],
+            "fisicos": [
+              ""
+            ],
+            "mentais": [
+              ""
+            ],
+            "for": [
+              ""
+            ],
+            "des": [
+              ""
+            ],
+            "con": [
+              ""
+            ],
+            "int": [
+              ""
+            ],
+            "sab": [
+              ""
+            ],
+            "car": [
+              ""
+            ]
+          },
+          "dano": {
+            "geral": [
+              ""
+            ],
+            "cac": [
+              ""
+            ],
+            "ad": [
+              ""
+            ],
+            "mag": [
+              ""
+            ],
+            "alq": [
+              ""
+            ]
+          },
+          "custoPM": 0,
+          "pericias": {
+            "geral": [
+              ""
+            ],
+            "semataque": [
+              ""
+            ],
+            "ataque": [
+              ""
+            ],
+            "resistencia": [
+              ""
+            ],
+            "atr": {
+              "for": [
+                ""
+              ],
+              "des": [
+                ""
+              ],
+              "con": [
+                ""
+              ],
+              "int": [
+                ""
+              ],
+              "sab": [
+                ""
+              ],
+              "car": [
+                ""
+              ]
+            }
+          },
+          "ataque": {
+            "geral": [],
+            "cac": [],
+            "ad": []
+          },
+          "cura": {
+            "geral": [],
+            "mag": [],
+            "alq": []
+          }
+        },
+        "name": "Trobo ND 1"
+      },
+      "items": [
+        {
+          "name": "Mordida",
+          "type": "arma",
+          "img": "systems/tormenta20/icons/itens/equipamentos/adaga.webp",
+          "effects": [],
+          "folder": null,
+          "sort": 100000,
+          "flags": {},
+          "system": {
+            "description": {
+              "value": "<section class=\"secret\">Mordida</section>",
+              "unidentified": ""
+            },
+            "source": "Tormenta20 — Edição Jogo do Ano, p. 146",
+            "equipado": 1,
+            "equipado2": {
+              "slot": 0,
+              "type": "hand"
+            },
+            "carregado": true,
+            "peso": 0.5,
+            "espacos": 1,
+            "qtd": 1,
+            "preco": 2,
+            "pv": {
+              "value": 0,
+              "max": 0
+            },
+            "rd": 0,
+            "rolls": [
+              {
+                "name": "Ataque",
+                "key": "ataque0",
+                "type": "ataque",
+                "parts": [
+                  [
+                    "1d20",
+                    "",
+                    ""
+                  ],
+                  [
+                    "luta",
+                    "",
+                    ""
+                  ],
+                  [
+                    null,
+                    "",
+                    ""
+                  ]
+                ],
+                "adaptavel": "",
+                "versatil": ""
+              },
+              {
+                "name": "Dano",
+                "key": "dano1",
+                "type": "dano",
+                "parts": [
+                  [
+                    "2d4+8",
+                    "perfuracao",
+                    "weapon"
+                  ],
+                  [
+                    "",
+                    "",
+                    ""
+                  ]
+                ],
+                "versatil": "",
+                "adaptavel": ""
+              }
+            ],
+            "criticoM": 19,
+            "criticoX": 2,
+            "alcance": "short",
+            "tipoUso": "sim",
+            "propriedades": {
+              "ada": false,
+              "agi": false,
+              "alo": false,
+              "arr": true,
+              "dst": false,
+              "dup": false,
+              "mun": false,
+              "ver": false,
+              "adaptavel": false,
+              "agil": false,
+              "alongada": false,
+              "arremesso": true,
+              "ataqueDistancia": false,
+              "duasMaos": false,
+              "dupla": false,
+              "leve": true,
+              "municao": false,
+              "versatil": false,
+              "des": false
+            },
+            "ativacao": {
+              "custo": null,
+              "condicao": "",
+              "execucao": "",
+              "qtd": "",
+              "special": ""
+            },
+            "chatFlavor": "",
+            "consume": {
+              "type": "",
+              "target": "",
+              "amount": null,
+              "mpMultiplier": false
+            },
+            "proposito": "corpo-a-corpo",
+            "origin": "",
+            "tags": [],
+            "chatGif": "",
+            "upgrades": {
+              "melhoria1": "",
+              "melhoria2": "",
+              "melhoria3": "",
+              "melhoria4": "",
+              "material": "",
+              "encanto1": "",
+              "encanto2": "",
+              "encanto3": ""
+            },
+            "ataques": 0,
+            "proficiencia": "simples",
+            "empunhadura": "leve",
+            "size": "normal",
+            "rolltags": [],
+            "automationtags": [],
+            "enableAutoUpgrades": true
+          },
+          "ownership": {
+            "default": 0
+          },
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          },
+          "_id": "4qpbYcYrT5n8whFs"
+        }
+      ],
+      "effects": [],
+      "folder": "Ec5wueZ88B3RRSqD",
+      "sort": 0,
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "prototypeToken": {
+        "flags": {},
+        "name": "Trobo",
+        "displayName": 0,
+        "width": 2,
+        "height": 2,
+        "lockRotation": false,
+        "rotation": 0,
+        "actorLink": false,
+        "disposition": -1,
+        "displayBars": 0,
+        "bar1": {
+          "attribute": "attributes.pv"
+        },
+        "bar2": {
+          "attribute": "attributes.pm"
+        },
+        "randomImg": false,
+        "alpha": 1,
+        "light": {
+          "dim": 0,
+          "bright": 0,
+          "angle": 360,
+          "color": null,
+          "alpha": 1,
+          "animation": {
+            "speed": 5,
+            "intensity": 5,
+            "type": null,
+            "reverse": false
+          },
+          "coloration": 1,
+          "attenuation": 0.5,
+          "luminosity": 0.5,
+          "saturation": 0,
+          "contrast": 0,
+          "shadows": 0,
+          "darkness": {
+            "min": 0,
+            "max": 1
+          },
+          "negative": false,
+          "priority": 0
+        },
+        "texture": {
+          "src": "modules/guerra-artoniana-t20/assets/aventura-01/tokens/trobo.webp",
+          "tint": "#ffffff",
+          "scaleX": 1.2,
+          "scaleY": 1.2,
+          "anchorX": 0.5,
+          "anchorY": 0.5,
+          "fit": "contain",
+          "alphaThreshold": 0.75
+        },
+        "sight": {
+          "angle": 360,
+          "enabled": true,
+          "range": 30,
+          "brightness": 1,
+          "visionMode": "basic",
+          "color": null,
+          "attenuation": 0.1,
+          "saturation": 0,
+          "contrast": 0
+        },
+        "detectionModes": {},
+        "appendNumber": false,
+        "prependAdjective": false,
+        "occludable": {
+          "radius": 0
+        },
+        "ring": {
+          "enabled": false,
+          "colors": {
+            "ring": null,
+            "background": null
+          },
+          "effects": 1,
+          "subject": {
+            "scale": 1,
+            "texture": null
+          }
+        },
+        "turnMarker": {
+          "mode": 1,
+          "animation": null,
+          "src": null,
+          "disposition": false
+        },
+        "movementAction": null,
+        "depth": 2
+      },
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    }
+  ],
+  "combats": [],
+  "items": [],
+  "journal": [],
+  "scenes": [
+    {
+      "folder": "hteTXISv5bJt8dIl",
+      "name": "Cena 01 - Olhos na Escuridão",
+      "navigation": false,
+      "thumb": null,
+      "width": 4200,
+      "height": 3000,
+      "padding": 0,
+      "initial": {
+        "x": null,
+        "y": null,
+        "scale": null
+      },
+      "grid": {
+        "type": 1,
+        "size": 300,
+        "style": "solidLines",
+        "thickness": 1,
+        "color": "#000000",
+        "alpha": 0.2,
+        "distance": 1.5,
+        "units": "m"
+      },
+      "tokenVision": false,
+      "fog": {
+        "colors": {
+          "explored": null,
+          "unexplored": null
+        },
+        "mode": 0
+      },
+      "environment": {
+        "darknessLevel": 0,
+        "darknessLock": false,
+        "globalLight": {
+          "enabled": true,
+          "alpha": 0.5,
+          "bright": false,
+          "color": null,
+          "coloration": 1,
+          "luminosity": 0,
+          "saturation": 0,
+          "contrast": 0,
+          "shadows": 0,
+          "darkness": {
+            "min": 0,
+            "max": 1
+          }
+        },
+        "cycle": true,
+        "base": {
+          "hue": 0,
+          "intensity": 0,
+          "luminosity": 0,
+          "saturation": 0,
+          "shadows": 0
+        },
+        "dark": {
+          "hue": 0.7138888888888889,
+          "intensity": 0,
+          "luminosity": -0.25,
+          "saturation": 0,
+          "shadows": 0
+        }
+      },
+      "drawings": [],
+      "tokens": [],
+      "lights": [],
+      "notes": [],
+      "sounds": [],
+      "regions": [],
+      "tiles": [],
+      "walls": [],
+      "playlist": null,
+      "playlistSound": null,
+      "journal": null,
+      "journalEntryPage": null,
+      "weather": "",
+      "flags": {},
+      "navName": "",
+      "ownership": {
+        "default": 0
+      },
+      "shiftX": 0,
+      "shiftY": 0,
+      "levels": [
+        {
+          "_id": "defaultLevel0000",
+          "name": "Cena 01 - Olhos na Escuridão",
+          "background": {
+            "color": "#3d3846",
+            "src": "",
+            "tint": "#ffffff",
+            "alphaThreshold": 0.75
+          },
+          "elevation": {
+            "bottom": 0,
+            "top": null
+          },
+          "foreground": {
+            "src": null,
+            "tint": "#ffffff",
+            "alphaThreshold": 0.75
+          },
+          "fog": {
+            "src": null
+          },
+          "textures": {
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "offsetX": 0,
+            "offsetY": 0,
+            "fit": "fill",
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0
+          },
+          "visibility": {
+            "levels": []
+          },
+          "sort": 0,
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        }
+      ],
+      "initialLevel": "defaultLevel0000",
+      "transition": {
+        "type": null,
+        "duration": 1500,
+        "activeOnly": false
+      },
+      "templates": [],
+      "_id": "yTGkBOPblpg2KJK8",
+      "sort": 100000,
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    }
+  ],
+  "tables": [],
+  "macros": [],
+  "cards": [],
+  "playlists": [],
+  "folders": [
+    {
+      "type": "Actor",
+      "folder": null,
+      "name": "Guerra Artoniana",
+      "color": "#6b0606",
+      "sorting": "a",
+      "_id": "fzLCfWFm5kpwEjJ0",
+      "description": "",
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "type": "JournalEntry",
+      "folder": null,
+      "name": "Guerra Artoniana",
+      "color": "#6b0606",
+      "sorting": "a",
+      "_id": "OkYDJW80uJ5oBFVV",
+      "description": "",
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "type": "Scene",
+      "folder": null,
+      "name": "Guerra Artoniana",
+      "color": "#6b0606",
+      "sorting": "a",
+      "_id": "CrQayKHx3TBurroL",
+      "description": "",
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "type": "Actor",
+      "folder": "fzLCfWFm5kpwEjJ0",
+      "name": "01 - Olhos na Escuridão",
+      "color": "#c01c28",
+      "sorting": "a",
+      "_id": "Ec5wueZ88B3RRSqD",
+      "description": "",
+      "sort": 100000,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "type": "JournalEntry",
+      "folder": "OkYDJW80uJ5oBFVV",
+      "name": "01 - Olhos na Escuridão",
+      "color": "#c01c28",
+      "sorting": "a",
+      "_id": "VIhhxeqDBRdgvCCL",
+      "description": "",
+      "sort": 100000,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "type": "Scene",
+      "folder": "CrQayKHx3TBurroL",
+      "name": "01 - Olhos na Escuridão",
+      "color": "#c01c28",
+      "sorting": "a",
+      "_id": "hteTXISv5bJt8dIl",
+      "description": "",
+      "sort": 100000,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    }
+  ],
+  "folder": "c5tCPkBIulM1LPfe",
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_id": "MwGlmICzyLL42Vns",
+  "sort": 0
+}

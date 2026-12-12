@@ -1,0 +1,1079 @@
+{
+ "01": {
+  "title": "Olhos na Escuridão",
+  "printed": [
+   18,
+   31
+  ],
+  "pdf": [
+   22,
+   35
+  ],
+  "blocks": [
+   [
+    35,
+    "defeituoso menor",
+    "1/4",
+    21
+   ],
+   [
+    35,
+    "s   trobo",
+    "1",
+    14
+   ]
+  ]
+ },
+ "02": {
+  "title": "O Gabinete do Coronel Wortric",
+  "printed": [
+   32,
+   43
+  ],
+  "pdf": [
+   36,
+   47
+  ],
+  "blocks": [
+   [
+    44,
+    "fuga do Quartel",
+    "2",
+    50
+   ],
+   [
+    45,
+    "r,   lady alyssa",
+    "3",
+    30
+   ]
+  ]
+ },
+ "03": {
+  "title": "A Batalha de Karst",
+  "printed": [
+   44,
+   57
+  ],
+  "pdf": [
+   48,
+   61
+  ],
+  "blocks": [
+   [
+    53,
+    "",
+    "3",
+    170
+   ]
+  ]
+ },
+ "04": {
+  "title": "O Torneio dos Lordes",
+  "printed": [
+   58,
+   71
+  ],
+  "pdf": [
+   62,
+   75
+  ],
+  "blocks": [
+   [
+    72,
+    "Bossk/Vassk",
+    "2",
+    44
+   ],
+   [
+    72,
+    "jadão",
+    "3",
+    16
+   ],
+   [
+    73,
+    "katrina",
+    "2",
+    48
+   ],
+   [
+    73,
+    "glooop",
+    "2",
+    26
+   ],
+   [
+    73,
+    "r    cocatriz",
+    "3",
+    43
+   ],
+   [
+    74,
+    "dai-kabuto",
+    "4",
+    40
+   ],
+   [
+    74,
+    "makhs venn",
+    "5",
+    24
+   ],
+   [
+    74,
+    "Sir Walthon Bronze",
+    "5",
+    23
+   ],
+   [
+    75,
+    "Tigre-de-Hyninn",
+    "5",
+    36
+   ],
+   [
+    75,
+    "klunc",
+    "7",
+    26
+   ]
+  ]
+ },
+ "05": {
+  "title": "Confusão na Grande Valkaria",
+  "printed": [
+   72,
+   89
+  ],
+  "pdf": [
+   76,
+   93
+  ],
+  "blocks": [
+   [
+    90,
+    "“Clã da Lótus”",
+    "1/2",
+    12
+   ],
+   [
+    90,
+    "“Clã da Lótus”",
+    "2",
+    17
+   ],
+   [
+    90,
+    "do “Clã da Lótus”",
+    "5",
+    15
+   ],
+   [
+    90,
+    "Izumo, o Impiedoso",
+    "6",
+    36
+   ],
+   [
+    91,
+    "Makhs/Tarkhs Venn",
+    "6",
+    29
+   ],
+   [
+    91,
+    "Capanga Blasanov",
+    "1",
+    12
+   ],
+   [
+    91,
+    "Caçador Blasanov",
+    "2",
+    31
+   ],
+   [
+    91,
+    "s    Sacerdote de Hyninn",
+    "2",
+    60
+   ],
+   [
+    92,
+    "Paollus",
+    "14",
+    46
+   ],
+   [
+    93,
+    "lady alyssa, experiente",
+    "5",
+    24
+   ],
+   [
+    93,
+    "kasumi",
+    "8",
+    39
+   ]
+  ]
+ },
+ "06": {
+  "title": "O Retorno da Rainha",
+  "printed": [
+   90,
+   103
+  ],
+  "pdf": [
+   94,
+   107
+  ],
+  "blocks": [
+   [
+    106,
+    "pirata",
+    "1/2",
+    36
+   ],
+   [
+    106,
+    "Nargom Mandíbula",
+    "7",
+    33
+   ],
+   [
+    106,
+    "Salgueiro Chorão",
+    "8",
+    28
+   ],
+   [
+    107,
+    "Gigante Bicéfalo",
+    "10",
+    20
+   ],
+   [
+    107,
+    "Senhor Porrada",
+    "11",
+    34
+   ]
+  ]
+ },
+ "07": {
+  "title": "O Castelo do Leão",
+  "printed": [
+   104,
+   119
+  ],
+  "pdf": [
+   108,
+   123
+  ],
+  "blocks": [
+   [
+    118,
+    "desabamento",
+    "4",
+    166
+   ],
+   [
+    120,
+    "Defeituosos Menores",
+    "4",
+    39
+   ],
+   [
+    120,
+    "Lady Alyssa",
+    "6",
+    29
+   ],
+   [
+    121,
+    "Sir Thuranald",
+    "6",
+    20
+   ],
+   [
+    122,
+    "Reggar Wortric",
+    "7",
+    1
+   ],
+   [
+    122,
+    "",
+    "10",
+    46
+   ]
+  ]
+ },
+ "08": {
+  "title": "Nós Somos os Campeões",
+  "printed": [
+   122,
+   126
+  ],
+  "pdf": [
+   126,
+   130
+  ],
+  "blocks": []
+ },
+ "09": {
+  "title": "Viva Svalas Livre!",
+  "printed": [
+   127,
+   131
+  ],
+  "pdf": [
+   131,
+   135
+  ],
+  "blocks": []
+ },
+ "10": {
+  "title": "A Trinca",
+  "printed": [
+   132,
+   141
+  ],
+  "pdf": [
+   136,
+   145
+  ],
+  "blocks": [
+   [
+    143,
+    "Sahuagin Predador",
+    "1",
+    18
+   ],
+   [
+    143,
+    "Sahuagin Metamorfo",
+    "3",
+    24
+   ],
+   [
+    143,
+    "Sahuagin Capitão",
+    "5",
+    25
+   ],
+   [
+    143,
+    "Bando Pirata",
+    "6",
+    12
+   ],
+   [
+    143,
+    "Capitão Espinha",
+    "10",
+    45
+   ],
+   [
+    144,
+    "",
+    "10",
+    67
+   ],
+   [
+    144,
+    "Goblin de Sombreiro",
+    "2",
+    20
+   ],
+   [
+    145,
+    "Sombreiro Líder",
+    "6",
+    26
+   ],
+   [
+    145,
+    "Pistoleiro",
+    "2",
+    18
+   ],
+   [
+    145,
+    "Líder Pistoleiro",
+    "4",
+    30
+   ],
+   [
+    145,
+    "(Em dívida com Tenebra)",
+    "13",
+    43
+   ]
+  ]
+ },
+ "11": {
+  "title": "A Queda de Shivara",
+  "printed": [
+   144,
+   157
+  ],
+  "pdf": [
+   148,
+   161
+  ],
+  "blocks": [
+   [
+    160,
+    "Cavaleiro finntroll",
+    "7",
+    58
+   ],
+   [
+    161,
+    "Horda Mycotann",
+    "12",
+    24
+   ],
+   [
+    161,
+    "Tanaloom",
+    "13",
+    54
+   ]
+  ]
+ },
+ "12": {
+  "title": "A Batalha de Svalas",
+  "printed": [
+   158,
+   167
+  ],
+  "pdf": [
+   162,
+   171
+  ],
+  "blocks": [
+   [
+    166,
+    "",
+    "9",
+    147
+   ],
+   [
+    168,
+    "Cão Teravith",
+    "2",
+    43
+   ],
+   [
+    168,
+    "Guerra Veterano",
+    "6",
+    35
+   ],
+   [
+    169,
+    "Soldado Blindado",
+    "5",
+    31
+   ],
+   [
+    169,
+    "Krozzyn",
+    "5",
+    20
+   ],
+   [
+    169,
+    "o    Assalto veterano",
+    "7",
+    83
+   ],
+   [
+    170,
+    "Caçador de Impuros",
+    "8",
+    39
+   ],
+   [
+    170,
+    "Reconhecimento",
+    "5",
+    19
+   ],
+   [
+    171,
+    "Companhia blindada",
+    "9",
+    22
+   ],
+   [
+    171,
+    "Leonn Jäger",
+    "10",
+    56
+   ]
+  ]
+ },
+ "13a": {
+  "title": "A Batalha de Norm",
+  "printed": [
+   168,
+   185
+  ],
+  "pdf": [
+   172,
+   189
+  ],
+  "blocks": [
+   [
+    173,
+    "Jornada até Bielefeld",
+    "4",
+    170
+   ],
+   [
+    185,
+    "",
+    "12",
+    170
+   ],
+   [
+    187,
+    "Guarda Palaciano",
+    "3",
+    15
+   ],
+   [
+    187,
+    "Grupo de Assalto",
+    "4",
+    29
+   ],
+   [
+    188,
+    "Lorde Wynborn",
+    "5",
+    19
+   ],
+   [
+    188,
+    "Ginete Purista",
+    "6",
+    42
+   ],
+   [
+    189,
+    "Ivan Zogarov",
+    "10",
+    47
+   ],
+   [
+    189,
+    "Harghan Trozik",
+    "11",
+    42
+   ]
+  ]
+ },
+ "13b": {
+  "title": "A Batalha de Hippiontar",
+  "printed": [
+   186,
+   207
+  ],
+  "pdf": [
+   190,
+   211
+  ],
+  "blocks": [
+   [
+    191,
+    "Jornada até Namalkah",
+    "4",
+    170
+   ],
+   [
+    206,
+    "",
+    "11",
+    154
+   ],
+   [
+    208,
+    "Tengu Bandoleiro",
+    "6",
+    20
+   ],
+   [
+    208,
+    "Ogro Caçador",
+    "7",
+    23
+   ],
+   [
+    208,
+    "Golem de Nor Grande",
+    "8",
+    24
+   ],
+   [
+    208,
+    "Orc Mutante Superior",
+    "10",
+    21
+   ],
+   [
+    208,
+    "Diligência Dracônica",
+    "12",
+    24
+   ],
+   [
+    209,
+    "Equidna Helicoide",
+    "12",
+    73
+   ],
+   [
+    210,
+    "Corvo de Krauser",
+    "13",
+    31
+   ],
+   [
+    211,
+    "Finntroll Renegado",
+    "8",
+    55
+   ],
+   [
+    211,
+    "Coronel Henrik Zuraw",
+    "10",
+    37
+   ]
+  ]
+ },
+ "13c": {
+  "title": "A Batalha de Zakharin",
+  "printed": [
+   208,
+   223
+  ],
+  "pdf": [
+   212,
+   227
+  ],
+  "blocks": [
+   [
+    213,
+    "Jornada até Zakharov",
+    "4",
+    170
+   ],
+   [
+    220,
+    "Escalando o ARQUEMIS-A",
+    "12",
+    170
+   ],
+   [
+    222,
+    "Escapar da Explosão",
+    "12",
+    170
+   ],
+   [
+    224,
+    "",
+    "11",
+    55
+   ],
+   [
+    225,
+    "ARQUEMIS-A",
+    "15",
+    41
+   ],
+   [
+    225,
+    "a    da Ordem Magibélica",
+    "13",
+    108
+   ],
+   [
+    226,
+    "Ginete de Serpe",
+    "6",
+    31
+   ],
+   [
+    226,
+    "Purista Veterano",
+    "4",
+    16
+   ],
+   [
+    227,
+    "Arcano de Guerra",
+    "4",
+    44
+   ],
+   [
+    227,
+    "Guerra Veterano",
+    "11",
+    65
+   ]
+  ]
+ },
+ "14": {
+  "title": "Entre o Cetro e a Fogueira",
+  "printed": [
+   224,
+   245
+  ],
+  "pdf": [
+   228,
+   249
+  ],
+  "blocks": [
+   [
+    247,
+    "Soldado Mecânico",
+    "3",
+    18
+   ],
+   [
+    247,
+    "Turba Linchadora",
+    "10",
+    13
+   ],
+   [
+    247,
+    "Ahik Gravardes",
+    "12",
+    41
+   ],
+   [
+    247,
+    "Assassino Espinha",
+    "12",
+    62
+   ],
+   [
+    248,
+    "Gárgula Abascanta",
+    "12",
+    32
+   ],
+   [
+    248,
+    "da Mantícora",
+    "8",
+    17
+   ],
+   [
+    248,
+    "da Mantícora",
+    "8",
+    16
+   ],
+   [
+    249,
+    "Graath Veterano",
+    "9",
+    31
+   ],
+   [
+    249,
+    "Assassino do Graath",
+    "12",
+    43
+   ]
+  ]
+ },
+ "15": {
+  "title": "Malditos Nobres!",
+  "printed": [
+   246,
+   261
+  ],
+  "pdf": [
+   250,
+   265
+  ],
+  "blocks": [
+   [
+    253,
+    "Fuga do Bosque",
+    "12",
+    170
+   ],
+   [
+    265,
+    "Sazin Kozar",
+    "11",
+    20
+   ],
+   [
+    265,
+    "Escolta de Elite",
+    "12",
+    36
+   ],
+   [
+    265,
+    "Thuvalinn Letra Fria",
+    "13",
+    36
+   ]
+  ]
+ },
+ "16": {
+  "title": "A Batalha do Iörvaen",
+  "printed": [
+   262,
+   281
+  ],
+  "pdf": [
+   266,
+   285
+  ],
+  "blocks": [
+   [
+    277,
+    "",
+    "14",
+    100
+   ],
+   [
+    278,
+    "",
+    "15",
+    170
+   ],
+   [
+    281,
+    "",
+    "19",
+    110
+   ],
+   [
+    285,
+    "Zogarov, veterano",
+    "11",
+    38
+   ],
+   [
+    285,
+    "o    Vikras Klinsmann",
+    "14",
+    37
+   ]
+  ]
+ },
+ "17": {
+  "title": "Ecos do Passado",
+  "printed": [
+   290,
+   303
+  ],
+  "pdf": [
+   294,
+   307
+  ],
+  "blocks": [
+   [
+    305,
+    "Arquinavegante",
+    "17",
+    141
+   ],
+   [
+    306,
+    "Maryx Corta-Sangue",
+    "17",
+    56
+   ],
+   [
+    307,
+    "Soldado Superior",
+    "17",
+    30
+   ]
+  ]
+ },
+ "18": {
+  "title": "Fantasma de Aço",
+  "printed": [
+   304,
+   313
+  ],
+  "pdf": [
+   308,
+   317
+  ],
+  "blocks": [
+   [
+    310,
+    "Chuva de meteoros",
+    "15",
+    170
+   ],
+   [
+    317,
+    "Optix",
+    "17",
+    79
+   ]
+  ]
+ },
+ "19a": {
+  "title": "Reino dos Monstros",
+  "printed": [
+   314,
+   327
+  ],
+  "pdf": [
+   318,
+   331
+  ],
+  "blocks": [
+   [
+    329,
+    "Krazag",
+    "19",
+    70
+   ],
+   [
+    329,
+    "s   Povo-Escorpião",
+    "7",
+    22
+   ],
+   [
+    330,
+    "Oook-gak",
+    "17",
+    24
+   ],
+   [
+    330,
+    "Mizra",
+    "17",
+    60
+   ],
+   [
+    331,
+    "Razza’Kham",
+    "17",
+    22
+   ],
+   [
+    331,
+    "Vurix",
+    "18",
+    89
+   ]
+  ]
+ },
+ "19b": {
+  "title": "Reino Sombrio",
+  "printed": [
+   328,
+   337
+  ],
+  "pdf": [
+   332,
+   341
+  ],
+  "blocks": [
+   [
+    340,
+    "Entessombra",
+    "14",
+    40
+   ],
+   [
+    340,
+    "Falange de Kazymir",
+    "12",
+    16
+   ],
+   [
+    340,
+    "Horda Zumbi",
+    "18",
+    21
+   ],
+   [
+    341,
+    "Necrodraco Zumbi",
+    "14",
+    33
+   ],
+   [
+    341,
+    "Shivara das Trevas",
+    "19",
+    60
+   ]
+  ]
+ },
+ "20": {
+  "title": "O Cerco de Valkaria",
+  "printed": [
+   338,
+   355
+  ],
+  "pdf": [
+   342,
+   359
+  ],
+  "blocks": [
+   [
+    352,
+    "",
+    "17",
+    90
+   ],
+   [
+    353,
+    "Assalto à base do vilão",
+    "20",
+    170
+   ],
+   [
+    358,
+    "Avatar de Nimb",
+    "20",
+    56
+   ],
+   [
+    358,
+    "Conselho Finntroll",
+    "20",
+    74
+   ],
+   [
+    359,
+    "hermann Von Krauser",
+    "20",
+    50
+   ],
+   [
+    359,
+    "com shorder",
+    "20",
+    35
+   ]
+  ]
+ }
+}

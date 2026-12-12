@@ -12,15 +12,25 @@ import gridtools as gt
 from PIL import Image
 spec = json.load(open(sys.argv[1], encoding='utf-8'))
 N = str(spec.get('code') or spec['number']); work = Path(spec.get('work', '/tmp/sbh'))
-B = sb.blocks(spec['pdf'], spec['pages'][0], spec['pages'][1])
-skip = set(spec.get('skip', []))
-B = [b for i, b in enumerate(B) if i not in skip]
-# criaturas: [nome, token] segue a ordem dos blocos; [nome, token, {"copy": i}] reaproveita o bloco i (ex.: gêmeos)
-real = [c for c in spec['creatures'] if not (len(c) > 2 and isinstance(c[2], dict) and 'copy' in c[2])]
-if len(B) != len(real):
-    print('ATENÇÃO: blocos encontrados', len(B), '!= criaturas na especificação', len(real))
-    for i, (p_, n_, nd_, L_) in enumerate(B): print('  ', i, p_, repr(n_), 'ND', nd_, len(L_))
-    sys.exit(1)
+def read_source(src):
+    """Lê os blocos de uma fonte {pdf, pages, skip, creatures}; [nome, token, {"copy": i}] reaproveita o bloco i da mesma fonte."""
+    B = sb.blocks(src['pdf'], src['pages'][0], src['pages'][1])
+    skip = set(src.get('skip', []))
+    B = [b for i, b in enumerate(B) if i not in skip]
+    real = [c for c in src['creatures'] if not (len(c) > 2 and isinstance(c[2], dict) and 'copy' in c[2])]
+    if len(B) != len(real):
+        print('ATENÇÃO: blocos encontrados', len(B), '!= criaturas na especificação', len(real), '| fonte', Path(src['pdf']).name, src['pages'])
+        for i, (p_, n_, nd_, L_) in enumerate(B): print('  ', i, p_, repr(n_), 'ND', nd_, len(L_))
+        sys.exit(1)
+    res = []; idx = 0
+    for c in src['creatures']:
+        name, tok = c[0], c[1]
+        if len(c) > 2 and isinstance(c[2], dict) and 'copy' in c[2]:
+            p_, n_, nd_, L_ = B[c[2]['copy']]
+        else:
+            p_, n_, nd_, L_ = B[idx]; idx += 1
+        res.append({'name': name, 'token': tok, 'page': p_, 'nd': nd_, 'text': clean_block(L_, name, nd_)})
+    return res
 def clean_block(L, name, nd):
     lines = []
     for l in L:
@@ -29,14 +39,14 @@ def clean_block(L, name, nd):
         lines.append(l)
     lines[0] = f'{name} ND {nd}'
     return '\n'.join(lines)
-out = []; idx = 0
-for c in spec['creatures']:
-    name, tok = c[0], c[1]
-    if len(c) > 2 and isinstance(c[2], dict) and 'copy' in c[2]:
-        p_, n_, nd_, L_ = B[c[2]['copy']]
-    else:
-        p_, n_, nd_, L_ = B[idx]; idx += 1
-    out.append({'name': name, 'token': tok, 'page': p_, 'nd': nd_, 'text': clean_block(L_, name, nd_)})
+out = read_source(spec) if spec.get('creatures') else []
+for src in spec.get('sources', []):          # fichas de outras fontes (ex.: livro básico do Tormenta20)
+    out += read_source(src)
+for n_ in spec.get('npcs', []):              # NPC sem ficha no livro: só nome e imagem
+    out.append({'name': n_[0], 'token': n_[1], 'page': 0, 'nd': '', 'text': '', 'npc': True})
+for t_ in spec.get('tabela', []):            # inimigo de quadro resumido: só Def, resistências e ataque
+    out.append({'name': t_['name'], 'token': t_.get('token'), 'page': 0, 'nd': '', 'tabela': True,
+                'text': f"{t_['name']} ND\nDefesa {t_['def']}, Fort {t_['fort']}, Ref {t_['ref']}, Von {t_['von']}\nCorpo a Corpo {t_['atk']}."})
 json.dump(out, open(work / f'blocks{N}.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 maps = []
 for m in spec['maps']:

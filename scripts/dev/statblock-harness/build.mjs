@@ -145,7 +145,7 @@ export async function buildActor(block,opts={}){
   }
   const struct=P.filter(p=>['head','label'].includes(p.kind)).map(p=>p.text);
   const r=await parse(struct.join('\n'));
-  const s=r.schema, log=r.log.filter(l=>!l.success&&!/Imunidades|Armas|Deslocamentos/.test(l.message)).map(l=>l.message);
+  const s=r.schema; if(block.npc||block.tabela) s.attributes.nd=block.nd||'0'; const log=r.log.filter(l=>!l.success&&!/Imunidades|Armas|Deslocamentos/.test(l.message)).map(l=>l.message);
   // movimento: primeiro "Deslocamento"
   const mv=struct.find(l=>/^DESLOCAMENTO/i.test(l));
   if(mv){

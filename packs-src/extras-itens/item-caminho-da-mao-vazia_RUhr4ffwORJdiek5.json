@@ -1,0 +1,66 @@
+{
+  "name": "Caminho da Mão Vazia",
+  "type": "poder",
+  "img": "icons/svg/combat.svg",
+  "effects": [],
+  "flags": {},
+  "system": {
+    "description": {
+      "value": "<p>Você pode gastar uma ação de movimento e 1 PM para fazer uma coreografia que parece uma dança, mas esconde técnicas que o preparam para a luta. Até o fim da cena, sempre que faz um teste de ataque desarmado, você rola dois dados e usa o melhor resultado.</p><p><strong>Pré-requisitos:</strong> habilidade Briga ou Estilo Desarmado, Sab 1, ser treinado por Kasumi.</p>",
+      "unidentified": ""
+    },
+    "source": "Guerra Artoniana, p. 85",
+    "ativacao": {
+      "execucao": "move",
+      "custo": 1,
+      "qtd": "",
+      "condicao": "",
+      "special": ""
+    },
+    "duracao": {
+      "value": 0,
+      "units": "scene",
+      "special": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+      "pericia": "",
+      "atributo": "",
+      "bonus": 0,
+      "txt": ""
+    },
+    "rolls": [],
+    "tipo": "combate",
+    "subtipo": "",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [],
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+  },
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "folder": "WoK8hmk2vziM6b8Q",
+  "ownership": {
+    "default": 0
+  },
+  "sort": 300000,
+  "_id": "RUhr4ffwORJdiek5",
+  "_key": "!items!RUhr4ffwORJdiek5"
+}

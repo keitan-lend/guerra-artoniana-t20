@@ -26,5 +26,34 @@
   {
    "name": "Fuga do Quartel de Warton"
   }
+ ],
+ "sources": [
+  {
+   "pdf": "/mnt/user-data/uploads/T20-Basico29092026-v1_3.pdf",
+   "pages": [
+    300,
+    300
+   ],
+   "skip": [
+    2
+   ],
+   "creatures": [
+    [
+     "Recruta Purista",
+     null
+    ],
+    [
+     "Soldado Purista",
+     null
+    ],
+    [
+     "Turstin Dammeran",
+     "turstin-dammeran",
+     {
+      "copy": 1
+     }
+    ]
+   ]
+  }
  ]
 }

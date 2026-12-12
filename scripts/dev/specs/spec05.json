@@ -70,5 +70,29 @@
   {
    "name": "Armazém do Clã da Lótus"
   }
+ ],
+ "sources": [
+  {
+   "pdf": "/mnt/user-data/uploads/T20-Guerra-Artoniana-v1_2.pdf",
+   "pages": [
+    35,
+    35
+   ],
+   "skip": [
+    0
+   ],
+   "creatures": [
+    [
+     "Trobo",
+     "aventura-01/tokens/trobo"
+    ]
+   ]
+  }
+ ],
+ "npcs": [
+  [
+   "So-Dak",
+   "so-dak"
+  ]
  ]
 }

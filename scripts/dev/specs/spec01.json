@@ -1,3 +1,75 @@
-{"code":"01","number":1,"title":"Olhos na Escuridão","pdf":"/mnt/user-data/uploads/T20-Guerra-Artoniana-v1_2.pdf","pages":[35,35],"work":"/tmp/sbh",
- "creatures":[["Defeituoso Menor","defeituoso-menor"],["Trobo","trobo"]],
- "handouts":[],"maps":[{"name":"Cena 01 - Olhos na Escuridão"}]}
+{
+ "code": "01",
+ "number": 1,
+ "title": "Olhos na Escuridão",
+ "pdf": "/mnt/user-data/uploads/T20-Guerra-Artoniana-v1_2.pdf",
+ "pages": [
+  35,
+  35
+ ],
+ "work": "/tmp/sbh",
+ "creatures": [
+  [
+   "Defeituoso Menor",
+   "defeituoso-menor"
+  ],
+  [
+   "Trobo",
+   "trobo"
+  ]
+ ],
+ "handouts": [],
+ "maps": [
+  {
+   "name": "Nas Fronteiras - Trobos"
+  },
+  {
+   "name": "A Torre do Barão - Defeituosos"
+  },
+  {
+   "name": "Carroça em Fuga - Troll das Cavernas"
+  }
+ ],
+ "sources": [
+  {
+   "pdf": "/mnt/user-data/uploads/T20-Basico29092026-v1_3.pdf",
+   "pages": [
+    315,
+    315
+   ],
+   "creatures": [
+    [
+     "Troll das Cavernas",
+     null
+    ]
+   ]
+  }
+ ],
+ "npcs": [
+  [
+   "Lady Ayleth",
+   "lady-ayleth"
+  ],
+  [
+   "Isilgro Coração de Ouro",
+   "isilgro-coracao-de-ouro"
+  ],
+  [
+   "Almuth Benkhart",
+   "almuth-benkhart"
+  ],
+  [
+   "Phryxos Filho de Goblin",
+   "phryxos-filho-de-goblin"
+  ],
+  [
+   "Lasus de Gallien",
+   "lasus-de-gallien"
+  ],
+  [
+   "Barão Abelard",
+   "barao-abelard"
+  ]
+ ],
+ "auto_handouts": true
+}

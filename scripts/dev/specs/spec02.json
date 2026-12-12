@@ -1,0 +1,30 @@
+{
+ "code": "02",
+ "number": 2,
+ "title": "O Gabinete do Coronel Wortric",
+ "pdf": "/mnt/user-data/uploads/T20-Guerra-Artoniana-v1_2.pdf",
+ "pages": [
+  36,
+  47
+ ],
+ "work": "/tmp/sbh",
+ "skip": [
+  0
+ ],
+ "creatures": [
+  [
+   "Lady Alyssa",
+   "lady-alyssa"
+  ]
+ ],
+ "auto_handouts": true,
+ "handouts": [],
+ "maps": [
+  {
+   "name": "Estrada para Warton"
+  },
+  {
+   "name": "Fuga do Quartel de Warton"
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "code": "03",
+ "number": 3,
+ "title": "A Batalha de Karst",
+ "pdf": "/mnt/user-data/uploads/T20-Guerra-Artoniana-v1_2.pdf",
+ "pages": [
+  48,
+  61
+ ],
+ "work": "/tmp/sbh",
+ "skip": [
+  0
+ ],
+ "creatures": [],
+ "auto_handouts": true,
+ "handouts": [],
+ "maps": [
+  {
+   "name": "Karst - Muros do Castelo"
+  },
+  {
+   "name": "Karst - Pátio do Castelo"
+  },
+  {
+   "name": "Karst - Dentro do Castelo"
+  },
+  {
+   "name": "Karst - Exército Purista"
+  },
+  {
+   "name": "Fronteira Fechada de Yudennach"
+  }
+ ]
+}

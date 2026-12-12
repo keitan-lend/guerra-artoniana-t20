@@ -24,7 +24,9 @@ if len(B) != len(real):
 def clean_block(L, name, nd):
     lines = []
     for l in L:
-        l = re.sub(r'^\s+', '', l); l = re.sub(r'^[a-zA-Z]\s{3,}', '', l); lines.append(l)
+        l = re.sub(r'^\s+', '', l); l = re.sub(r'^[a-zA-Z0-9]\s{3,}', '', l)
+        if re.fullmatch(r'[\W\d]{0,2}', l.strip()) and lines: continue      # ruído de coluna: ',' '1' soltos
+        lines.append(l)
     lines[0] = f'{name} ND {nd}'
     return '\n'.join(lines)
 out = []; idx = 0
@@ -53,6 +55,10 @@ if det:
         if not m.get('detected') and m['size'] != 70:        # herda dos mapas irmãos (mesmo modelo de página)
             m['ox']=round(statistics.median(x['ox'] for x in det),1); m['oy']=round(statistics.median(x['oy'] for x in det),1); m['size']=round(statistics.median(x['size'] for x in det),1)
 for m in maps: m.pop('detected', None)
-cfg = {'code': N, 'number': N, 'title': spec['title'], 'actors': str(work / f'actors{N}.json'), 'seed': f'ga-{N}', 'handouts': spec['handouts'], 'maps': maps}
+handouts = spec['handouts']
+if spec.get('auto_handouts'):      # uma página de diário por ilustração extraída do PDF (nome provisório: página impressa)
+    idx = json.load(open(Path(__file__).resolve().parent.parent.parent / 'assets' / 'index.json', encoding='utf-8'))
+    handouts = [[f"Ilustração (p. {x['page'] - 4})", Path(x['file']).stem] for x in sorted(idx, key=lambda x: x['page']) if x['cap'] == N and x['kind'] == 'handouts']
+cfg = {'code': N, 'number': N, 'title': spec['title'], 'actors': str(work / f'actors{N}.json'), 'seed': f'ga-{N}', 'handouts': handouts, 'maps': maps}
 json.dump(cfg, open(work / f'cfg{N}.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print(f'{len(out)} blocos | mapas:', [(m['name'], m['size'], m['ox'], m['oy']) for m in maps])

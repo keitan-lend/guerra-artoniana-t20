@@ -1,0 +1,2265 @@
+{
+  "_key": "!adventures!JyQe8PtGZW8eNHzX",
+  "name": "O Gabinete do Coronel Wortric",
+  "img": "modules/guerra-artoniana-t20/assets/aventura-02/capa.webp",
+  "caption": "Jornada Heroica: Guerra Artoniana, Aventura 02 - O Gabinete do Coronel Wortric",
+  "description": "<p style=\"text-align:justify\"></p>",
+  "actors": [
+    {
+      "_id": "gOap6EjDo9nwbDmM",
+      "name": "Lady Alyssa",
+      "type": "npc",
+      "img": "modules/guerra-artoniana-t20/assets/aventura-02/tokens/lady-alyssa.webp",
+      "system": {
+        "atributos": {
+          "for": {
+            "value": 0,
+            "bonus": 0,
+            "base": 2,
+            "racial": 0
+          },
+          "des": {
+            "value": 0,
+            "bonus": 0,
+            "base": 4,
+            "racial": 0
+          },
+          "con": {
+            "value": 0,
+            "bonus": 0,
+            "base": 1,
+            "racial": 0
+          },
+          "int": {
+            "value": 0,
+            "bonus": 0,
+            "base": 1,
+            "racial": 0
+          },
+          "sab": {
+            "value": 0,
+            "bonus": 0,
+            "base": 1,
+            "racial": 0
+          },
+          "car": {
+            "value": 0,
+            "bonus": 0,
+            "base": 1,
+            "racial": 0
+          }
+        },
+        "attributes": {
+          "cd": 20,
+          "pv": {
+            "value": 95,
+            "min": -500,
+            "max": 95,
+            "temp": 0
+          },
+          "pm": {
+            "value": 0,
+            "min": 0,
+            "max": 0,
+            "temp": 0
+          },
+          "movement": {
+            "burrow": {
+              "base": 0,
+              "bonus": []
+            },
+            "climb": {
+              "base": 0,
+              "bonus": []
+            },
+            "fly": {
+              "base": 0,
+              "bonus": []
+            },
+            "swim": {
+              "base": 0,
+              "bonus": []
+            },
+            "walk": {
+              "base": 12,
+              "bonus": []
+            },
+            "unit": "m",
+            "hover": false,
+            "tags": []
+          },
+          "defesa": {
+            "base": 18,
+            "value": 0,
+            "outros": 0,
+            "atributo": "des",
+            "pda": 0,
+            "bonus": [],
+            "condi": 0
+          },
+          "sentidos": {
+            "value": [
+              "penumbra"
+            ],
+            "custom": ""
+          },
+          "conjuracao": "int",
+          "nivel": {
+            "value": 1,
+            "xp": {
+              "value": 0,
+              "pct": 0,
+              "proximo": 0
+            }
+          },
+          "nd": "3",
+          "carga": {
+            "value": 0,
+            "base": 10,
+            "bonus": [],
+            "max": 0,
+            "pct": 0,
+            "encumbered": false,
+            "atributo": "for",
+            "limit": 0
+          },
+          "treino": 0
+        },
+        "detalhes": {
+          "biography": {
+            "value": "",
+            "public": ""
+          },
+          "raca": "Média",
+          "tipo": "hum",
+          "divindade": "",
+          "equipamento": "",
+          "resistencias": "imunidade a encantamento",
+          "tesouro": "Padrão.",
+          "role": "solo",
+          "origem": "",
+          "ataquescac": "Arco élfico x2 +14 (1d6+4).",
+          "movimento": "",
+          "ataquesad": "Arco élfico x2 +14 (1d8+6, x3)."
+        },
+        "tracos": {
+          "tamanho": "gra",
+          "resistencias": {
+            "perda": {
+              "value": 0,
+              "base": 0,
+              "bonus": [],
+              "imunidade": false,
+              "vulnerabilidade": false,
+              "excecao": 0,
+              "danoPorDado": false
+            },
+            "acido": {
+              "value": 0,
+              "base": 0,
+              "bonus": [],
+              "imunidade": false,
+              "vulnerabilidade": false,
+              "excecao": 0,
+              "danoPorDado": false
+            },
+            "corte": {
+              "value": 0,
+              "base": 0,
+              "bonus": [],
+              "imunidade": false,
+              "vulnerabilidade": false,
+              "excecao": 0,
+              "danoPorDado": false
+            },
+            "eletricidade": {
+              "value": 0,
+              "base": 0,
+              "bonus": [],
+              "imunidade": false,
+              "vulnerabilidade": false,
+              "excecao": 0,
+              "danoPorDado": false
+            },
+            "essencia": {
+              "value": 0,
+              "base": 0,
+              "bonus": [],
+              "imunidade": false,
+              "vulnerabilidade": false,
+              "excecao": 0,
+              "danoPorDado": false
+            },
+            "fogo": {
+              "value": 0,
+              "base": 0,
+              "bonus": [],
+              "imunidade": false,
+              "vulnerabilidade": false,
+              "excecao": 0,
+              "danoPorDado": false
+            },
+            "frio": {
+              "value": 0,
+              "base": 0,
+              "bonus": [],
+              "imunidade": false,
+              "vulnerabilidade": false,
+              "excecao": 0,
+              "danoPorDado": false
+            },
+            "impacto": {
+              "value": 0,
+              "base": 0,
+              "bonus": [],
+              "imunidade": false,
+              "vulnerabilidade": false,
+              "excecao": 0,
+              "danoPorDado": false
+            },
+            "luz": {
+              "value": 0,
+              "base": 0,
+              "bonus": [],
+              "imunidade": false,
+              "vulnerabilidade": false,
+              "excecao": 0,
+              "danoPorDado": false
+            },
+            "psiquico": {
+              "value": 0,
+              "base": 0,
+              "bonus": [],
+              "imunidade": false,
+              "vulnerabilidade": false,
+              "excecao": 0,
+              "danoPorDado": false
+            },
+            "perfuracao": {
+              "value": 0,
+              "base": 0,
+              "bonus": [],
+              "imunidade": false,
+              "vulnerabilidade": false,
+              "excecao": 0,
+              "danoPorDado": false
+            },
+            "trevas": {
+              "value": 0,
+              "base": 0,
+              "bonus": [],
+              "imunidade": false,
+              "vulnerabilidade": false,
+              "excecao": 0,
+              "danoPorDado": false
+            },
+            "dano": {
+              "value": 0,
+              "imunidade": false,
+              "vulnerabilidade": false,
+              "base": 0,
+              "bonus": [],
+              "excecao": 0,
+              "danoPorDado": false
+            }
+          },
+          "ic": {
+            "value": [],
+            "custom": ""
+          },
+          "idiomas": {
+            "value": [
+              "comum"
+            ]
+          },
+          "profArmaduras": {
+            "value": []
+          },
+          "profArmas": {
+            "value": []
+          }
+        },
+        "dinheiro": {
+          "tl": 0,
+          "to": 0,
+          "tp": 0,
+          "tc": 0
+        },
+        "resources": {
+          "primary": {
+            "value": 0,
+            "max": 0,
+            "label": "Recurso 1"
+          },
+          "secondary": {
+            "value": 0,
+            "max": 0,
+            "label": "Recurso 2"
+          },
+          "tertiary": {
+            "value": 0,
+            "max": 0,
+            "label": "Recurso 3"
+          },
+          "deathsave": {
+            "value": 0,
+            "max": 3,
+            "label": "Falha na Morte"
+          },
+          "shadow": {
+            "value": 0,
+            "max": 5,
+            "label": "Pontos de Sombra"
+          },
+          "catarse": {
+            "value": 0,
+            "max": 3,
+            "label": "Catarse"
+          }
+        },
+        "pericias": {
+          "acro": {
+            "value": 7,
+            "atributo": "des",
+            "outros": 2,
+            "treinado": true
+          },
+          "ades": {
+            "atributo": "car",
+            "outros": 0,
+            "treinado": false,
+            "st": false,
+            "pda": false,
+            "size": false,
+            "custom": false,
+            "label": ""
+          },
+          "atle": {
+            "value": 5,
+            "atributo": "for",
+            "outros": 2,
+            "treinado": true
+          },
+          "atua": {
+            "atributo": "car",
+            "outros": 0,
+            "treinado": false,
+            "st": false,
+            "pda": false,
+            "size": false,
+            "custom": false,
+            "label": ""
+          },
+          "cava": {
+            "value": 7,
+            "atributo": "des",
+            "outros": 0,
+            "treinado": true
+          },
+          "conh": {
+            "atributo": "int",
+            "outros": 0,
+            "treinado": false,
+            "st": false,
+            "pda": false,
+            "size": false,
+            "custom": false,
+            "label": ""
+          },
+          "cura": {
+            "atributo": "sab",
+            "outros": 0,
+            "treinado": false,
+            "st": false,
+            "pda": false,
+            "size": false,
+            "custom": false,
+            "label": ""
+          },
+          "dipl": {
+            "atributo": "car",
+            "outros": 0,
+            "treinado": false,
+            "st": false,
+            "pda": false,
+            "size": false,
+            "custom": false,
+            "label": ""
+          },
+          "enga": {
+            "value": 4,
+            "atributo": "car",
+            "outros": 0,
+            "treinado": true
+          },
+          "fort": {
+            "value": 4,
+            "atributo": "con",
+            "outros": 3,
+            "treinado": true
+          },
+          "furt": {
+            "value": 5,
+            "atributo": "des",
+            "outros": 2,
+            "treinado": true
+          },
+          "guer": {
+            "value": 4,
+            "atributo": "int",
+            "outros": 0,
+            "treinado": true
+          },
+          "inic": {
+            "value": 7,
+            "atributo": "des",
+            "outros": 2,
+            "treinado": true
+          },
+          "inti": {
+            "value": 4,
+            "atributo": "car",
+            "outros": 0,
+            "treinado": true
+          },
+          "intu": {
+            "atributo": "sab",
+            "outros": 0,
+            "treinado": false,
+            "label": "",
+            "st": false,
+            "pda": false,
+            "size": false,
+            "custom": false
+          },
+          "inve": {
+            "atributo": "int",
+            "outros": 0,
+            "treinado": false,
+            "st": false,
+            "pda": false,
+            "size": false,
+            "custom": false,
+            "label": ""
+          },
+          "joga": {
+            "atributo": "car",
+            "outros": 0,
+            "treinado": false,
+            "st": false,
+            "pda": false,
+            "size": false,
+            "custom": false,
+            "label": ""
+          },
+          "ladi": {
+            "atributo": "des",
+            "outros": 0,
+            "treinado": false,
+            "st": false,
+            "pda": false,
+            "size": false,
+            "custom": false,
+            "label": ""
+          },
+          "luta": {
+            "atributo": "for",
+            "outros": 7,
+            "treinado": true,
+            "st": false,
+            "pda": false,
+            "size": false,
+            "custom": false,
+            "label": ""
+          },
+          "mist": {
+            "atributo": "int",
+            "outros": 0,
+            "treinado": false,
+            "st": false,
+            "pda": false,
+            "size": false,
+            "custom": false,
+            "label": ""
+          },
+          "nobr": {
+            "atributo": "int",
+            "outros": 0,
+            "treinado": false,
+            "st": false,
+            "pda": false,
+            "size": false,
+            "custom": false,
+            "label": ""
+          },
+          "ofi0": {
+            "atributo": "int",
+            "outros": 0,
+            "treinado": false,
+            "st": false,
+            "pda": false,
+            "size": false,
+            "custom": false,
+            "label": ""
+          },
+          "perc": {
+            "value": 4,
+            "atributo": "sab",
+            "outros": 5,
+            "treinado": true
+          },
+          "pilo": {
+            "atributo": "des",
+            "outros": 0,
+            "treinado": false,
+            "st": false,
+            "pda": false,
+            "size": false,
+            "custom": false,
+            "label": ""
+          },
+          "pont": {
+            "atributo": "des",
+            "outros": 0,
+            "treinado": false,
+            "st": false,
+            "pda": false,
+            "size": false,
+            "custom": false,
+            "label": ""
+          },
+          "refl": {
+            "value": 7,
+            "atributo": "des",
+            "outros": 8,
+            "treinado": true
+          },
+          "reli": {
+            "atributo": "sab",
+            "outros": 0,
+            "treinado": false,
+            "st": false,
+            "pda": false,
+            "size": false,
+            "custom": false,
+            "label": ""
+          },
+          "sobr": {
+            "value": 4,
+            "atributo": "sab",
+            "outros": 0,
+            "treinado": true
+          },
+          "vont": {
+            "value": 4,
+            "atributo": "sab",
+            "outros": 1,
+            "treinado": true
+          },
+          "_pc0": {
+            "atributo": "for",
+            "outros": 0,
+            "treinado": false,
+            "st": false,
+            "pda": false,
+            "size": false,
+            "custom": false,
+            "label": ""
+          }
+        },
+        "modificadores": {
+          "atributos": {
+            "geral": [
+              ""
+            ],
+            "fisicos": [
+              ""
+            ],
+            "mentais": [
+              ""
+            ],
+            "for": [
+              ""
+            ],
+            "des": [
+              ""
+            ],
+            "con": [
+              ""
+            ],
+            "int": [
+              ""
+            ],
+            "sab": [
+              ""
+            ],
+            "car": [
+              ""
+            ]
+          },
+          "dano": {
+            "geral": [
+              ""
+            ],
+            "cac": [
+              ""
+            ],
+            "ad": [
+              ""
+            ],
+            "mag": [
+              ""
+            ],
+            "alq": [
+              ""
+            ]
+          },
+          "custoPM": 0,
+          "pericias": {
+            "geral": [
+              ""
+            ],
+            "semataque": [
+              ""
+            ],
+            "ataque": [
+              ""
+            ],
+            "resistencia": [
+              ""
+            ],
+            "atr": {
+              "for": [
+                ""
+              ],
+              "des": [
+                ""
+              ],
+              "con": [
+                ""
+              ],
+              "int": [
+                ""
+              ],
+              "sab": [
+                ""
+              ],
+              "car": [
+                ""
+              ]
+            }
+          },
+          "ataque": {
+            "geral": [],
+            "cac": [],
+            "ad": []
+          },
+          "cura": {
+            "geral": [],
+            "mag": [],
+            "alq": []
+          }
+        },
+        "name": "Lady Alyssa ND 3"
+      },
+      "items": [
+        {
+          "name": "Humanoide",
+          "type": "poder",
+          "img": "systems/tormenta20/icons/poderes/classes/conjuradores/alta-arcana.webp",
+          "effects": [],
+          "folder": null,
+          "sort": 100000,
+          "flags": {},
+          "system": {
+            "description": {
+              "value": "Média",
+              "unidentified": ""
+            },
+            "source": "Tormenta20 — Edição Jogo do Ano, p. 39",
+            "ativacao": {
+              "custo": 0,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "efeito": "",
+            "alcance": "none",
+            "area": "",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "sab",
+              "bonus": 0,
+              "txt": ""
+            },
+            "rolls": [],
+            "tipo": "ability",
+            "subtipo": "Arcanista",
+            "chatFlavor": "",
+            "tags": [
+              "Arcanista"
+            ],
+            "origin": "",
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": []
+          },
+          "ownership": {
+            "default": 0
+          },
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          },
+          "_id": "fdHOcwW8aDxFED6k"
+        },
+        {
+          "name": "Arco élfico x2",
+          "type": "arma",
+          "img": "systems/tormenta20/icons/itens/equipamentos/adaga.webp",
+          "effects": [],
+          "folder": null,
+          "sort": 200000,
+          "flags": {},
+          "system": {
+            "description": {
+              "value": "<section class=\"secret\">Arco élfico x2</section>",
+              "unidentified": ""
+            },
+            "source": "Tormenta20 — Edição Jogo do Ano, p. 146",
+            "equipado": 1,
+            "equipado2": {
+              "slot": 0,
+              "type": "hand"
+            },
+            "carregado": true,
+            "peso": 0.5,
+            "espacos": 1,
+            "qtd": 1,
+            "preco": 2,
+            "pv": {
+              "value": 0,
+              "max": 0
+            },
+            "rd": 0,
+            "rolls": [
+              {
+                "name": "Ataque",
+                "key": "ataque0",
+                "type": "ataque",
+                "parts": [
+                  [
+                    "1d20",
+                    "",
+                    ""
+                  ],
+                  [
+                    "luta",
+                    "",
+                    ""
+                  ],
+                  [
+                    null,
+                    "",
+                    ""
+                  ]
+                ],
+                "adaptavel": "",
+                "versatil": ""
+              },
+              {
+                "name": "Dano",
+                "key": "dano1",
+                "type": "dano",
+                "parts": [
+                  [
+                    "1d6+4",
+                    "perfuracao",
+                    "weapon"
+                  ],
+                  [
+                    "",
+                    "",
+                    ""
+                  ]
+                ],
+                "versatil": "",
+                "adaptavel": ""
+              }
+            ],
+            "criticoM": 19,
+            "criticoX": 2,
+            "alcance": "short",
+            "tipoUso": "sim",
+            "propriedades": {
+              "ada": false,
+              "agi": false,
+              "alo": false,
+              "arr": true,
+              "dst": false,
+              "dup": false,
+              "mun": false,
+              "ver": false,
+              "adaptavel": false,
+              "agil": false,
+              "alongada": false,
+              "arremesso": true,
+              "ataqueDistancia": false,
+              "duasMaos": false,
+              "dupla": false,
+              "leve": true,
+              "municao": false,
+              "versatil": false,
+              "des": false
+            },
+            "ativacao": {
+              "custo": null,
+              "condicao": "",
+              "execucao": "",
+              "qtd": "",
+              "special": ""
+            },
+            "chatFlavor": "",
+            "consume": {
+              "type": "",
+              "target": "",
+              "amount": null,
+              "mpMultiplier": false
+            },
+            "proposito": "corpo-a-corpo",
+            "origin": "",
+            "tags": [],
+            "chatGif": "",
+            "upgrades": {
+              "melhoria1": "",
+              "melhoria2": "",
+              "melhoria3": "",
+              "melhoria4": "",
+              "material": "",
+              "encanto1": "",
+              "encanto2": "",
+              "encanto3": ""
+            },
+            "ataques": 0,
+            "proficiencia": "simples",
+            "empunhadura": "leve",
+            "size": "normal",
+            "rolltags": [],
+            "automationtags": [],
+            "enableAutoUpgrades": true
+          },
+          "ownership": {
+            "default": 0
+          },
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          },
+          "_id": "cou5wj2NUHu61FD0"
+        },
+        {
+          "name": "Adaga",
+          "type": "arma",
+          "img": "systems/tormenta20/icons/itens/equipamentos/adaga.webp",
+          "effects": [],
+          "folder": null,
+          "sort": 300000,
+          "flags": {},
+          "system": {
+            "description": {
+              "value": "Adaga<br><p style=\"text-align:justify\">Esta faca afiada é usada por muitos habitantes adultos do Reinado, embora seja favorita de ladrões e assassinos, por ser facilmente escondida (fornece +5 em testes de Ladinagem para ocultá-la). Quando ataca com uma adaga, você pode usar sua Destreza em vez de Força nos testes de ataque. Uma adaga pode ser arremessada.</p>",
+              "unidentified": ""
+            },
+            "source": "Tormenta20 — Edição Jogo do Ano, p. 146",
+            "equipado": 0,
+            "equipado2": {
+              "slot": 0,
+              "type": "hand"
+            },
+            "carregado": true,
+            "peso": 0.5,
+            "espacos": 1,
+            "qtd": 1,
+            "preco": 2,
+            "pv": {
+              "value": 0,
+              "max": 0
+            },
+            "rd": 0,
+            "rolls": [
+              {
+                "name": "Ataque",
+                "key": "ataque0",
+                "type": "ataque",
+                "parts": [
+                  [
+                    "1d20",
+                    "",
+                    ""
+                  ],
+                  [
+                    "luta",
+                    "",
+                    ""
+                  ],
+                  [
+                    "0",
+                    "",
+                    ""
+                  ]
+                ],
+                "adaptavel": "",
+                "versatil": ""
+              },
+              {
+                "name": "Dano",
+                "key": "dano1",
+                "type": "dano",
+                "parts": [
+                  [
+                    "1d4",
+                    "perfuracao",
+                    ""
+                  ],
+                  [
+                    "@for",
+                    "",
+                    ""
+                  ]
+                ],
+                "versatil": "",
+                "adaptavel": ""
+              }
+            ],
+            "criticoM": 19,
+            "criticoX": 2,
+            "alcance": "short",
+            "tipoUso": "sim",
+            "propriedades": {
+              "ada": false,
+              "agi": false,
+              "alo": false,
+              "arr": true,
+              "dst": false,
+              "dup": false,
+              "mun": false,
+              "ver": false,
+              "adaptavel": false,
+              "agil": false,
+              "alongada": false,
+              "arremesso": true,
+              "ataqueDistancia": false,
+              "duasMaos": false,
+              "dupla": false,
+              "leve": true,
+              "municao": false,
+              "versatil": false,
+              "des": false
+            },
+            "ativacao": {
+              "custo": null,
+              "condicao": "",
+              "execucao": "",
+              "qtd": "",
+              "special": ""
+            },
+            "chatFlavor": "",
+            "consume": {
+              "type": "",
+              "target": "",
+              "amount": null,
+              "mpMultiplier": false
+            },
+            "proposito": "corpo-a-corpo",
+            "origin": "",
+            "tags": [],
+            "chatGif": "",
+            "upgrades": {
+              "melhoria1": "",
+              "melhoria2": "",
+              "melhoria3": "",
+              "melhoria4": "",
+              "material": "",
+              "encanto1": "",
+              "encanto2": "",
+              "encanto3": ""
+            },
+            "ataques": 0,
+            "proficiencia": "simples",
+            "empunhadura": "leve",
+            "size": "normal",
+            "rolltags": [],
+            "automationtags": [],
+            "enableAutoUpgrades": true
+          },
+          "ownership": {
+            "default": 0
+          },
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          },
+          "_id": "l7tNGUw8zfUqcJXG"
+        },
+        {
+          "name": "arco élfico de madeira Tollon",
+          "type": "tesouro",
+          "img": "systems/tormenta20/icons/itens/gerais/alforge.webp",
+          "system": {
+            "description": {
+              "value": "arco élfico de madeira Tollon (veja abaixo)<br>",
+              "unidentified": ""
+            },
+            "source": "Tormenta20 — Edição Jogo do Ano, p. 162",
+            "carregado": true,
+            "peso": 0,
+            "espacos": 0,
+            "qtd": 1,
+            "preco": 30,
+            "pv": {
+              "value": 0,
+              "max": 0
+            },
+            "rd": 0,
+            "container": false,
+            "origin": "",
+            "tags": [],
+            "chatFlavor": "",
+            "rolls": [],
+            "chatGif": "",
+            "ativacao": {
+              "custo": 0,
+              "condicao": "",
+              "execucao": "",
+              "qtd": "",
+              "special": ""
+            },
+            "consume": {
+              "amount": 0,
+              "mpMultiplier": false,
+              "target": "",
+              "type": ""
+            },
+            "duracao": {
+              "units": "inst",
+              "value": 0,
+              "special": ""
+            },
+            "range": {
+              "units": "",
+              "value": 0
+            },
+            "alcance": "",
+            "alvo": "",
+            "area": "",
+            "efeito": "",
+            "resistencia": {
+              "txt": "",
+              "pericia": "",
+              "atributo": "",
+              "bonus": 0
+            },
+            "rolltags": [],
+            "automationtags": []
+          },
+          "effects": [],
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          },
+          "folder": null,
+          "sort": 400000,
+          "ownership": {
+            "default": 0
+          },
+          "_id": "Ej2Pizckl0w2wmPh"
+        },
+        {
+          "name": "colar de teletransporte",
+          "type": "tesouro",
+          "img": "systems/tormenta20/icons/itens/gerais/alforge.webp",
+          "system": {
+            "description": {
+              "value": "colar de teletransporte<br>",
+              "unidentified": ""
+            },
+            "source": "Tormenta20 — Edição Jogo do Ano, p. 162",
+            "carregado": true,
+            "peso": 0,
+            "espacos": 0,
+            "qtd": 1,
+            "preco": 30,
+            "pv": {
+              "value": 0,
+              "max": 0
+            },
+            "rd": 0,
+            "container": false,
+            "origin": "",
+            "tags": [],
+            "chatFlavor": "",
+            "rolls": [],
+            "chatGif": "",
+            "ativacao": {
+              "custo": 0,
+              "condicao": "",
+              "execucao": "",
+              "qtd": "",
+              "special": ""
+            },
+            "consume": {
+              "amount": 0,
+              "mpMultiplier": false,
+              "target": "",
+              "type": ""
+            },
+            "duracao": {
+              "units": "inst",
+              "value": 0,
+              "special": ""
+            },
+            "range": {
+              "units": "",
+              "value": 0
+            },
+            "alcance": "",
+            "alvo": "",
+            "area": "",
+            "efeito": "",
+            "resistencia": {
+              "txt": "",
+              "pericia": "",
+              "atributo": "",
+              "bonus": 0
+            },
+            "rolltags": [],
+            "automationtags": []
+          },
+          "effects": [],
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          },
+          "folder": null,
+          "sort": 500000,
+          "ownership": {
+            "default": 0
+          },
+          "_id": "XkDc9PfIqYfiRBZD"
+        },
+        {
+          "name": "Couraça",
+          "type": "equipamento",
+          "img": "systems/tormenta20/icons/itens/equipamentos/couraca.webp",
+          "effects": [],
+          "folder": null,
+          "sort": 600000,
+          "flags": {},
+          "system": {
+            "description": {
+              "value": "couraça sob medida<br><p style=\"text-align:justify\">A mais robusta das armaduras leves, formada por uma placa metálica que protege o peito e as costas, presa sobre um casaco de couro.</p>",
+              "unidentified": ""
+            },
+            "source": "Tormenta20 — Edição Jogo do Ano, p. 154",
+            "equipado": true,
+            "equipado2": {
+              "slot": 0,
+              "type": "body"
+            },
+            "carregado": true,
+            "peso": 15,
+            "espacos": 2,
+            "qtd": 1,
+            "preco": 500,
+            "pv": {
+              "value": 0,
+              "max": 0
+            },
+            "rd": 0,
+            "tipo": "leve",
+            "armadura": {
+              "value": 5,
+              "penalidade": -4,
+              "maxAtr": 0
+            },
+            "rolls": [],
+            "origin": "",
+            "tags": [],
+            "chatFlavor": "",
+            "chatGif": "",
+            "ativacao": {
+              "custo": 0,
+              "condicao": "",
+              "execucao": "",
+              "qtd": "",
+              "special": ""
+            },
+            "upgrades": {
+              "melhoria1": "",
+              "melhoria2": "",
+              "melhoria3": "",
+              "melhoria4": "",
+              "material": "",
+              "encanto1": "",
+              "encanto2": "",
+              "encanto3": ""
+            },
+            "rolltags": [],
+            "automationtags": [],
+            "enableAutoUpgrades": true
+          },
+          "ownership": {
+            "default": 0
+          },
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          },
+          "_id": "EKGuslBjJrdVHXzo"
+        },
+        {
+          "name": "Flechas",
+          "type": "consumivel",
+          "img": "systems/tormenta20/icons/itens/equipamentos/flechas.webp",
+          "effects": [],
+          "folder": null,
+          "sort": 700000,
+          "flags": {},
+          "system": {
+            "description": {
+              "value": "flechas x20<br><p style=\"text-align:justify\">Uma aljava com 20 flechas, hastes de madeira com ponta metálica e penas para estabilizar o voo. Recarregar um arco com uma flecha é uma ação livre.</p>",
+              "unidentified": ""
+            },
+            "source": "Tormenta20 — Edição Jogo do Ano, p. 151",
+            "carregado": true,
+            "peso": 0.075,
+            "espacos": 0.05,
+            "qtd": "20",
+            "preco": 1,
+            "pv": {
+              "value": 0,
+              "max": 0
+            },
+            "rd": 0,
+            "ativacao": {
+              "execucao": "",
+              "custo": 0,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "consume": {
+              "type": "",
+              "target": "",
+              "amount": null,
+              "mpMultiplier": false
+            },
+            "efeito": "",
+            "alcance": "none",
+            "alvo": "",
+            "area": "",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
+              "bonus": 0,
+              "txt": ""
+            },
+            "rolls": [],
+            "tipo": "ammo",
+            "chatFlavor": "",
+            "origin": "",
+            "tags": [],
+            "chatGif": "",
+            "upgrades": {
+              "melhoria1": "",
+              "melhoria2": "",
+              "melhoria3": "",
+              "melhoria4": "",
+              "material": "",
+              "encanto1": "",
+              "encanto2": "",
+              "encanto3": ""
+            },
+            "subtipo": "",
+            "rolltags": [],
+            "automationtags": [],
+            "enableAutoUpgrades": true
+          },
+          "ownership": {
+            "default": 0
+          },
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          },
+          "_id": "KfVs0nXffZv85GnS"
+        },
+        {
+          "name": "Acrobata Felina",
+          "type": "poder",
+          "img": "systems/tormenta20/icons/poderes/combate.webp",
+          "system": {
+            "description": {
+              "value": "<p>Alyssa pode escolher 10 em testes de Acrobacia e Atletismo e não sofre redução em seu deslocamento quando usa essas perícias para se mover.</p>",
+              "unidentified": ""
+            },
+            "source": "",
+            "ativacao": {
+              "execucao": "",
+              "custo": 0,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "efeito": "",
+            "alcance": "none",
+            "area": "",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
+              "bonus": 0,
+              "txt": ""
+            },
+            "rolls": [],
+            "tipo": "ability",
+            "subtipo": "",
+            "origin": "",
+            "tags": [],
+            "chatFlavor": "",
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": []
+          },
+          "effects": [],
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          },
+          "_id": "owFRdwWIbNpAKZo8",
+          "folder": null,
+          "sort": 800000,
+          "ownership": {
+            "default": 0
+          }
+        },
+        {
+          "_id": "u8yHC92S78jxQkEk",
+          "name": "Disparo Preciso",
+          "type": "poder",
+          "img": "systems/tormenta20/icons/poderes/combate.webp",
+          "effects": [],
+          "folder": null,
+          "sort": 900000,
+          "flags": {},
+          "system": {
+            "description": {
+              "value": "<p>Alyssa não sofre penalidades em ataques à distância contra alvos engajados em combate corpo a corpo.</p>",
+              "unidentified": ""
+            },
+            "source": "Tormenta20 — Edição Jogo do Ano, p. 125",
+            "ativacao": {
+              "execucao": "",
+              "custo": 0,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "efeito": "",
+            "alcance": "none",
+            "area": "",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "sab",
+              "bonus": 0,
+              "txt": ""
+            },
+            "rolls": [],
+            "tipo": "geral",
+            "subtipo": "Combate",
+            "origin": "",
+            "tags": [],
+            "chatFlavor": "",
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": []
+          },
+          "ownership": {
+            "default": 0
+          },
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        },
+        {
+          "name": "Perseguidora Implacável",
+          "type": "poder",
+          "img": "systems/tormenta20/icons/poderes/combate.webp",
+          "system": {
+            "description": {
+              "value": "<p>Sempre que usa uma ação completa para seguir uma presa em uma perseguição, Alyssa pode fazer um único ataque no final de seu deslocamento, desde que o alvo esteja no alcance de sua arma.</p>",
+              "unidentified": ""
+            },
+            "source": "",
+            "ativacao": {
+              "execucao": "",
+              "custo": 0,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "efeito": "",
+            "alcance": "none",
+            "area": "",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
+              "bonus": 0,
+              "txt": ""
+            },
+            "rolls": [],
+            "tipo": "ability",
+            "subtipo": "",
+            "origin": "",
+            "tags": [],
+            "chatFlavor": "",
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": []
+          },
+          "effects": [],
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          },
+          "_id": "K2ub6oZbxcviYzjL",
+          "folder": null,
+          "sort": 1000000,
+          "ownership": {
+            "default": 0
+          }
+        }
+      ],
+      "effects": [],
+      "folder": "aTemdFm0bwqV16dX",
+      "sort": 0,
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "prototypeToken": {
+        "flags": {},
+        "name": "Lady Alyssa",
+        "displayName": 0,
+        "width": 2,
+        "height": 2,
+        "lockRotation": false,
+        "rotation": 0,
+        "actorLink": false,
+        "disposition": -1,
+        "displayBars": 0,
+        "bar1": {
+          "attribute": "attributes.pv"
+        },
+        "bar2": {
+          "attribute": "attributes.pm"
+        },
+        "randomImg": false,
+        "alpha": 1,
+        "light": {
+          "dim": 0,
+          "bright": 0,
+          "angle": 360,
+          "color": null,
+          "alpha": 1,
+          "animation": {
+            "speed": 5,
+            "intensity": 5,
+            "type": null,
+            "reverse": false
+          },
+          "coloration": 1,
+          "attenuation": 0.5,
+          "luminosity": 0.5,
+          "saturation": 0,
+          "contrast": 0,
+          "shadows": 0,
+          "darkness": {
+            "min": 0,
+            "max": 1
+          },
+          "negative": false,
+          "priority": 0
+        },
+        "texture": {
+          "src": "modules/guerra-artoniana-t20/assets/aventura-02/tokens/lady-alyssa.webp",
+          "tint": "#ffffff",
+          "scaleX": 1.2,
+          "scaleY": 1.2,
+          "anchorX": 0.5,
+          "anchorY": 0.5,
+          "fit": "contain",
+          "alphaThreshold": 0.75
+        },
+        "sight": {
+          "angle": 360,
+          "enabled": true,
+          "range": 30,
+          "brightness": 1,
+          "visionMode": "basic",
+          "color": null,
+          "attenuation": 0.1,
+          "saturation": 0,
+          "contrast": 0
+        },
+        "detectionModes": {},
+        "appendNumber": false,
+        "prependAdjective": false,
+        "occludable": {
+          "radius": 0
+        },
+        "ring": {
+          "enabled": false,
+          "colors": {
+            "ring": null,
+            "background": null
+          },
+          "effects": 1,
+          "subject": {
+            "scale": 1,
+            "texture": null
+          }
+        },
+        "turnMarker": {
+          "mode": 1,
+          "animation": null,
+          "src": null,
+          "disposition": false
+        },
+        "movementAction": null,
+        "depth": 2
+      },
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    }
+  ],
+  "combats": [],
+  "items": [],
+  "journal": [
+    {
+      "_id": "zzCmKnJQaPesR1mN",
+      "name": "Ilustração (p. 32)",
+      "pages": [
+        {
+          "_id": "6xOL8Fxf6eGAoD5E",
+          "name": "Ilustração (p. 32)",
+          "type": "image",
+          "title": {
+            "show": true,
+            "level": 1
+          },
+          "image": {
+            "caption": ""
+          },
+          "text": {
+            "format": 1
+          },
+          "video": {
+            "controls": true,
+            "volume": 0.5
+          },
+          "src": "modules/guerra-artoniana-t20/assets/aventura-02/handouts/p036-01.webp",
+          "system": {},
+          "sort": 0,
+          "ownership": {
+            "default": -1
+          },
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        }
+      ],
+      "folder": "75hCGHAVzHmoRD3P",
+      "sort": 100000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "_id": "BVwMpib4zKw2lRD0",
+      "name": "Ilustração (p. 43)",
+      "pages": [
+        {
+          "_id": "KI3AL2CEUrR2IaR8",
+          "name": "Ilustração (p. 43)",
+          "type": "image",
+          "title": {
+            "show": true,
+            "level": 1
+          },
+          "image": {
+            "caption": ""
+          },
+          "text": {
+            "format": 1
+          },
+          "video": {
+            "controls": true,
+            "volume": 0.5
+          },
+          "src": "modules/guerra-artoniana-t20/assets/aventura-02/handouts/p047-06.webp",
+          "system": {},
+          "sort": 0,
+          "ownership": {
+            "default": -1
+          },
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        }
+      ],
+      "folder": "75hCGHAVzHmoRD3P",
+      "sort": 200000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    }
+  ],
+  "scenes": [
+    {
+      "folder": "GP7J9Cv3roTFBr8X",
+      "name": "Estrada para Warton",
+      "navigation": false,
+      "thumb": null,
+      "width": 4200,
+      "height": 3000,
+      "padding": 0,
+      "initial": {
+        "x": null,
+        "y": null,
+        "scale": null
+      },
+      "grid": {
+        "type": 1,
+        "size": 300,
+        "style": "solidLines",
+        "thickness": 1,
+        "color": "#000000",
+        "alpha": 0.2,
+        "distance": 1.5,
+        "units": "m"
+      },
+      "tokenVision": false,
+      "fog": {
+        "colors": {
+          "explored": null,
+          "unexplored": null
+        },
+        "mode": 0
+      },
+      "environment": {
+        "darknessLevel": 0,
+        "darknessLock": false,
+        "globalLight": {
+          "enabled": true,
+          "alpha": 0.5,
+          "bright": false,
+          "color": null,
+          "coloration": 1,
+          "luminosity": 0,
+          "saturation": 0,
+          "contrast": 0,
+          "shadows": 0,
+          "darkness": {
+            "min": 0,
+            "max": 1
+          }
+        },
+        "cycle": true,
+        "base": {
+          "hue": 0,
+          "intensity": 0,
+          "luminosity": 0,
+          "saturation": 0,
+          "shadows": 0
+        },
+        "dark": {
+          "hue": 0.7138888888888889,
+          "intensity": 0,
+          "luminosity": -0.25,
+          "saturation": 0,
+          "shadows": 0
+        }
+      },
+      "drawings": [],
+      "tokens": [],
+      "lights": [],
+      "notes": [],
+      "sounds": [],
+      "regions": [],
+      "tiles": [],
+      "walls": [],
+      "playlist": null,
+      "playlistSound": null,
+      "journal": null,
+      "journalEntryPage": null,
+      "weather": "",
+      "flags": {},
+      "navName": "",
+      "ownership": {
+        "default": 0
+      },
+      "shiftX": 0,
+      "shiftY": 0,
+      "levels": [
+        {
+          "_id": "defaultLevel0000",
+          "name": "Estrada para Warton",
+          "background": {
+            "color": "#3d3846",
+            "src": "",
+            "tint": "#ffffff",
+            "alphaThreshold": 0.75
+          },
+          "elevation": {
+            "bottom": 0,
+            "top": null
+          },
+          "foreground": {
+            "src": null,
+            "tint": "#ffffff",
+            "alphaThreshold": 0.75
+          },
+          "fog": {
+            "src": null
+          },
+          "textures": {
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "offsetX": 0,
+            "offsetY": 0,
+            "fit": "fill",
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0
+          },
+          "visibility": {
+            "levels": []
+          },
+          "sort": 0,
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        }
+      ],
+      "initialLevel": "defaultLevel0000",
+      "transition": {
+        "type": null,
+        "duration": 1500,
+        "activeOnly": false
+      },
+      "templates": [],
+      "_id": "izVeUIR90VMk1NDW",
+      "sort": 100000,
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "folder": "GP7J9Cv3roTFBr8X",
+      "name": "Fuga do Quartel de Warton",
+      "navigation": false,
+      "thumb": null,
+      "width": 4200,
+      "height": 3000,
+      "padding": 0,
+      "initial": {
+        "x": null,
+        "y": null,
+        "scale": null
+      },
+      "grid": {
+        "type": 1,
+        "size": 300,
+        "style": "solidLines",
+        "thickness": 1,
+        "color": "#000000",
+        "alpha": 0.2,
+        "distance": 1.5,
+        "units": "m"
+      },
+      "tokenVision": false,
+      "fog": {
+        "colors": {
+          "explored": null,
+          "unexplored": null
+        },
+        "mode": 0
+      },
+      "environment": {
+        "darknessLevel": 0,
+        "darknessLock": false,
+        "globalLight": {
+          "enabled": true,
+          "alpha": 0.5,
+          "bright": false,
+          "color": null,
+          "coloration": 1,
+          "luminosity": 0,
+          "saturation": 0,
+          "contrast": 0,
+          "shadows": 0,
+          "darkness": {
+            "min": 0,
+            "max": 1
+          }
+        },
+        "cycle": true,
+        "base": {
+          "hue": 0,
+          "intensity": 0,
+          "luminosity": 0,
+          "saturation": 0,
+          "shadows": 0
+        },
+        "dark": {
+          "hue": 0.7138888888888889,
+          "intensity": 0,
+          "luminosity": -0.25,
+          "saturation": 0,
+          "shadows": 0
+        }
+      },
+      "drawings": [],
+      "tokens": [],
+      "lights": [],
+      "notes": [],
+      "sounds": [],
+      "regions": [],
+      "tiles": [],
+      "walls": [],
+      "playlist": null,
+      "playlistSound": null,
+      "journal": null,
+      "journalEntryPage": null,
+      "weather": "",
+      "flags": {},
+      "navName": "",
+      "ownership": {
+        "default": 0
+      },
+      "shiftX": 0,
+      "shiftY": 0,
+      "levels": [
+        {
+          "_id": "defaultLevel0000",
+          "name": "Fuga do Quartel de Warton",
+          "background": {
+            "color": "#3d3846",
+            "src": "",
+            "tint": "#ffffff",
+            "alphaThreshold": 0.75
+          },
+          "elevation": {
+            "bottom": 0,
+            "top": null
+          },
+          "foreground": {
+            "src": null,
+            "tint": "#ffffff",
+            "alphaThreshold": 0.75
+          },
+          "fog": {
+            "src": null
+          },
+          "textures": {
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "offsetX": 0,
+            "offsetY": 0,
+            "fit": "fill",
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0
+          },
+          "visibility": {
+            "levels": []
+          },
+          "sort": 0,
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        }
+      ],
+      "initialLevel": "defaultLevel0000",
+      "transition": {
+        "type": null,
+        "duration": 1500,
+        "activeOnly": false
+      },
+      "templates": [],
+      "_id": "dosMPnGE4gOnaBZm",
+      "sort": 200000,
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    }
+  ],
+  "tables": [],
+  "macros": [],
+  "cards": [],
+  "playlists": [],
+  "folders": [
+    {
+      "type": "Actor",
+      "folder": null,
+      "name": "Guerra Artoniana",
+      "color": "#6b0606",
+      "sorting": "a",
+      "_id": "fzLCfWFm5kpwEjJ0",
+      "description": "",
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "type": "JournalEntry",
+      "folder": null,
+      "name": "Guerra Artoniana",
+      "color": "#6b0606",
+      "sorting": "a",
+      "_id": "OkYDJW80uJ5oBFVV",
+      "description": "",
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "type": "Scene",
+      "folder": null,
+      "name": "Guerra Artoniana",
+      "color": "#6b0606",
+      "sorting": "a",
+      "_id": "CrQayKHx3TBurroL",
+      "description": "",
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "type": "Actor",
+      "folder": "fzLCfWFm5kpwEjJ0",
+      "name": "02 - O Gabinete do Coronel Wortric",
+      "color": "#c01c28",
+      "sorting": "a",
+      "_id": "aTemdFm0bwqV16dX",
+      "description": "",
+      "sort": 100000,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "type": "JournalEntry",
+      "folder": "OkYDJW80uJ5oBFVV",
+      "name": "02 - O Gabinete do Coronel Wortric",
+      "color": "#c01c28",
+      "sorting": "a",
+      "_id": "75hCGHAVzHmoRD3P",
+      "description": "",
+      "sort": 100000,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "type": "Scene",
+      "folder": "CrQayKHx3TBurroL",
+      "name": "02 - O Gabinete do Coronel Wortric",
+      "color": "#c01c28",
+      "sorting": "a",
+      "_id": "GP7J9Cv3roTFBr8X",
+      "description": "",
+      "sort": 100000,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    }
+  ],
+  "folder": "cD2AXCS77uPqVra9",
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_id": "JyQe8PtGZW8eNHzX",
+  "sort": 0
+}

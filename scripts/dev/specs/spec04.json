@@ -1,0 +1,67 @@
+{
+ "code": "04",
+ "number": 4,
+ "title": "O Torneio dos Lordes",
+ "pdf": "/mnt/user-data/uploads/T20-Guerra-Artoniana-v1_2.pdf",
+ "pages": [
+  62,
+  75
+ ],
+ "work": "/tmp/sbh",
+ "skip": [],
+ "creatures": [
+  [
+   "Bossk/Vassk",
+   null
+  ],
+  [
+   "Jadão",
+   null
+  ],
+  [
+   "Katrina",
+   null
+  ],
+  [
+   "Glooop",
+   null
+  ],
+  [
+   "Cocatriz",
+   null
+  ],
+  [
+   "Dai-Kabuto",
+   null
+  ],
+  [
+   "Makhs Venn",
+   null
+  ],
+  [
+   "Sir Walthon Bronze",
+   null
+  ],
+  [
+   "Tigre-de-Hyninn",
+   null
+  ],
+  [
+   "Klunc",
+   "klunc"
+  ]
+ ],
+ "auto_handouts": true,
+ "handouts": [],
+ "maps": [
+  {
+   "name": "Arena Imperial - Classificatórias"
+  },
+  {
+   "name": "Arena Imperial - Eliminatórias"
+  },
+  {
+   "name": "Arena Imperial - Finais"
+  }
+ ]
+}

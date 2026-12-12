@@ -1,0 +1,74 @@
+{
+ "code": "05",
+ "number": 5,
+ "title": "Confusão na Grande Valkaria",
+ "pdf": "/mnt/user-data/uploads/T20-Guerra-Artoniana-v1_2.pdf",
+ "pages": [
+  76,
+  93
+ ],
+ "work": "/tmp/sbh",
+ "skip": [],
+ "creatures": [
+  [
+   "Aprendiz do \"Clã da Lótus\"",
+   null
+  ],
+  [
+   "Lutador do \"Clã da Lótus\"",
+   null
+  ],
+  [
+   "Mestre Marcial do \"Clã da Lótus\"",
+   null
+  ],
+  [
+   "Izumo, o Impiedoso",
+   "izumo"
+  ],
+  [
+   "Makhs/Tarkhs Venn",
+   null
+  ],
+  [
+   "Capanga Blasanov",
+   "capanga-blasanov"
+  ],
+  [
+   "Caçador Blasanov",
+   null
+  ],
+  [
+   "Sacerdote de Hyninn",
+   null
+  ],
+  [
+   "Paollus",
+   null
+  ],
+  [
+   "Lady Alyssa, Experiente",
+   "aventura-02/tokens/lady-alyssa"
+  ],
+  [
+   "Kasumi",
+   "kasumi"
+  ]
+ ],
+ "auto_handouts": true,
+ "handouts": [],
+ "maps": [
+  {
+   "name": "Estalagem - Frente"
+  },
+  {
+   "name": "Estalagem - Interior"
+  },
+  {
+   "name": "Nitamu-ra - Ruas"
+  },
+  {
+   "name": "Armazém do Clã da Lótus"
+  }
+ ]
+}

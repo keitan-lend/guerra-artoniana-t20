@@ -137,27 +137,11 @@
  },
  {
   "cap": "02",
-  "kind": "handouts",
-  "file": "aventura-02/handouts/p039-02.webp",
-  "page": 39,
-  "w": 548,
-  "h": 557
- },
- {
-  "cap": "02",
   "kind": "tokens",
   "file": "aventura-02/tokens/p039-03.webp",
   "page": 39,
   "w": 400,
   "h": 400
- },
- {
-  "cap": "02",
-  "kind": "handouts",
-  "file": "aventura-02/handouts/p045-04.webp",
-  "page": 45,
-  "w": 901,
-  "h": 1099
  },
  {
   "cap": "02",
@@ -182,14 +166,6 @@
   "page": 48,
   "w": 1216,
   "h": 797
- },
- {
-  "cap": "03",
-  "kind": "handouts",
-  "file": "aventura-03/handouts/p051-02.webp",
-  "page": 51,
-  "w": 495,
-  "h": 537
  },
  {
   "cap": "03",
@@ -233,27 +209,11 @@
  },
  {
   "cap": "03",
-  "kind": "handouts",
-  "file": "aventura-03/handouts/p059-08.webp",
-  "page": 59,
-  "w": 479,
-  "h": 479
- },
- {
-  "cap": "03",
   "kind": "tokens",
   "file": "aventura-03/tokens/p059-09.webp",
   "page": 59,
   "w": 400,
   "h": 400
- },
- {
-  "cap": "03",
-  "kind": "handouts",
-  "file": "aventura-03/handouts/p059-10.webp",
-  "page": 59,
-  "w": 393,
-  "h": 452
  },
  {
   "cap": "03",
@@ -313,14 +273,6 @@
  },
  {
   "cap": "05",
-  "kind": "handouts",
-  "file": "aventura-05/handouts/p078-02.webp",
-  "page": 78,
-  "w": 500,
-  "h": 930
- },
- {
-  "cap": "05",
   "kind": "tokens",
   "file": "aventura-05/tokens/p078-03.webp",
   "page": 78,
@@ -358,14 +310,6 @@
   "page": 88,
   "w": 400,
   "h": 400
- },
- {
-  "cap": "05",
-  "kind": "handouts",
-  "file": "aventura-05/handouts/p089-08.webp",
-  "page": 89,
-  "w": 933,
-  "h": 1074
  },
  {
   "cap": "05",
@@ -449,14 +393,6 @@
  },
  {
   "cap": "07",
-  "kind": "handouts",
-  "file": "aventura-07/handouts/p110-02.webp",
-  "page": 110,
-  "w": 478,
-  "h": 563
- },
- {
-  "cap": "07",
   "kind": "tokens",
   "file": "aventura-07/tokens/p110-03.webp",
   "page": 110,
@@ -470,14 +406,6 @@
   "page": 111,
   "w": 461,
   "h": 205
- },
- {
-  "cap": "07",
-  "kind": "handouts",
-  "file": "aventura-07/handouts/p113-05.webp",
-  "page": 113,
-  "w": 486,
-  "h": 531
  },
  {
   "cap": "07",
@@ -870,14 +798,6 @@
   "page": 261,
   "w": 400,
   "h": 400
- },
- {
-  "cap": "15",
-  "kind": "handouts",
-  "file": "aventura-15/handouts/p263-05.webp",
-  "page": 263,
-  "w": 1424,
-  "h": 1360
  },
  {
   "cap": "15",

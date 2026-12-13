@@ -1,0 +1,104 @@
+{
+ "code": "11",
+ "number": 11,
+ "title": "A Queda de Shivara",
+ "pdf": "/mnt/user-data/uploads/T20-Guerra-Artoniana-v1_2.pdf",
+ "pages": [
+  148,
+  161
+ ],
+ "work": "/tmp/sbh",
+ "skip": [],
+ "loose": false,
+ "creatures": [
+  [
+   "Cavaleiro Finntroll",
+   "cavaleiro-finntroll"
+  ],
+  [
+   "Horda Mycotann",
+   null
+  ],
+  [
+   "Tanaloom",
+   null
+  ]
+ ],
+ "sources": [
+  {
+   "pdf": "/mnt/user-data/uploads/T20-Basico29092026-v1_3.pdf",
+   "pages": [
+    315,
+    315
+   ],
+   "skip": [],
+   "loose": true,
+   "creatures": [
+    [
+     "Troll das Cavernas",
+     null
+    ]
+   ]
+  },
+  {
+   "pdf": "/mnt/user-data/uploads/T20-Basico29092026-v1_3.pdf",
+   "pages": [
+    314,
+    315
+   ],
+   "skip": [
+    0,
+    2
+   ],
+   "loose": true,
+   "creatures": [
+    [
+     "Troll",
+     null
+    ]
+   ]
+  },
+  {
+   "pdf": "/mnt/user-data/uploads/T20-Basico29092026-v1_3.pdf",
+   "pages": [
+    313,
+    313
+   ],
+   "skip": [
+    0
+   ],
+   "loose": true,
+   "creatures": [
+    [
+     "Finntroll Feitor",
+     null
+    ]
+   ]
+  }
+ ],
+ "npcs": [
+  [
+   "Dondala",
+   "dondala"
+  ]
+ ],
+ "auto_handouts": true,
+ "handouts": [],
+ "maps": [
+  {
+   "name": "A Tragédia - Trolls das Cavernas"
+  },
+  {
+   "name": "Ao Resgate - Trolls"
+  },
+  {
+   "name": "O Pilar da Morte - Tanaloom"
+  },
+  {
+   "name": "O Caminho para Casa - Horda Mycotann"
+  },
+  {
+   "name": "Um Último Obstáculo - Caverna Instável"
+  }
+ ]
+}

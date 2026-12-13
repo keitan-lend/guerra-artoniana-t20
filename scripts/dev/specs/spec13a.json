@@ -1,0 +1,164 @@
+{
+ "code": "13a",
+ "number": 13,
+ "title": "A Batalha de Norm",
+ "pdf": "/mnt/user-data/uploads/T20-Guerra-Artoniana-v1_2.pdf",
+ "pages": [
+  172,
+  189
+ ],
+ "work": "/tmp/sbh",
+ "skip": [
+  0,
+  1
+ ],
+ "loose": false,
+ "creatures": [
+  [
+   "Guarda Palaciano",
+   null
+  ],
+  [
+   "Grupo de Assalto",
+   null
+  ],
+  [
+   "Lorde Wynborn",
+   null
+  ],
+  [
+   "Ginete Purista",
+   null
+  ],
+  [
+   "Ivan Zogarov",
+   null
+  ],
+  [
+   "Harghan Trozik",
+   "harghan-trozik"
+  ]
+ ],
+ "sources": [
+  {
+   "pdf": "/mnt/user-data/uploads/T20-Basico29092026-v1_3.pdf",
+   "pages": [
+    301,
+    301
+   ],
+   "skip": [],
+   "loose": true,
+   "creatures": [
+    [
+     "Capelão de Guerra",
+     null
+    ],
+    [
+     "Capitão-Baluarte",
+     null
+    ],
+    [
+     "Cavaleiro do Leopardo Sangrento",
+     null
+    ]
+   ]
+  },
+  {
+   "pdf": "/mnt/user-data/uploads/T20-Basico29092026-v1_3.pdf",
+   "pages": [
+    300,
+    300
+   ],
+   "skip": [
+    0,
+    2
+   ],
+   "loose": true,
+   "creatures": [
+    [
+     "Soldado Purista",
+     null
+    ]
+   ]
+  },
+  {
+   "pdf": "/mnt/user-data/uploads/T20-Basico29092026-v1_3.pdf",
+   "pages": [
+    302,
+    302
+   ],
+   "skip": [],
+   "loose": true,
+   "creatures": [
+    [
+     "Colosso Supremo",
+     null
+    ]
+   ]
+  },
+  {
+   "pdf": "/mnt/user-data/uploads/T20-Basico29092026-v1_3.pdf",
+   "pages": [
+    312,
+    312
+   ],
+   "skip": [
+    1
+   ],
+   "loose": true,
+   "creatures": [
+    [
+     "Hidra",
+     null
+    ]
+   ]
+  },
+  {
+   "pdf": "/mnt/user-data/uploads/T20-Guerra-Artoniana-v1_2.pdf",
+   "pages": [
+    169,
+    169
+   ],
+   "skip": [
+    1,
+    2
+   ],
+   "loose": false,
+   "creatures": [
+    [
+     "Soldado Blindado",
+     null
+    ]
+   ]
+  }
+ ],
+ "npcs": [
+  [
+   "Agente do Graath",
+   "agente-do-graath"
+  ],
+  [
+   "Rei Khilliar Janz",
+   "rei-khilliar-janz"
+  ]
+ ],
+ "auto_handouts": true,
+ "handouts": [],
+ "maps": [
+  {
+   "name": "Templo - Pilar da Luz Celeste"
+  },
+  {
+   "name": "Aldeia - Ginetes Puristas"
+  },
+  {
+   "name": "Tenda do Lorde General Klinsmann"
+  },
+  {
+   "name": "Roschfallen - Colosso Supremo"
+  },
+  {
+   "name": "Castelo de Aramur - Agentes do Graath"
+  }
+ ]
+}

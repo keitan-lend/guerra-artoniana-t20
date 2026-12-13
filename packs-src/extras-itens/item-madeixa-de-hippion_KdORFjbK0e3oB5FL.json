@@ -1,0 +1,165 @@
+{
+  "folder": "cPcM3erVeDc6Oa1W",
+  "name": "Madeixa de Hippion",
+  "type": "equipamento",
+  "_id": "KdORFjbK0e3oB5FL",
+  "img": "icons/svg/item-bag.svg",
+  "effects": [
+    {
+      "origin": "Item.KdORFjbK0e3oB5FL",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {}
+      },
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "disabled": false,
+      "_id": "2yeC0jQTdQsI1XST",
+      "transfer": true,
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Madeixa de Hippion",
+      "img": "icons/svg/item-bag.svg",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "system.pericias.ades.bonus",
+            "value": 5,
+            "priority": null,
+            "type": "add",
+            "phase": "initial"
+          },
+          {
+            "key": "system.pericias.atle.bonus",
+            "value": 5,
+            "priority": null,
+            "type": "add",
+            "phase": "initial"
+          },
+          {
+            "key": "system.pericias.cava.bonus",
+            "value": 5,
+            "priority": null,
+            "type": "add",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": 0,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
+      "description": "",
+      "statuses": [],
+      "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "folder": null,
+      "_key": "!items.effects!KdORFjbK0e3oB5FL.2yeC0jQTdQsI1XST"
+    }
+  ],
+  "system": {
+    "description": {
+      "value": "<p>Esta madeixa pode ser vestida junto ao corpo, presa em um colar ou pulseira, ou amarrada a uma peça de roupa. Fornece +5 em Adestramento, Atletismo e Cavalgar. 1 espaço. <strong>Artefato.</strong></p>",
+      "unidentified": ""
+    },
+    "source": "Guerra Artoniana, p. 192",
+    "equipado": false,
+    "equipado2": {
+      "slot": 0,
+      "type": "body"
+    },
+    "carregado": true,
+    "peso": 0,
+    "espacos": 1,
+    "qtd": 1,
+    "preco": 0,
+    "pv": {
+      "value": 3,
+      "min": 0,
+      "max": 3
+    },
+    "rd": 0,
+    "tipo": "acessorio",
+    "armadura": {
+      "value": 0,
+      "penalidade": 0,
+      "maxAtr": 0
+    },
+    "origin": "",
+    "tags": [],
+    "rolltags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "ativacao": {
+      "custo": 0,
+      "condicao": "",
+      "execucao": "",
+      "qtd": "",
+      "special": ""
+    },
+    "upgrades": {
+      "melhoria1": "",
+      "melhoria2": "",
+      "melhoria3": "",
+      "melhoria4": "",
+      "material": "",
+      "encanto1": "",
+      "encanto2": "",
+      "encanto3": ""
+    },
+    "melhorias": {},
+    "encantos": {},
+    "enableAutoUpgrades": false,
+    "rolls": []
+  },
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "sort": 710000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_key": "!items!KdORFjbK0e3oB5FL"
+}

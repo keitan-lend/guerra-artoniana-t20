@@ -1,0 +1,186 @@
+{
+ "code": "13b",
+ "number": 13,
+ "title": "A Batalha de Hippiontar",
+ "pdf": "/mnt/user-data/uploads/T20-Guerra-Artoniana-v1_2.pdf",
+ "pages": [
+  190,
+  211
+ ],
+ "work": "/tmp/sbh",
+ "skip": [
+  0,
+  1
+ ],
+ "loose": true,
+ "creatures": [
+  [
+   "Tengu Bandoleiro",
+   null
+  ],
+  [
+   "Ogro Caçador",
+   "ogro-cacador"
+  ],
+  [
+   "Golem de Nor Grande",
+   null
+  ],
+  [
+   "Orc Mutante Superior",
+   null
+  ],
+  [
+   "Diligência Dracônica",
+   null
+  ],
+  [
+   "Equidna Helicoide",
+   null
+  ],
+  [
+   "Corvo de Krauser",
+   null
+  ],
+  [
+   "Rark Cascos Sangrentos",
+   "rark-cascos-sangrentos"
+  ],
+  [
+   "Finntroll Renegado",
+   null
+  ],
+  [
+   "Coronel Henrik Zuraw",
+   null
+  ]
+ ],
+ "sources": [
+  {
+   "pdf": "/mnt/user-data/uploads/T20-Basico29092026-v1_3.pdf",
+   "pages": [
+    299,
+    299
+   ],
+   "skip": [
+    0,
+    1,
+    2
+   ],
+   "loose": true,
+   "creatures": [
+    [
+     "Serpe",
+     null
+    ]
+   ]
+  },
+  {
+   "pdf": "/mnt/user-data/uploads/T20-Basico29092026-v1_3.pdf",
+   "pages": [
+    293,
+    293
+   ],
+   "skip": [
+    0,
+    2,
+    3,
+    4
+   ],
+   "loose": true,
+   "creatures": [
+    [
+     "Gárgula",
+     null
+    ]
+   ]
+  },
+  {
+   "pdf": "/mnt/user-data/uploads/T20-Basico29092026-v1_3.pdf",
+   "pages": [
+    296,
+    296
+   ],
+   "skip": [
+    0,
+    2,
+    3
+   ],
+   "loose": true,
+   "creatures": [
+    [
+     "Centauro Combatente",
+     null
+    ]
+   ]
+  },
+  {
+   "pdf": "/mnt/user-data/uploads/T20-Basico29092026-v1_3.pdf",
+   "pages": [
+    296,
+    296
+   ],
+   "skip": [
+    0,
+    1,
+    3
+   ],
+   "loose": true,
+   "creatures": [
+    [
+     "Centauro Xamã",
+     null
+    ]
+   ]
+  },
+  {
+   "pdf": "/mnt/user-data/uploads/T20-Basico29092026-v1_3.pdf",
+   "pages": [
+    298,
+    298
+   ],
+   "skip": [
+    0
+   ],
+   "loose": true,
+   "creatures": [
+    [
+     "Grifo",
+     null
+    ]
+   ]
+  }
+ ],
+ "npcs": [
+  [
+   "Hippion",
+   "hippion"
+  ],
+  [
+   "Zallia",
+   "zallia"
+  ]
+ ],
+ "auto_handouts": true,
+ "handouts": [],
+ "maps": [
+  {
+   "name": "Suth Eleghar - Bombardeio"
+  },
+  {
+   "name": "A Queda de Palthar"
+  },
+  {
+   "name": "Caverna das Serpes"
+  },
+  {
+   "name": "Templo das Gárgulas"
+  },
+  {
+   "name": "A Batalha nos Céus de Hippiontar"
+  },
+  {
+   "name": "A Batalha nas Pradarias de Hippiontar"
+  }
+ ]
+}

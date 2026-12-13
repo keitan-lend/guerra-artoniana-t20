@@ -74,6 +74,29 @@ PARC = [
           effects=ef('Iskandor (Parceiro)', tok('10', 'iskandor'), [('system.pericias.atle.bonus', 2), ('system.pericias.luta.bonus', 2)]), sort=480000),
 ]
 docs += PARC
+fi, pasta_itens = folder('Itens', 700000); docs.append(pasta_itens)
+def equip(name, desc, source, img, espacos=1, effects=(), sort=0):
+    i = sid('item', name)
+    return {'folder': fi, 'name': name, 'type': 'equipamento', '_id': i, 'img': img, 'effects': [effect(i, *e) for e in effects],
+            'system': {'description': {'value': desc, 'unidentified': ''}, 'source': source, 'equipado': False, 'equipado2': {'slot': 0, 'type': 'body'}, 'carregado': True, 'peso': 0, 'espacos': espacos, 'qtd': 1, 'preco': 0,
+                       'pv': {'value': 3, 'min': 0, 'max': 3}, 'rd': 0, 'tipo': 'acessorio', 'armadura': {'value': 0, 'penalidade': 0, 'maxAtr': 0}, 'origin': '', 'tags': [], 'rolltags': [], 'chatFlavor': '', 'chatGif': '',
+                       'ativacao': {'custo': 0, 'condicao': '', 'execucao': '', 'qtd': '', 'special': ''}, 'upgrades': {'melhoria1': '', 'melhoria2': '', 'melhoria3': '', 'melhoria4': '', 'material': '', 'encanto1': '', 'encanto2': '', 'encanto3': ''},
+                       'melhorias': {}, 'encantos': {}, 'enableAutoUpgrades': False, 'rolls': []},
+            '_stats': dict(STATS), 'sort': sort, 'ownership': {'default': 0}, 'flags': {}, '_key': f'!items!{i}'}
+docs += [
+ parceiro('Knox Quíron (Parceiro)', 'veterano', 'icons/svg/mystery-man.svg', 'Guerra Artoniana, Aventura 13b',
+          'Ginete eleghariano, campeão da Grande Final das Corridas de Cavalo. Fornece +2 em Cavalgar, Percepção e Sobrevivência e +2 em testes de resistência de um personagem montado (o bônus de resistência só vale montado; ative-o manualmente).',
+          effects=ef('Knox Quíron (Parceiro)', 'icons/svg/mystery-man.svg', [('system.pericias.cava.bonus', 2), ('system.pericias.perc.bonus', 2), ('system.pericias.sobr.bonus', 2)]), sort=490000),
+ poder('Hippion (Parceiro)', '<p>Hippion, o Deus Menor dos Cavalos, é um <strong>parceiro montaria Grande mestre</strong> (Tormenta20, p. 260). Só aceita ser montado por personagens que julgue dignos e que tenham o poder Ginete (quem o alcança na corrida recebe o poder concedido Ginete Altivo, que cumpre o pré-requisito).</p>'
+  '<p>Seu deslocamento muda para 24m, o personagem recebe duas ações de movimento extras por turno (apenas para se deslocar) e soma a Força de Hippion (+10) à sua.</p>',
+  'Guerra Artoniana, Aventura 13b', 'geral', 'Montaria', fp, f'{MOD}/assets/aventura-13b/tokens/hippion.webp', sort=495000),
+ poder('Ginete Altivo (Dádiva de Hippion)', '<p>Enquanto está montado sobre um cavalo, você recebe +2 em testes de ataque e em Cavalgar. Além disso, passa automaticamente em testes de Cavalgar para não cair do cavalo ao sofrer dano e não sofre penalidades para atacar à distância ou lançar magias quando montado em cavalos.</p><p>Este poder conta como o poder Ginete para efeitos de pré-requisitos de outras habilidades.</p>',
+  'Guerra Artoniana, p. 192', 'concedido', '', fq, 'icons/svg/combat.svg', effects=[('Ginete Altivo: +2 em Cavalgar', 'icons/svg/combat.svg', [('system.pericias.cava.bonus', 2)])], sort=350000),
+ equip('Madeixa de Hippion', '<p>Esta madeixa pode ser vestida junto ao corpo, presa em um colar ou pulseira, ou amarrada a uma peça de roupa. Fornece +5 em Adestramento, Atletismo e Cavalgar. 1 espaço. <strong>Artefato.</strong></p>', 'Guerra Artoniana, p. 192', 'icons/svg/item-bag.svg',
+       effects=[('Madeixa de Hippion', 'icons/svg/item-bag.svg', [('system.pericias.ades.bonus', 5), ('system.pericias.atle.bonus', 5), ('system.pericias.cava.bonus', 5)])], sort=710000),
+ equip('Braço Metálico de Ivan Zogarov', '<p>Prótese mágica que pode substituir o braço esquerdo de um personagem, por meio de uma cirurgia (teste de Cura, ou Ofício [artesão] para um recipiente golem, CD 30). Concede redução de dano 5, +2 em testes de ataque e rolagens de dano corpo a corpo e aumenta o dano desarmado em um passo. É um item vestido e ocupa 2 espaços.</p>'
+  '<p><strong>Sinergia Braçal:</strong> se o mesmo personagem tiver também o braço de gelo eterno do Coronel Reggar Wortric (direito), o bônus em Força do braço de gelo sobe para +4 e o aumento do dano desarmado passa a dois passos.</p>', 'Guerra Artoniana, p. 184', 'icons/svg/item-bag.svg', espacos=2, sort=720000),
+]
 for old in list(OUT.glob('item-*.json')) + list(OUT.glob('pasta-*.json')): old.unlink()
 for d in docs:
     p = ('pasta-' if d['_key'].startswith('!folders!') else 'item-') + slug(d['name']) + f"_{d['_id']}.json"

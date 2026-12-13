@@ -18,3 +18,13 @@
 - **Seis finntroll do ritual (aventura 7):** o livro não indica a ficha; sem atores.
 - **Não criados:** itens "Doutrinadora" e "Braço das Uivantes" (aventura 7), tatuagens da iniciação de Iskandor e itens de Smokestone.
 - **Parceiros criados em Extras:** Almuth, Loras, Isilgro, Phryxos, Lasus, Nargom, Lothar, Senhor Porrada e Iskandor (os genéricos só têm descrição, sem efeitos).
+
+## Aventuras 11, 12 e 13 (a, b, c)
+- **Nomes de cena:** vêm dos títulos de cena do livro; as de 12 e 13 são por local/encontro, mas só li os cabeçalhos e os encontros com "Criaturas". Conferir se faltou algum local de batalha (principalmente em 13a "A Visão", 13b "A Batalha nos Céus/Pradarias" e 13c "A Batalha de Zakharin", que têm várias posições de batalha).
+- **Tokens escolhidos pela legenda/visual:** Dançarino de Guerra Veterano (p. 164), Companhia Blindada (p. 167, pode ser o Leonn Jäger), Ogro Caçador (p. 205), Rark Cascos Sangrentos, Zallia (p. 196; pode ser a Silloherom), Hippion.
+- **Aventura 12:** o bloco "Campo de Batalha/Leonn Jäger, Guerra +23" (quadro de batalha) não virou ator. As tropas (Companhia Blindada, Grupo de Assalto Veterano etc.) são fichas normais, como no livro.
+- **Aventura 13c:** "Khand Bierhoff IV (p. 222)" não tem ficha própria no livro (só a do Khand III); não criei ator.
+- **Aventura 13a:** Lorde General Klinsmann tem ficha na aventura 16, então não foi criado aqui.
+- **Fichas do livro básico usadas:** Troll das Cavernas, Troll, Finntroll Feitor, Capelão de Guerra, Capitão-Baluarte, Cavaleiro do Leopardo Sangrento, Colosso Supremo, Hidra, Serpe, Gárgula, Grifo, Centauro Combatente/Xamã, Sargento-mor. Magias fora do compêndio (Soco de Arsenal, Açoite Flamejante) ficaram só no texto.
+- **Extras novos:** Knox Quíron e Hippion (parceiros), Ginete Altivo (poder concedido, +2 em ataque só descrito), Madeixa de Hippion e Braço Metálico de Ivan Zogarov (acessórios; o braço está sem efeitos automáticos).
+- **Não criados:** braço de gelo eterno e armas do Wortric (aventura 7), "Espada baronial" e demais itens do livro básico.

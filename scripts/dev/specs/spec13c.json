@@ -1,0 +1,148 @@
+{
+ "code": "13c",
+ "number": 13,
+ "title": "A Batalha de Zakharin",
+ "pdf": "/mnt/user-data/uploads/T20-Guerra-Artoniana-v1_2.pdf",
+ "pages": [
+  212,
+  227
+ ],
+ "work": "/tmp/sbh",
+ "skip": [
+  0,
+  1,
+  2,
+  3
+ ],
+ "loose": false,
+ "creatures": [
+  [
+   "ARQUEMIS-A",
+   null
+  ],
+  [
+   "Khand Bierhoff III, Arquimago da Ordem Magibélica",
+   null
+  ],
+  [
+   "Ginete de Serpe",
+   null
+  ],
+  [
+   "Purista Veterano",
+   null
+  ],
+  [
+   "Arcano de Guerra",
+   null
+  ],
+  [
+   "Arcano de Guerra Veterano",
+   null
+  ]
+ ],
+ "sources": [
+  {
+   "pdf": "/mnt/user-data/uploads/T20-Guerra-Artoniana-v1_2.pdf",
+   "pages": [
+    169,
+    169
+   ],
+   "skip": [
+    0,
+    1
+   ],
+   "loose": false,
+   "creatures": [
+    [
+     "Grupo de Assalto de Elite",
+     null
+    ]
+   ]
+  },
+  {
+   "pdf": "/mnt/user-data/uploads/T20-Guerra-Artoniana-v1_2.pdf",
+   "pages": [
+    170,
+    170
+   ],
+   "skip": [
+    0
+   ],
+   "loose": false,
+   "creatures": [
+    [
+     "Golem de Reconhecimento",
+     null
+    ]
+   ]
+  },
+  {
+   "pdf": "/mnt/user-data/uploads/T20-Basico29092026-v1_3.pdf",
+   "pages": [
+    300,
+    300
+   ],
+   "skip": [
+    0,
+    1
+   ],
+   "loose": true,
+   "creatures": [
+    [
+     "Sargento-mor",
+     null
+    ]
+   ]
+  },
+  {
+   "pdf": "/mnt/user-data/uploads/T20-Basico29092026-v1_3.pdf",
+   "pages": [
+    299,
+    299
+   ],
+   "skip": [
+    0,
+    1,
+    2
+   ],
+   "loose": true,
+   "creatures": [
+    [
+     "Serpe",
+     null
+    ]
+   ]
+  }
+ ],
+ "npcs": [
+  [
+   "Zellantha",
+   "zellantha"
+  ],
+  [
+   "Bertha",
+   "bertha"
+  ],
+  [
+   "Rei Walfengarr Roggandin",
+   "rei-walfengarr-roggandin"
+  ]
+ ],
+ "auto_handouts": true,
+ "handouts": [],
+ "maps": [
+  {
+   "name": "Topo do Colosso ARQUEMIS-A"
+  },
+  {
+   "name": "Túnel de Acesso"
+  },
+  {
+   "name": "Fábrica da Morte - Caldeira"
+  },
+  {
+   "name": "A Batalha de Zakharin"
+  }
+ ]
+}

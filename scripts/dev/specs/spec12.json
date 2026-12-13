@@ -1,0 +1,71 @@
+{
+ "code": "12",
+ "number": 12,
+ "title": "A Batalha de Svalas",
+ "pdf": "/mnt/user-data/uploads/T20-Guerra-Artoniana-v1_2.pdf",
+ "pages": [
+  162,
+  171
+ ],
+ "work": "/tmp/sbh",
+ "skip": [
+  0
+ ],
+ "loose": false,
+ "creatures": [
+  [
+   "Cão Teravith",
+   null
+  ],
+  [
+   "Dançarino de Guerra Veterano",
+   "dancarino-de-guerra-veterano"
+  ],
+  [
+   "Soldado Blindado",
+   null
+  ],
+  [
+   "Krozzyn",
+   null
+  ],
+  [
+   "Grupo de Assalto Veterano",
+   null
+  ],
+  [
+   "Caçador de Impuros",
+   null
+  ],
+  [
+   "Golem de Reconhecimento",
+   null
+  ],
+  [
+   "Companhia Blindada",
+   "companhia-blindada"
+  ],
+  [
+   "Leonn Jäger",
+   null
+  ]
+ ],
+ "sources": [],
+ "npcs": [],
+ "auto_handouts": true,
+ "handouts": [],
+ "maps": [
+  {
+   "name": "Campo de Batalha de Svalas"
+  },
+  {
+   "name": "Cães de Guerra"
+  },
+  {
+   "name": "Dançarinos de Guerra"
+  },
+  {
+   "name": "Por Svalas! - Batalha Final"
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+  "name": "Hippion (Parceiro)",
+  "type": "poder",
+  "img": "modules/guerra-artoniana-t20/assets/aventura-13b/tokens/hippion.webp",
+  "effects": [],
+  "flags": {},
+  "system": {
+    "description": {
+      "value": "<p>Hippion, o Deus Menor dos Cavalos, é um <strong>parceiro montaria Grande mestre</strong> (Tormenta20, p. 260). Só aceita ser montado por personagens que julgue dignos e que tenham o poder Ginete (quem o alcança na corrida recebe o poder concedido Ginete Altivo, que cumpre o pré-requisito).</p><p>Seu deslocamento muda para 24m, o personagem recebe duas ações de movimento extras por turno (apenas para se deslocar) e soma a Força de Hippion (+10) à sua.</p>",
+      "unidentified": ""
+    },
+    "source": "Guerra Artoniana, Aventura 13b",
+    "ativacao": {
+      "execucao": "passive",
+      "custo": 0,
+      "qtd": "",
+      "condicao": "",
+      "special": ""
+    },
+    "duracao": {
+      "value": 0,
+      "units": "inst",
+      "special": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+      "pericia": "",
+      "atributo": "",
+      "bonus": 0,
+      "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Montaria",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [],
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+  },
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "folder": "YZlfeaGwbYOHiRz9",
+  "ownership": {
+    "default": 0
+  },
+  "sort": 495000,
+  "_id": "dolZhUXtYaRPzZdh",
+  "_key": "!items!dolZhUXtYaRPzZdh"
+}

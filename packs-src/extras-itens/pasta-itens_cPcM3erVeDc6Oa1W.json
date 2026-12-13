@@ -1,0 +1,23 @@
+{
+  "_key": "!folders!cPcM3erVeDc6Oa1W",
+  "type": "Item",
+  "folder": null,
+  "name": "Itens",
+  "color": "#6b0606",
+  "sorting": "a",
+  "description": "",
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_id": "cPcM3erVeDc6Oa1W",
+  "sort": 700000
+}

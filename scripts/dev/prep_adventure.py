@@ -43,6 +43,9 @@ def clean_block(L, name, nd):
     for i, l in enumerate(lines[1:], 1):
         if re.match(r'^(Humanoide|Monstro|Animal|Morto-vivo|Construto|Espírito)\b', l.strip()):
             del lines[1:i]; break
+    for j, l in enumerate(lines):             # texto de outra ficha que escapa depois do Tesouro é descartado
+        if re.search(r'\bTesouro\s+\S', l) or l.rstrip().endswith('Tesouro'):
+            lines = lines[:j + 1 + (1 if l.rstrip().endswith('Tesouro') else 0)]; break
     return '\n'.join(lines)
 out = read_source(spec) if spec.get('creatures') else []
 for src in spec.get('sources', []):          # fichas de outras fontes (ex.: livro básico do Tormenta20)

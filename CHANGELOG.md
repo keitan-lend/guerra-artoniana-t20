@@ -5,3 +5,6 @@
 
 ## 0.2.0
 - Aventuras 1 a 10: atores, cenas por local de batalha, diários de ilustração e Extras (parceiros e poderes).
+
+## 0.3.0
+- Aventuras 11, 12, 13a, 13b e 13c: atores, cenas por local de batalha, diários de ilustração e Extras.

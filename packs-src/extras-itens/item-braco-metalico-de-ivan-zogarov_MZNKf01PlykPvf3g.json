@@ -1,0 +1,80 @@
+{
+  "folder": "cPcM3erVeDc6Oa1W",
+  "name": "Braço Metálico de Ivan Zogarov",
+  "type": "equipamento",
+  "_id": "MZNKf01PlykPvf3g",
+  "img": "icons/svg/item-bag.svg",
+  "effects": [],
+  "system": {
+    "description": {
+      "value": "<p>Prótese mágica que pode substituir o braço esquerdo de um personagem, por meio de uma cirurgia (teste de Cura, ou Ofício [artesão] para um recipiente golem, CD 30). Concede redução de dano 5, +2 em testes de ataque e rolagens de dano corpo a corpo e aumenta o dano desarmado em um passo. É um item vestido e ocupa 2 espaços.</p><p><strong>Sinergia Braçal:</strong> se o mesmo personagem tiver também o braço de gelo eterno do Coronel Reggar Wortric (direito), o bônus em Força do braço de gelo sobe para +4 e o aumento do dano desarmado passa a dois passos.</p>",
+      "unidentified": ""
+    },
+    "source": "Guerra Artoniana, p. 184",
+    "equipado": false,
+    "equipado2": {
+      "slot": 0,
+      "type": "body"
+    },
+    "carregado": true,
+    "peso": 0,
+    "espacos": 2,
+    "qtd": 1,
+    "preco": 0,
+    "pv": {
+      "value": 3,
+      "min": 0,
+      "max": 3
+    },
+    "rd": 0,
+    "tipo": "acessorio",
+    "armadura": {
+      "value": 0,
+      "penalidade": 0,
+      "maxAtr": 0
+    },
+    "origin": "",
+    "tags": [],
+    "rolltags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "ativacao": {
+      "custo": 0,
+      "condicao": "",
+      "execucao": "",
+      "qtd": "",
+      "special": ""
+    },
+    "upgrades": {
+      "melhoria1": "",
+      "melhoria2": "",
+      "melhoria3": "",
+      "melhoria4": "",
+      "material": "",
+      "encanto1": "",
+      "encanto2": "",
+      "encanto3": ""
+    },
+    "melhorias": {},
+    "encantos": {},
+    "enableAutoUpgrades": false,
+    "rolls": []
+  },
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "sort": 720000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_key": "!items!MZNKf01PlykPvf3g"
+}

@@ -1,0 +1,90 @@
+{
+ "code": "06",
+ "number": 6,
+ "title": "O Retorno da Rainha",
+ "pdf": "/mnt/user-data/uploads/T20-Guerra-Artoniana-v1_2.pdf",
+ "pages": [
+  94,
+  107
+ ],
+ "work": "/tmp/sbh",
+ "skip": [],
+ "creatures": [
+  [
+   "Pirata",
+   null
+  ],
+  [
+   "Nargom Mandíbula",
+   "nargom-mandibula"
+  ],
+  [
+   "Salgueiro Chorão",
+   null
+  ],
+  [
+   "Gigante Bicéfalo",
+   null
+  ],
+  [
+   "Senhor Porrada",
+   "senhor-porrada"
+  ]
+ ],
+ "sources": [
+  {
+   "pdf": "/mnt/user-data/uploads/T20-Basico29092026-v1_3.pdf",
+   "pages": [
+    300,
+    300
+   ],
+   "skip": [
+    1,
+    2
+   ],
+   "creatures": [
+    [
+     "Recruta Purista",
+     null
+    ]
+   ]
+  },
+  {
+   "pdf": "/mnt/user-data/uploads/T20-Basico29092026-v1_3.pdf",
+   "pages": [
+    314,
+    315
+   ],
+   "skip": [
+    0,
+    2
+   ],
+   "loose": true,
+   "creatures": [
+    [
+     "Troll",
+     null
+    ]
+   ]
+  }
+ ],
+ "npcs": [
+  [
+   "Lothar",
+   "lothar"
+  ]
+ ],
+ "auto_handouts": true,
+ "handouts": [],
+ "maps": [
+  {
+   "name": "Rio Villent - Prosciutto Del Mare (Salgueiro Chorão)"
+  },
+  {
+   "name": "Povoado Svalano - Puristas e Troll"
+  },
+  {
+   "name": "Povoado Svalano - Gigante Bicéfalo"
+  }
+ ]
+}

@@ -50,6 +50,30 @@ docs = [pasta_parc, pasta_pod,
   '<p>Você pode gastar uma ação de movimento e 1 PM para fazer uma coreografia que parece uma dança, mas esconde técnicas que o preparam para a luta. Até o fim da cena, sempre que faz um teste de ataque desarmado, você rola dois dados e usa o melhor resultado.</p>'
   '<p><strong>Pré-requisitos:</strong> habilidade Briga ou Estilo Desarmado, Sab 1, ser treinado por Kasumi.</p>',
   'Guerra Artoniana, p. 85', 'combate', '', fq, 'icons/svg/combat.svg', execucao='move', custo=1, units='scene', sort=300000)]
+
+def tok(adv, slug): return f'{MOD}/assets/aventura-{adv}/tokens/{slug}.webp'
+def parceiro(nome, tipo, img, fonte, extra='', effects=(), sort=0):
+    d = (f'<p>{nome.split(" (")[0]} é um <strong>parceiro {tipo}</strong> (Tormenta20, p. 260).</p>' + (f'<p>{extra}</p>' if extra else ''))
+    return poder(nome, d, fonte, 'geral', 'Parceiros', fp, img, effects=effects, sort=sort)
+def ef(nome, img, changes): return [(nome, img, changes)]
+PARC = [
+ parceiro('Almuth (Parceiro)', 'atirador veterano', tok('01', 'almuth-benkhart'), 'Guerra Artoniana, Aventura 6', 'Almuth, a Taverneira, torna-se parceira se o personagem passar em um teste de perícia social (CD 25; exceto Intimidação) ao beber com ela nas ruínas de Karst.', sort=400000),
+ parceiro('Loras (Parceiro)', 'ajudante veterano', f'{MOD}/assets/aventura-03/tokens/p051-03.webp', 'Guerra Artoniana, Aventura 6', 'Loras, a Castelã, fornece +2 em Iniciativa, Reflexos e Vontade (um teste de Atuação ou Diplomacia para animá-la, nas ruínas de Karst).',
+          effects=ef('Loras (Parceiro)', 'icons/svg/mystery-man.svg', [('system.pericias.inic.bonus', 2), ('system.pericias.refl.bonus', 2), ('system.pericias.vont.bonus', 2)]), sort=410000),
+ parceiro('Isilgro (Parceiro)', 'médico veterano', tok('01', 'isilgro-coracao-de-ouro'), 'Guerra Artoniana, Aventura 6', 'O tesoureiro torna-se parceiro se, depois de ajudá-lo a cavar, o personagem recusar o dinheiro (Diplomacia ou Enganação CD 25).', sort=420000),
+ parceiro('Phryxos (Parceiro)', 'guardião veterano', tok('01', 'phryxos-filho-de-goblin'), 'Guerra Artoniana, Aventura 6', 'Phryxos, o Guarda-Costas, torna-se parceiro se o personagem treinar com ele sobre os muros do castelo e passar em Luta ou Pontaria (CD 25).', sort=430000),
+ parceiro('Lasus (Parceiro)', 'destruidor veterano', tok('01', 'lasus-de-gallien'), 'Guerra Artoniana, Aventura 6', 'Lasus, o Alquimista, torna-se parceiro se o personagem pescar com ele no barco e passar em Sobrevivência ou Conhecimento (CD 25).', sort=440000),
+ parceiro('Nargom (Parceiro)', 'veterano', tok('06', 'nargom-mandibula'), 'Guerra Artoniana, p. 94',
+          'Fornece +2 em Enganação, Pilotagem e testes de resistência (por seu famoso instinto de preservação). Sempre que os personagens entram em combate, há 50% de chance de ele sumir misteriosamente e voltar depois com alguma desculpa.',
+          effects=ef('Nargom (Parceiro)', tok('06', 'nargom-mandibula'), [('system.pericias.enga.bonus', 2), ('system.pericias.pilo.bonus', 2), ('system.pericias.fort.bonus', 2), ('system.pericias.refl.bonus', 2), ('system.pericias.vont.bonus', 2)]), sort=450000),
+ parceiro('Lothar (Parceiro)', 'escudeiro', tok('06', 'lothar'), 'Guerra Artoniana, p. 99',
+          'Fornece +2 na Defesa e permite que o personagem use o poder Golpe Divino como um paladino de 1º nível; se o personagem já possui esse poder, o custo para ativá-lo diminui em 1 PM. Só se torna parceiro após o tratamento prestado pelo grupo (teste estendido de Cura CD 25).',
+          effects=ef('Lothar (Parceiro)', tok('06', 'lothar'), [('system.attributes.defesa.bonus', 2)]), sort=460000),
+ parceiro('Senhor Porrada (Parceiro)', 'fortão mestre', tok('06', 'senhor-porrada'), 'Guerra Artoniana, Aventura 6', 'O orc clérigo acompanha o grupo se convencido (Diplomacia CD 20 quando o grupo já tem mais de dois parceiros).', sort=470000),
+ parceiro('Iskandor (Parceiro)', 'parrudo veterano', tok('10', 'iskandor'), 'Guerra Artoniana, p. 134', 'Apenas durante a aventura A Trinca: +2 em todos os testes de perícias baseadas em Força e +1d12 em uma rolagem de dano corpo a corpo por rodada (o +1d12 não é automático).',
+          effects=ef('Iskandor (Parceiro)', tok('10', 'iskandor'), [('system.pericias.atle.bonus', 2), ('system.pericias.luta.bonus', 2)]), sort=480000),
+]
+docs += PARC
 for old in list(OUT.glob('item-*.json')) + list(OUT.glob('pasta-*.json')): old.unlink()
 for d in docs:
     p = ('pasta-' if d['_key'].startswith('!folders!') else 'item-') + slug(d['name']) + f"_{d['_id']}.json"

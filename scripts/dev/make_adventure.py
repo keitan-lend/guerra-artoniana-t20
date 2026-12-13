@@ -61,7 +61,7 @@ def journal(nome, slugname, i):
         "ownership": {"default": 0}, "flags": {}, "_stats": copy.deepcopy(STATS)}
 journals = [journal(n, s, i) for i, (n, s) in enumerate(cfg['handouts'])]
 aid = stable('aventura', N); doc = copy.deepcopy(adv)
-doc.update({'_id': aid, '_key': f'!adventures!{aid}', 'name': TITLE, 'img': f'modules/guerra-artoniana-t20/assets/aventura-{NN}/capa.webp', 'caption': f'Jornada Heroica: Guerra Artoniana, Aventura {NN} - {TITLE}', 'description': '<p style="text-align:justify">' + json.load(open(Path(__file__).resolve().parent / 'specs' / 'resumos.json', encoding='utf-8')).get(CODE, '') + '</p>', 'folder': pid, 'sort': 0,
+doc.update({'_id': aid, '_key': f'!adventures!{aid}', 'name': TITLE, 'img': (f'modules/guerra-artoniana-t20/assets/aventura-{NN}/capa.webp' if (Path(__file__).resolve().parents[2] / 'assets' / f'aventura-{NN}' / 'capa.webp').exists() else ''), 'caption': f'Jornada Heroica: Guerra Artoniana, Aventura {NN} - {TITLE}', 'description': '<p style="text-align:justify">' + json.load(open(Path(__file__).resolve().parent / 'specs' / 'resumos.json', encoding='utf-8')).get(CODE, '') + '</p>', 'folder': pid, 'sort': 0,
     'actors': actors, 'scenes': scenes, 'journal': journals, 'items': [], 'tables': [], 'macros': [], 'cards': [], 'playlists': [], 'combats': [], 'folders': folders})
 doc['_stats'] = copy.deepcopy(STATS)
 slug = ''.join(c if c.isalnum() else '-' for c in __import__('unicodedata').normalize('NFKD', TITLE.lower()).encode('ascii', 'ignore').decode()).strip('-')

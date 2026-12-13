@@ -21,9 +21,11 @@ def columns(pdf, p):
 
 HEAD = re.compile(r'^\s*(?:(?P<name>[^\n]{1,60}?)\s{2,})?ND\s+(?P<nd>\d+(?:/\d+)?|S\+?)(?:\s{2,}\S.*)?\s*$')
 
+HEAD_LOOSE = re.compile(r'^\s*(?P<name>[A-ZÀ-Ú][^\n.]{0,58}?)\s+ND\s+(?P<nd>\d+(?:/\d+)?|S\+?)\s*$')   # cabeçalho com 1 espaço (coluna estreita)
+
 LABELS = re.compile(r'^\s*(INICIATIVA|DEFESA|PONTOS DE|DESLOCAMENTO|CORPO A CORPO|À DISTÂNCIA|FOR\s+[-—–\d]|PERÍCIAS|EQUIPAMENTO|TESOURO|MAGIAS|•)', re.I)
 
-def blocks(pdf, p0, p1):
+def blocks(pdf, p0, p1, loose=False):
     """Devolve lista de (pagina, nome, nd, linhas_do_bloco), lendo coluna esquerda e direita de cada página.
     O bloco termina em TESOURO (ou, sem TESOURO, quando o texto narrativo recomeça depois de PERÍCIAS/EQUIPAMENTO)."""
     flat = []
@@ -36,7 +38,7 @@ def blocks(pdf, p0, p1):
     res = []
     n = len(flat)
     for i, (p, l) in enumerate(flat):
-        m = HEAD.match(l)
+        m = HEAD.match(l) or (HEAD_LOOSE.match(l) if loose else None)
         if not m:
             continue
         lines = [l]
@@ -44,7 +46,7 @@ def blocks(pdf, p0, p1):
         seen_attr = False
         while k < n and len(lines) < 170:
             cur = flat[k][1]
-            if HEAD.match(cur):
+            if HEAD.match(cur) or (loose and HEAD_LOOSE.match(cur)):
                 break
             if re.match(r'^\s*FOR\s+[-—–\d]', cur, re.I):
                 seen_attr = True

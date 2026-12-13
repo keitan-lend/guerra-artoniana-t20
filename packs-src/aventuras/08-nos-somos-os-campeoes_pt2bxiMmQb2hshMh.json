@@ -1,0 +1,226 @@
+{
+  "_key": "!adventures!pt2bxiMmQb2hshMh",
+  "name": "Nós Somos os Campeões",
+  "img": "modules/guerra-artoniana-t20/assets/aventura-08/capa.webp",
+  "caption": "Jornada Heroica: Guerra Artoniana, Aventura 08 - Nós Somos os Campeões",
+  "description": "<p style=\"text-align:justify\"></p>",
+  "actors": [],
+  "combats": [],
+  "items": [],
+  "journal": [
+    {
+      "_id": "pkMCC4QXGjFVUtmH",
+      "name": "Ilustração (p. 126)",
+      "pages": [
+        {
+          "_id": "chOG0nfyJ3I225Cz",
+          "name": "Ilustração (p. 126)",
+          "type": "image",
+          "title": {
+            "show": true,
+            "level": 1
+          },
+          "image": {
+            "caption": ""
+          },
+          "text": {
+            "format": 1
+          },
+          "video": {
+            "controls": true,
+            "volume": 0.5
+          },
+          "src": "modules/guerra-artoniana-t20/assets/aventura-08/handouts/p130-01.webp",
+          "system": {},
+          "sort": 0,
+          "ownership": {
+            "default": -1
+          },
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        }
+      ],
+      "folder": "j3vzdQXK85BIod6g",
+      "sort": 100000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    }
+  ],
+  "scenes": [],
+  "tables": [],
+  "macros": [],
+  "cards": [],
+  "playlists": [],
+  "folders": [
+    {
+      "type": "Actor",
+      "folder": null,
+      "name": "Guerra Artoniana",
+      "color": "#6b0606",
+      "sorting": "a",
+      "_id": "fzLCfWFm5kpwEjJ0",
+      "description": "",
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "type": "JournalEntry",
+      "folder": null,
+      "name": "Guerra Artoniana",
+      "color": "#6b0606",
+      "sorting": "a",
+      "_id": "OkYDJW80uJ5oBFVV",
+      "description": "",
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "type": "Scene",
+      "folder": null,
+      "name": "Guerra Artoniana",
+      "color": "#6b0606",
+      "sorting": "a",
+      "_id": "CrQayKHx3TBurroL",
+      "description": "",
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "type": "Actor",
+      "folder": "fzLCfWFm5kpwEjJ0",
+      "name": "08 - Nós Somos os Campeões",
+      "color": "#c01c28",
+      "sorting": "a",
+      "_id": "O8f93sCPEGPzlbpv",
+      "description": "",
+      "sort": 100000,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "type": "JournalEntry",
+      "folder": "OkYDJW80uJ5oBFVV",
+      "name": "08 - Nós Somos os Campeões",
+      "color": "#c01c28",
+      "sorting": "a",
+      "_id": "j3vzdQXK85BIod6g",
+      "description": "",
+      "sort": 100000,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "type": "Scene",
+      "folder": "CrQayKHx3TBurroL",
+      "name": "08 - Nós Somos os Campeões",
+      "color": "#c01c28",
+      "sorting": "a",
+      "_id": "DFifcHkcKKH4PDED",
+      "description": "",
+      "sort": 100000,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    }
+  ],
+  "folder": "lXDeVkvO82Zus1to",
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_id": "pt2bxiMmQb2hshMh",
+  "sort": 0
+}

@@ -1,0 +1,137 @@
+{
+  "name": "Lothar (Parceiro)",
+  "type": "poder",
+  "img": "modules/guerra-artoniana-t20/assets/aventura-06/tokens/lothar.webp",
+  "effects": [
+    {
+      "origin": "Item.AI85episPbhlpJ9Q",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {}
+      },
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "disabled": false,
+      "_id": "1HDsg3Xzu0un3UwV",
+      "transfer": true,
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Lothar (Parceiro)",
+      "img": "modules/guerra-artoniana-t20/assets/aventura-06/tokens/lothar.webp",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "system.attributes.defesa.bonus",
+            "value": 2,
+            "priority": null,
+            "type": "add",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": 0,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
+      "description": "",
+      "statuses": [],
+      "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "folder": null,
+      "_key": "!items.effects!AI85episPbhlpJ9Q.1HDsg3Xzu0un3UwV"
+    }
+  ],
+  "flags": {},
+  "system": {
+    "description": {
+      "value": "<p>Lothar é um <strong>parceiro escudeiro</strong> (Tormenta20, p. 260).</p><p>Fornece +2 na Defesa e permite que o personagem use o poder Golpe Divino como um paladino de 1º nível; se o personagem já possui esse poder, o custo para ativá-lo diminui em 1 PM. Só se torna parceiro após o tratamento prestado pelo grupo (teste estendido de Cura CD 25).</p>",
+      "unidentified": ""
+    },
+    "source": "Guerra Artoniana, p. 99",
+    "ativacao": {
+      "execucao": "passive",
+      "custo": 0,
+      "qtd": "",
+      "condicao": "",
+      "special": ""
+    },
+    "duracao": {
+      "value": 0,
+      "units": "inst",
+      "special": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+      "pericia": "",
+      "atributo": "",
+      "bonus": 0,
+      "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Parceiros",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [],
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+  },
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "folder": "YZlfeaGwbYOHiRz9",
+  "ownership": {
+    "default": 0
+  },
+  "sort": 460000,
+  "_id": "AI85episPbhlpJ9Q",
+  "_key": "!items!AI85episPbhlpJ9Q"
+}

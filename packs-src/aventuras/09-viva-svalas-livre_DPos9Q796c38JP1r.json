@@ -1,0 +1,286 @@
+{
+  "_key": "!adventures!DPos9Q796c38JP1r",
+  "name": "Viva Svalas Livre!",
+  "img": "modules/guerra-artoniana-t20/assets/aventura-09/capa.webp",
+  "caption": "Jornada Heroica: Guerra Artoniana, Aventura 09 - Viva Svalas Livre!",
+  "description": "<p style=\"text-align:justify\"></p>",
+  "actors": [],
+  "combats": [],
+  "items": [],
+  "journal": [
+    {
+      "_id": "i6AQ9fsizqWT20tz",
+      "name": "Ilustração (p. 128)",
+      "pages": [
+        {
+          "_id": "qE064vzoeFY1rOd4",
+          "name": "Ilustração (p. 128)",
+          "type": "image",
+          "title": {
+            "show": true,
+            "level": 1
+          },
+          "image": {
+            "caption": ""
+          },
+          "text": {
+            "format": 1
+          },
+          "video": {
+            "controls": true,
+            "volume": 0.5
+          },
+          "src": "modules/guerra-artoniana-t20/assets/aventura-09/handouts/p132-01.webp",
+          "system": {},
+          "sort": 0,
+          "ownership": {
+            "default": -1
+          },
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        }
+      ],
+      "folder": "7OH7RvGfIYgAB198",
+      "sort": 100000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "_id": "kr0xrCJFhYSW8C8L",
+      "name": "Ilustração (p. 131)",
+      "pages": [
+        {
+          "_id": "pL5IIg2Co7v0zkr7",
+          "name": "Ilustração (p. 131)",
+          "type": "image",
+          "title": {
+            "show": true,
+            "level": 1
+          },
+          "image": {
+            "caption": ""
+          },
+          "text": {
+            "format": 1
+          },
+          "video": {
+            "controls": true,
+            "volume": 0.5
+          },
+          "src": "modules/guerra-artoniana-t20/assets/aventura-09/handouts/p135-02.webp",
+          "system": {},
+          "sort": 0,
+          "ownership": {
+            "default": -1
+          },
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        }
+      ],
+      "folder": "7OH7RvGfIYgAB198",
+      "sort": 200000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    }
+  ],
+  "scenes": [],
+  "tables": [],
+  "macros": [],
+  "cards": [],
+  "playlists": [],
+  "folders": [
+    {
+      "type": "Actor",
+      "folder": null,
+      "name": "Guerra Artoniana",
+      "color": "#6b0606",
+      "sorting": "a",
+      "_id": "fzLCfWFm5kpwEjJ0",
+      "description": "",
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "type": "JournalEntry",
+      "folder": null,
+      "name": "Guerra Artoniana",
+      "color": "#6b0606",
+      "sorting": "a",
+      "_id": "OkYDJW80uJ5oBFVV",
+      "description": "",
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "type": "Scene",
+      "folder": null,
+      "name": "Guerra Artoniana",
+      "color": "#6b0606",
+      "sorting": "a",
+      "_id": "CrQayKHx3TBurroL",
+      "description": "",
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "type": "Actor",
+      "folder": "fzLCfWFm5kpwEjJ0",
+      "name": "09 - Viva Svalas Livre!",
+      "color": "#c01c28",
+      "sorting": "a",
+      "_id": "sd3w7OsQUfcCJlBM",
+      "description": "",
+      "sort": 100000,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "type": "JournalEntry",
+      "folder": "OkYDJW80uJ5oBFVV",
+      "name": "09 - Viva Svalas Livre!",
+      "color": "#c01c28",
+      "sorting": "a",
+      "_id": "7OH7RvGfIYgAB198",
+      "description": "",
+      "sort": 100000,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "type": "Scene",
+      "folder": "CrQayKHx3TBurroL",
+      "name": "09 - Viva Svalas Livre!",
+      "color": "#c01c28",
+      "sorting": "a",
+      "_id": "ae0iTsjRkCSyPL4r",
+      "description": "",
+      "sort": 100000,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    }
+  ],
+  "folder": "uASyduC10xXQClvS",
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_id": "DPos9Q796c38JP1r",
+  "sort": 0
+}

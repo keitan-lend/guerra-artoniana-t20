@@ -2600,79 +2600,12 @@
       },
       "items": [
         {
-          "name": "Maiores",
-          "type": "poder",
-          "img": "systems/tormenta20/icons/poderes/classes/conjuradores/alta-arcana.webp",
-          "effects": [],
-          "folder": null,
-          "sort": 100000,
-          "flags": {},
-          "system": {
-            "description": {
-              "value": "e mais poderosos que trolls comuns, são empregados pelos finntrolls como armas pesadas. Possuem ombros imensos, braços largos como troncos de árvore e cabeça redonda e abrutalhada.",
-              "unidentified": ""
-            },
-            "source": "Tormenta20 — Edição Jogo do Ano, p. 39",
-            "ativacao": {
-              "execucao": "",
-              "custo": 0,
-              "qtd": "",
-              "condicao": "",
-              "special": ""
-            },
-            "duracao": {
-              "value": 0,
-              "units": "inst",
-              "special": ""
-            },
-            "range": {
-              "value": null,
-              "units": ""
-            },
-            "efeito": "",
-            "alcance": "none",
-            "area": "",
-            "resistencia": {
-              "pericia": "",
-              "atributo": "sab",
-              "bonus": 0,
-              "txt": ""
-            },
-            "rolls": [],
-            "tipo": "ability",
-            "subtipo": "Arcanista",
-            "chatFlavor": "",
-            "tags": [
-              "Arcanista"
-            ],
-            "origin": "",
-            "chatGif": "",
-            "rolltags": [],
-            "automationtags": []
-          },
-          "ownership": {
-            "default": 0
-          },
-          "_stats": {
-            "coreVersion": "14.370",
-            "systemId": "tormenta20",
-            "systemVersion": "1.6.7",
-            "createdTime": null,
-            "modifiedTime": null,
-            "lastModifiedBy": null,
-            "compendiumSource": null,
-            "duplicateSource": null,
-            "exportSource": null
-          },
-          "_id": "yTGkBOPblpg2KJK8"
-        },
-        {
           "name": "Tacape",
           "type": "arma",
           "img": "systems/tormenta20/icons/itens/equipamentos/tacape.webp",
           "effects": [],
           "folder": null,
-          "sort": 200000,
+          "sort": 100000,
           "flags": {},
           "system": {
             "description": {
@@ -2811,7 +2744,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "OwiJMwyHK3QBtQ7d"
+          "_id": "yTGkBOPblpg2KJK8"
         },
         {
           "name": "Mordida",
@@ -2819,7 +2752,7 @@
           "img": "systems/tormenta20/icons/itens/equipamentos/adaga.webp",
           "effects": [],
           "folder": null,
-          "sort": 300000,
+          "sort": 200000,
           "flags": {},
           "system": {
             "description": {
@@ -2962,7 +2895,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "KDown6DEACUC97Li"
+          "_id": "OwiJMwyHK3QBtQ7d"
         },
         {
           "name": "Golpe Avassalador",
@@ -3024,7 +2957,7 @@
           },
           "_id": "u8yHC92S78jxQkEk",
           "folder": null,
-          "sort": 400000,
+          "sort": 300000,
           "ownership": {
             "default": 0
           }
@@ -3089,7 +3022,7 @@
           },
           "_id": "X5ab9XCyP7TEzj3U",
           "folder": null,
-          "sort": 500000,
+          "sort": 400000,
           "ownership": {
             "default": 0
           }
@@ -8125,11 +8058,11 @@
   "items": [],
   "journal": [
     {
-      "_id": "C8Xim4B2GvDOZSnJ",
+      "_id": "sJMFleabXBav4PlZ",
       "name": "Ilustração (p. 18)",
       "pages": [
         {
-          "_id": "Fi9Q3TTiDJzOnGCZ",
+          "_id": "C8Xim4B2GvDOZSnJ",
           "name": "Ilustração (p. 18)",
           "type": "image",
           "title": {
@@ -8185,11 +8118,11 @@
       }
     },
     {
-      "_id": "tazNSC0MlgRxYP7Q",
+      "_id": "Fi9Q3TTiDJzOnGCZ",
       "name": "Ilustração (p. 27)",
       "pages": [
         {
-          "_id": "7Ws60KJv2gAZr6QI",
+          "_id": "tazNSC0MlgRxYP7Q",
           "name": "Ilustração (p. 27)",
           "type": "image",
           "title": {
@@ -8388,7 +8321,7 @@
         "activeOnly": false
       },
       "templates": [],
-      "_id": "xQpSTbd1kML7TbvK",
+      "_id": "KDown6DEACUC97Li",
       "sort": 100000,
       "_stats": {
         "coreVersion": "14.370",
@@ -8544,7 +8477,7 @@
         "activeOnly": false
       },
       "templates": [],
-      "_id": "lPwRC2a8oU68VhUK",
+      "_id": "xQpSTbd1kML7TbvK",
       "sort": 200000,
       "_stats": {
         "coreVersion": "14.370",
@@ -8700,7 +8633,7 @@
         "activeOnly": false
       },
       "templates": [],
-      "_id": "sJMFleabXBav4PlZ",
+      "_id": "lPwRC2a8oU68VhUK",
       "sort": 300000,
       "_stats": {
         "coreVersion": "14.370",

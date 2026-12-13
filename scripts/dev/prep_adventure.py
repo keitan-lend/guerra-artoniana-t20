@@ -14,7 +14,7 @@ spec = json.load(open(sys.argv[1], encoding='utf-8'))
 N = str(spec.get('code') or spec['number']); work = Path(spec.get('work', '/tmp/sbh'))
 def read_source(src):
     """Lê os blocos de uma fonte {pdf, pages, skip, creatures}; [nome, token, {"copy": i}] reaproveita o bloco i da mesma fonte."""
-    B = sb.blocks(src['pdf'], src['pages'][0], src['pages'][1])
+    B = sb.blocks(src['pdf'], src['pages'][0], src['pages'][1], loose=src.get('loose', False))
     skip = set(src.get('skip', []))
     B = [b for i, b in enumerate(B) if i not in skip]
     real = [c for c in src['creatures'] if not (len(c) > 2 and isinstance(c[2], dict) and 'copy' in c[2])]
@@ -35,9 +35,14 @@ def clean_block(L, name, nd):
     lines = []
     for l in L:
         l = re.sub(r'^\s+', '', l); l = re.sub(r'^[a-zA-Z0-9]\s{3,}', '', l)
-        if re.fullmatch(r'[\W\d]{0,2}', l.strip()) and lines: continue      # ruído de coluna: ',' '1' soltos
+        l = re.sub(r'\s{3,}[A-Za-z•]$', '', l)                      # letra solta da coluna vizinha no fim da linha
+        if re.fullmatch(r'[\W\d]{0,2}|[A-Za-z]', l.strip()) and lines: continue      # ruído de coluna: ',' '1' soltos
         lines.append(l)
     lines[0] = f'{name} ND {nd}'
+    # fichas do livro básico trazem parágrafos de texto antes da linha de tipo: descartar o que vem entre o cabeçalho e o tipo
+    for i, l in enumerate(lines[1:], 1):
+        if re.match(r'^(Humanoide|Monstro|Animal|Morto-vivo|Construto|Espírito)\b', l.strip()):
+            del lines[1:i]; break
     return '\n'.join(lines)
 out = read_source(spec) if spec.get('creatures') else []
 for src in spec.get('sources', []):          # fichas de outras fontes (ex.: livro básico do Tormenta20)

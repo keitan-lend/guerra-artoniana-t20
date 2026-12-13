@@ -1,0 +1,92 @@
+{
+ "code": "07",
+ "number": 7,
+ "title": "O Castelo do Leão",
+ "pdf": "/mnt/user-data/uploads/T20-Guerra-Artoniana-v1_2.pdf",
+ "pages": [
+  108,
+  123
+ ],
+ "work": "/tmp/sbh",
+ "skip": [
+  0,
+  4
+ ],
+ "creatures": [
+  [
+   "Defeituosos Menores",
+   "aventura-01/tokens/defeituoso-menor"
+  ],
+  [
+   "Lady Alyssa",
+   "lady-alyssa"
+  ],
+  [
+   "Sir Thuranald",
+   "sir-thuranald"
+  ],
+  [
+   "Reggar Wortric",
+   "aventura-03/tokens/reggar-wortric"
+  ]
+ ],
+ "sources": [
+  {
+   "pdf": "/mnt/user-data/uploads/T20-Basico29092026-v1_3.pdf",
+   "pages": [
+    300,
+    300
+   ],
+   "skip": [
+    0,
+    2
+   ],
+   "creatures": [
+    [
+     "Soldado Purista",
+     null
+    ]
+   ]
+  },
+  {
+   "pdf": "/mnt/user-data/uploads/T20-Basico29092026-v1_3.pdf",
+   "pages": [
+    301,
+    301
+   ],
+   "skip": [
+    1,
+    2
+   ],
+   "loose": true,
+   "creatures": [
+    [
+     "Capelão de Guerra",
+     null
+    ]
+   ]
+  }
+ ],
+ "npcs": [
+  [
+   "Juliallihanna",
+   "juliallihanna"
+  ]
+ ],
+ "auto_handouts": true,
+ "handouts": [],
+ "maps": [
+  {
+   "name": "Floresta de Svalas - Defeituosos Menores"
+  },
+  {
+   "name": "Clareira do Cavaleiro Caído"
+  },
+  {
+   "name": "Castelo - Muralha e Torre de Vigia"
+  },
+  {
+   "name": "Castelo - Pátio do Ritual"
+  }
+ ]
+}

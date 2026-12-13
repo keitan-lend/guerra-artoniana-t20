@@ -1,0 +1,148 @@
+{
+ "code": "10",
+ "number": 10,
+ "title": "A Trinca",
+ "pdf": "/mnt/user-data/uploads/T20-Guerra-Artoniana-v1_2.pdf",
+ "pages": [
+  136,
+  145
+ ],
+ "work": "/tmp/sbh",
+ "skip": [],
+ "creatures": [
+  [
+   "Sahuagin Predador",
+   null
+  ],
+  [
+   "Sahuagin Metamorfo",
+   null
+  ],
+  [
+   "Sahuagin Capitão",
+   null
+  ],
+  [
+   "Bando Pirata",
+   null
+  ],
+  [
+   "Capitão Espinha",
+   "capitao-espinha"
+  ],
+  [
+   "Typhonn, Sacerdote Sahuagin",
+   null
+  ],
+  [
+   "Goblin de Sombreiro",
+   null
+  ],
+  [
+   "Goblin de Sombreiro Líder",
+   null
+  ],
+  [
+   "Pistoleiro",
+   null
+  ],
+  [
+   "Líder Pistoleiro",
+   null
+  ],
+  [
+   "Ingram Brassbones",
+   "ingram-brassbones"
+  ]
+ ],
+ "sources": [
+  {
+   "pdf": "/mnt/user-data/uploads/T20-Basico29092026-v1_3.pdf",
+   "pages": [
+    293,
+    293
+   ],
+   "skip": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "loose": true,
+   "creatures": [
+    [
+     "Aranha Gigante",
+     null
+    ]
+   ]
+  },
+  {
+   "pdf": "/mnt/user-data/uploads/T20-Basico29092026-v1_3.pdf",
+   "pages": [
+    304,
+    304
+   ],
+   "skip": [
+    1,
+    2
+   ],
+   "loose": true,
+   "creatures": [
+    [
+     "Falange",
+     null
+    ]
+   ]
+  },
+  {
+   "pdf": "/mnt/user-data/uploads/T20-Basico29092026-v1_3.pdf",
+   "pages": [
+    304,
+    304
+   ],
+   "skip": [
+    0,
+    2
+   ],
+   "loose": true,
+   "creatures": [
+    [
+     "Aparição",
+     null
+    ]
+   ]
+  }
+ ],
+ "npcs": [
+  [
+   "Salini Alan",
+   "salini-alan"
+  ],
+  [
+   "Iskandor",
+   "iskandor"
+  ]
+ ],
+ "auto_handouts": true,
+ "handouts": [],
+ "maps": [
+  {
+   "name": "Vilarejo Infestado de Aranhas"
+  },
+  {
+   "name": "Clareira da Falange"
+  },
+  {
+   "name": "Convés do Caronte (Capitão Espinha)"
+  },
+  {
+   "name": "Ilhota de Typhonn"
+  },
+  {
+   "name": "Smokestone - Salão de Jogo"
+  },
+  {
+   "name": "Smokestone - Casa de Leilões"
+  }
+ ]
+}

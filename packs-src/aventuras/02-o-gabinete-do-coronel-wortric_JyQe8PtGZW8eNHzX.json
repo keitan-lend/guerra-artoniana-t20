@@ -2359,259 +2359,16 @@
       },
       "items": [
         {
-          "name": "abaixo dos padrões da Supremacia",
-          "type": "tesouro",
-          "img": "systems/tormenta20/icons/itens/gerais/alforge.webp",
-          "system": {
-            "description": {
-              "value": "abaixo dos padrões da Supremacia<br>",
-              "unidentified": ""
-            },
-            "source": "Tormenta20 — Edição Jogo do Ano, p. 162",
-            "carregado": true,
-            "peso": 0,
-            "espacos": 0,
-            "qtd": 1,
-            "preco": 30,
-            "pv": {
-              "value": 0,
-              "max": 0
-            },
-            "rd": 0,
-            "container": false,
-            "origin": "",
-            "tags": [],
-            "chatFlavor": "",
-            "rolls": [],
-            "chatGif": "",
-            "ativacao": {
-              "custo": 0,
-              "condicao": "",
-              "execucao": "",
-              "qtd": "",
-              "special": ""
-            },
-            "consume": {
-              "amount": 0,
-              "mpMultiplier": false,
-              "target": "",
-              "type": ""
-            },
-            "duracao": {
-              "units": "inst",
-              "value": 0,
-              "special": ""
-            },
-            "range": {
-              "units": "",
-              "value": 0
-            },
-            "alcance": "",
-            "alvo": "",
-            "area": "",
-            "efeito": "",
-            "resistencia": {
-              "txt": "",
-              "pericia": "",
-              "atributo": "",
-              "bonus": 0
-            },
-            "rolltags": [],
-            "automationtags": []
-          },
-          "effects": [],
-          "flags": {},
-          "_stats": {
-            "coreVersion": "14.370",
-            "systemId": "tormenta20",
-            "systemVersion": "1.6.7",
-            "createdTime": null,
-            "modifiedTime": null,
-            "lastModifiedBy": null,
-            "compendiumSource": null,
-            "duplicateSource": null,
-            "exportSource": null
-          },
-          "folder": null,
-          "sort": 100000,
-          "ownership": {
-            "default": 0
-          },
-          "_id": "izVeUIR90VMk1NDW"
-        },
-        {
-          "name": "mas ainda superior ao da",
-          "type": "tesouro",
-          "img": "systems/tormenta20/icons/itens/gerais/alforge.webp",
-          "system": {
-            "description": {
-              "value": "mas ainda superior ao da maior parte do Reinado São usados em missões menos importantes<br>",
-              "unidentified": ""
-            },
-            "source": "Tormenta20 — Edição Jogo do Ano, p. 162",
-            "carregado": true,
-            "peso": 0,
-            "espacos": 0,
-            "qtd": 1,
-            "preco": 30,
-            "pv": {
-              "value": 0,
-              "max": 0
-            },
-            "rd": 0,
-            "container": false,
-            "origin": "",
-            "tags": [],
-            "chatFlavor": "",
-            "rolls": [],
-            "chatGif": "",
-            "ativacao": {
-              "custo": 0,
-              "condicao": "",
-              "execucao": "",
-              "qtd": "",
-              "special": ""
-            },
-            "consume": {
-              "amount": 0,
-              "mpMultiplier": false,
-              "target": "",
-              "type": ""
-            },
-            "duracao": {
-              "units": "inst",
-              "value": 0,
-              "special": ""
-            },
-            "range": {
-              "units": "",
-              "value": 0
-            },
-            "alcance": "",
-            "alvo": "",
-            "area": "",
-            "efeito": "",
-            "resistencia": {
-              "txt": "",
-              "pericia": "",
-              "atributo": "",
-              "bonus": 0
-            },
-            "rolltags": [],
-            "automationtags": []
-          },
-          "effects": [],
-          "flags": {},
-          "_stats": {
-            "coreVersion": "14.370",
-            "systemId": "tormenta20",
-            "systemVersion": "1.6.7",
-            "createdTime": null,
-            "modifiedTime": null,
-            "lastModifiedBy": null,
-            "compendiumSource": null,
-            "duplicateSource": null,
-            "exportSource": null
-          },
-          "folder": null,
-          "sort": 200000,
-          "ownership": {
-            "default": 0
-          },
-          "_id": "dosMPnGE4gOnaBZm"
-        },
-        {
-          "name": "como atacar aldeias com poucas",
-          "type": "tesouro",
-          "img": "systems/tormenta20/icons/itens/gerais/alforge.webp",
-          "system": {
-            "description": {
-              "value": "como atacar aldeias com poucas defesas<br>",
-              "unidentified": ""
-            },
-            "source": "Tormenta20 — Edição Jogo do Ano, p. 162",
-            "carregado": true,
-            "peso": 0,
-            "espacos": 0,
-            "qtd": 1,
-            "preco": 30,
-            "pv": {
-              "value": 0,
-              "max": 0
-            },
-            "rd": 0,
-            "container": false,
-            "origin": "",
-            "tags": [],
-            "chatFlavor": "",
-            "rolls": [],
-            "chatGif": "",
-            "ativacao": {
-              "custo": 0,
-              "condicao": "",
-              "execucao": "",
-              "qtd": "",
-              "special": ""
-            },
-            "consume": {
-              "amount": 0,
-              "mpMultiplier": false,
-              "target": "",
-              "type": ""
-            },
-            "duracao": {
-              "units": "inst",
-              "value": 0,
-              "special": ""
-            },
-            "range": {
-              "units": "",
-              "value": 0
-            },
-            "alcance": "",
-            "alvo": "",
-            "area": "",
-            "efeito": "",
-            "resistencia": {
-              "txt": "",
-              "pericia": "",
-              "atributo": "",
-              "bonus": 0
-            },
-            "rolltags": [],
-            "automationtags": []
-          },
-          "effects": [],
-          "flags": {},
-          "_stats": {
-            "coreVersion": "14.370",
-            "systemId": "tormenta20",
-            "systemVersion": "1.6.7",
-            "createdTime": null,
-            "modifiedTime": null,
-            "lastModifiedBy": null,
-            "compendiumSource": null,
-            "duplicateSource": null,
-            "exportSource": null
-          },
-          "folder": null,
-          "sort": 300000,
-          "ownership": {
-            "default": 0
-          },
-          "_id": "zzCmKnJQaPesR1mN"
-        },
-        {
           "name": "Alabarda",
           "type": "arma",
           "img": "systems/tormenta20/icons/itens/equipamentos/alabarda.webp",
           "effects": [],
           "folder": null,
-          "sort": 400000,
+          "sort": 100000,
           "flags": {},
           "system": {
             "description": {
-              "value": "Car 0  Alabarda<br><p style=\"text-align:justify\">Uma haste de madeira com 2m de comprimento e uma lâmina de machado na ponta. A alabarda é uma arma alongada.</p>",
+              "value": "Alabarda<br><p style=\"text-align:justify\">Uma haste de madeira com 2m de comprimento e uma lâmina de machado na ponta. A alabarda é uma arma alongada.</p>",
               "unidentified": ""
             },
             "source": "Tormenta20 — Edição Jogo do Ano, p. 146",
@@ -2747,7 +2504,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "6xOL8Fxf6eGAoD5E"
+          "_id": "izVeUIR90VMk1NDW"
         },
         {
           "name": "Cota de malha",
@@ -2755,7 +2512,7 @@
           "img": "systems/tormenta20/icons/itens/equipamentos/cota-malha.webp",
           "effects": [],
           "folder": null,
-          "sort": 500000,
+          "sort": 200000,
           "flags": {},
           "system": {
             "description": {
@@ -2824,7 +2581,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "BVwMpib4zKw2lRD0"
+          "_id": "dosMPnGE4gOnaBZm"
         },
         {
           "name": "Lutar em Formação",
@@ -2885,7 +2642,7 @@
                 "expired": false
               },
               "disabled": true,
-              "_id": "KI3AL2CEUrR2IaR8",
+              "_id": "zzCmKnJQaPesR1mN",
               "transfer": true,
               "name": "Lutar em Formação",
               "img": "icons/environment/people/infantry-army.webp",
@@ -2961,7 +2718,7 @@
           },
           "_id": "PUBE0ravOfsnpVFM",
           "folder": null,
-          "sort": 600000,
+          "sort": 300000,
           "ownership": {
             "default": 0
           }
@@ -3768,279 +3525,12 @@
       },
       "items": [
         {
-          "name": "A base dos batalhões puristas.",
-          "type": "poder",
-          "img": "systems/tormenta20/icons/poderes/classes/conjuradores/alta-arcana.webp",
-          "effects": [],
-          "folder": null,
-          "sort": 100000,
-          "flags": {},
-          "system": {
-            "description": {
-              "value": "São recrutados entre crianças da Supremacia (normalmente entre 10 a 12 anos) e enviados a um dos vários campos militares do reino. Lá aprendem a seguir ordens, a usar o equipamento dos batalhões e a seguir a doutrina purista.",
-              "unidentified": ""
-            },
-            "source": "Tormenta20 — Edição Jogo do Ano, p. 39",
-            "ativacao": {
-              "execucao": "",
-              "custo": 0,
-              "qtd": "",
-              "condicao": "",
-              "special": ""
-            },
-            "duracao": {
-              "value": 0,
-              "units": "inst",
-              "special": ""
-            },
-            "range": {
-              "value": null,
-              "units": ""
-            },
-            "efeito": "",
-            "alcance": "none",
-            "area": "",
-            "resistencia": {
-              "pericia": "",
-              "atributo": "sab",
-              "bonus": 0,
-              "txt": ""
-            },
-            "rolls": [],
-            "tipo": "ability",
-            "subtipo": "Arcanista",
-            "chatFlavor": "",
-            "tags": [
-              "Arcanista"
-            ],
-            "origin": "",
-            "chatGif": "",
-            "rolltags": [],
-            "automationtags": []
-          },
-          "ownership": {
-            "default": 0
-          },
-          "_stats": {
-            "coreVersion": "14.370",
-            "systemId": "tormenta20",
-            "systemVersion": "1.6.7",
-            "createdTime": null,
-            "modifiedTime": null,
-            "lastModifiedBy": null,
-            "compendiumSource": null,
-            "duplicateSource": null,
-            "exportSource": null
-          },
-          "_id": "9bd9wW43obKpat53"
-        },
-        {
-          "name": "É",
-          "type": "poder",
-          "img": "systems/tormenta20/icons/poderes/classes/conjuradores/alta-arcana.webp",
-          "effects": [],
-          "folder": null,
-          "sort": 200000,
-          "flags": {},
-          "system": {
-            "description": {
-              "value": "um treino brutal e eficaz. Muitos morrem. Os que sobrevivem se tornam jovens fortes e enrijecidos, repletos de cicatrizes no corpo e na alma.",
-              "unidentified": ""
-            },
-            "source": "Tormenta20 — Edição Jogo do Ano, p. 39",
-            "ativacao": {
-              "execucao": "",
-              "custo": 0,
-              "qtd": "",
-              "condicao": "",
-              "special": ""
-            },
-            "duracao": {
-              "value": 0,
-              "units": "inst",
-              "special": ""
-            },
-            "range": {
-              "value": null,
-              "units": ""
-            },
-            "efeito": "",
-            "alcance": "none",
-            "area": "",
-            "resistencia": {
-              "pericia": "",
-              "atributo": "sab",
-              "bonus": 0,
-              "txt": ""
-            },
-            "rolls": [],
-            "tipo": "ability",
-            "subtipo": "Arcanista",
-            "chatFlavor": "",
-            "tags": [
-              "Arcanista"
-            ],
-            "origin": "",
-            "chatGif": "",
-            "rolltags": [],
-            "automationtags": []
-          },
-          "ownership": {
-            "default": 0
-          },
-          "_stats": {
-            "coreVersion": "14.370",
-            "systemId": "tormenta20",
-            "systemVersion": "1.6.7",
-            "createdTime": null,
-            "modifiedTime": null,
-            "lastModifiedBy": null,
-            "compendiumSource": null,
-            "duplicateSource": null,
-            "exportSource": null
-          },
-          "_id": "xYw1yolNgSSsvn2i"
-        },
-        {
-          "name": "Quando estão chegando à maioridade",
-          "type": "poder",
-          "img": "systems/tormenta20/icons/poderes/classes/conjuradores/alta-arcana.webp",
-          "effects": [],
-          "folder": null,
-          "sort": 300000,
-          "flags": {},
-          "system": {
-            "description": {
-              "value": ", são enviados à cidade militar de Warton (ou a outro quartel) para concluir seu treinamento e serem alocados a um batalhão. A etapa final de sua formação é na verdade uma lavagem cerebral que transforma os futuros soldados em máquinas de matar, sem qualquer traço de compaixão ou remorso.",
-              "unidentified": ""
-            },
-            "source": "Tormenta20 — Edição Jogo do Ano, p. 39",
-            "ativacao": {
-              "custo": 0,
-              "qtd": "",
-              "condicao": "",
-              "special": ""
-            },
-            "duracao": {
-              "value": 0,
-              "units": "inst",
-              "special": ""
-            },
-            "range": {
-              "value": null,
-              "units": ""
-            },
-            "efeito": "",
-            "alcance": "none",
-            "area": "",
-            "resistencia": {
-              "pericia": "",
-              "atributo": "sab",
-              "bonus": 0,
-              "txt": ""
-            },
-            "rolls": [],
-            "tipo": "ability",
-            "subtipo": "Arcanista",
-            "chatFlavor": "",
-            "tags": [
-              "Arcanista"
-            ],
-            "origin": "",
-            "chatGif": "",
-            "rolltags": [],
-            "automationtags": []
-          },
-          "ownership": {
-            "default": 0
-          },
-          "_stats": {
-            "coreVersion": "14.370",
-            "systemId": "tormenta20",
-            "systemVersion": "1.6.7",
-            "createdTime": null,
-            "modifiedTime": null,
-            "lastModifiedBy": null,
-            "compendiumSource": null,
-            "duplicateSource": null,
-            "exportSource": null
-          },
-          "_id": "C7p7O5xiieCdHnvY"
-        },
-        {
-          "name": "Capítulo Sete",
-          "type": "poder",
-          "img": "systems/tormenta20/icons/poderes/classes/conjuradores/alta-arcana.webp",
-          "effects": [],
-          "folder": null,
-          "sort": 400000,
-          "flags": {},
-          "system": {
-            "description": {
-              "value": "294 ristas",
-              "unidentified": ""
-            },
-            "source": "Tormenta20 — Edição Jogo do Ano, p. 39",
-            "ativacao": {
-              "execucao": "",
-              "custo": 0,
-              "qtd": "",
-              "condicao": "",
-              "special": ""
-            },
-            "duracao": {
-              "value": 0,
-              "units": "inst",
-              "special": ""
-            },
-            "range": {
-              "value": null,
-              "units": ""
-            },
-            "efeito": "",
-            "alcance": "none",
-            "area": "",
-            "resistencia": {
-              "pericia": "",
-              "atributo": "sab",
-              "bonus": 0,
-              "txt": ""
-            },
-            "rolls": [],
-            "tipo": "ability",
-            "subtipo": "Arcanista",
-            "chatFlavor": "",
-            "tags": [
-              "Arcanista"
-            ],
-            "origin": "",
-            "chatGif": "",
-            "rolltags": [],
-            "automationtags": []
-          },
-          "ownership": {
-            "default": 0
-          },
-          "_stats": {
-            "coreVersion": "14.370",
-            "systemId": "tormenta20",
-            "systemVersion": "1.6.7",
-            "createdTime": null,
-            "modifiedTime": null,
-            "lastModifiedBy": null,
-            "compendiumSource": null,
-            "duplicateSource": null,
-            "exportSource": null
-          },
-          "_id": "xnxfCVsk8SyL8iWo"
-        },
-        {
           "name": "Espada bastarda",
           "type": "arma",
           "img": "systems/tormenta20/icons/itens/equipamentos/espada-bastarda.webp",
           "effects": [],
           "folder": null,
-          "sort": 500000,
+          "sort": 100000,
           "flags": {},
           "system": {
             "description": {
@@ -4180,7 +3670,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "JA0bKoIl6tGEdfBz"
+          "_id": "6xOL8Fxf6eGAoD5E"
         },
         {
           "name": "Besta pesada",
@@ -4188,7 +3678,7 @@
           "img": "systems/tormenta20/icons/itens/equipamentos/besta-pesada.webp",
           "effects": [],
           "folder": null,
-          "sort": 600000,
+          "sort": 200000,
           "flags": {},
           "system": {
             "description": {
@@ -4328,250 +3818,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "ZSk7y9fJwswcQnQ4"
-        },
-        {
-          "name": "repletos de cicatrizes no corpo",
-          "type": "tesouro",
-          "img": "systems/tormenta20/icons/itens/gerais/alforge.webp",
-          "system": {
-            "description": {
-              "value": "repletos de cicatrizes no corpo e na alma Quando estão chegando à maioridade (15 a 17 anos)<br>",
-              "unidentified": ""
-            },
-            "source": "Tormenta20 — Edição Jogo do Ano, p. 162",
-            "carregado": true,
-            "peso": 0,
-            "espacos": 0,
-            "qtd": 1,
-            "preco": 30,
-            "pv": {
-              "value": 0,
-              "max": 0
-            },
-            "rd": 0,
-            "container": false,
-            "origin": "",
-            "tags": [],
-            "chatFlavor": "",
-            "rolls": [],
-            "chatGif": "",
-            "ativacao": {
-              "custo": 0,
-              "condicao": "",
-              "execucao": "",
-              "qtd": "",
-              "special": ""
-            },
-            "consume": {
-              "amount": 0,
-              "mpMultiplier": false,
-              "target": "",
-              "type": ""
-            },
-            "duracao": {
-              "units": "inst",
-              "value": 0,
-              "special": ""
-            },
-            "range": {
-              "units": "",
-              "value": 0
-            },
-            "alcance": "",
-            "alvo": "",
-            "area": "",
-            "efeito": "",
-            "resistencia": {
-              "txt": "",
-              "pericia": "",
-              "atributo": "",
-              "bonus": 0
-            },
-            "rolltags": [],
-            "automationtags": []
-          },
-          "effects": [],
-          "flags": {},
-          "_stats": {
-            "coreVersion": "14.370",
-            "systemId": "tormenta20",
-            "systemVersion": "1.6.7",
-            "createdTime": null,
-            "modifiedTime": null,
-            "lastModifiedBy": null,
-            "compendiumSource": null,
-            "duplicateSource": null,
-            "exportSource": null
-          },
-          "folder": null,
-          "sort": 700000,
-          "ownership": {
-            "default": 0
-          },
-          "_id": "Kl69nvqxBADaBc4i"
-        },
-        {
-          "name": "são enviados à cidade militar",
-          "type": "tesouro",
-          "img": "systems/tormenta20/icons/itens/gerais/alforge.webp",
-          "system": {
-            "description": {
-              "value": "são enviados à cidade militar de Warton (ou a outro quartel) para concluir seu treinamento e serem alocados a um batalhão A etapa final de sua formação é na verdade uma lavagem cerebral que transforma os futuros soldados em máquinas de matar<br>",
-              "unidentified": ""
-            },
-            "source": "Tormenta20 — Edição Jogo do Ano, p. 162",
-            "carregado": true,
-            "peso": 0,
-            "espacos": 0,
-            "qtd": 1,
-            "preco": 30,
-            "pv": {
-              "value": 0,
-              "max": 0
-            },
-            "rd": 0,
-            "container": false,
-            "origin": "",
-            "tags": [],
-            "chatFlavor": "",
-            "rolls": [],
-            "chatGif": "",
-            "ativacao": {
-              "custo": 0,
-              "condicao": "",
-              "execucao": "",
-              "qtd": "",
-              "special": ""
-            },
-            "consume": {
-              "amount": 0,
-              "mpMultiplier": false,
-              "target": "",
-              "type": ""
-            },
-            "duracao": {
-              "units": "inst",
-              "value": 0,
-              "special": ""
-            },
-            "range": {
-              "units": "",
-              "value": 0
-            },
-            "alcance": "",
-            "alvo": "",
-            "area": "",
-            "efeito": "",
-            "resistencia": {
-              "txt": "",
-              "pericia": "",
-              "atributo": "",
-              "bonus": 0
-            },
-            "rolltags": [],
-            "automationtags": []
-          },
-          "effects": [],
-          "flags": {},
-          "_stats": {
-            "coreVersion": "14.370",
-            "systemId": "tormenta20",
-            "systemVersion": "1.6.7",
-            "createdTime": null,
-            "modifiedTime": null,
-            "lastModifiedBy": null,
-            "compendiumSource": null,
-            "duplicateSource": null,
-            "exportSource": null
-          },
-          "folder": null,
-          "sort": 800000,
-          "ownership": {
-            "default": 0
-          },
-          "_id": "v7rz3PlIbmeI823e"
-        },
-        {
-          "name": "sem qualquer traço de compaixão",
-          "type": "tesouro",
-          "img": "systems/tormenta20/icons/itens/gerais/alforge.webp",
-          "system": {
-            "description": {
-              "value": "sem qualquer traço de compaixão ou remorso Capítulo Sete 294 ristas Os soldados puristas<br>",
-              "unidentified": ""
-            },
-            "source": "Tormenta20 — Edição Jogo do Ano, p. 162",
-            "carregado": true,
-            "peso": 0,
-            "espacos": 0,
-            "qtd": 1,
-            "preco": 30,
-            "pv": {
-              "value": 0,
-              "max": 0
-            },
-            "rd": 0,
-            "container": false,
-            "origin": "",
-            "tags": [],
-            "chatFlavor": "",
-            "rolls": [],
-            "chatGif": "",
-            "ativacao": {
-              "custo": 0,
-              "condicao": "",
-              "execucao": "",
-              "qtd": "",
-              "special": ""
-            },
-            "consume": {
-              "amount": 0,
-              "mpMultiplier": false,
-              "target": "",
-              "type": ""
-            },
-            "duracao": {
-              "units": "inst",
-              "value": 0,
-              "special": ""
-            },
-            "range": {
-              "units": "",
-              "value": 0
-            },
-            "alcance": "",
-            "alvo": "",
-            "area": "",
-            "efeito": "",
-            "resistencia": {
-              "txt": "",
-              "pericia": "",
-              "atributo": "",
-              "bonus": 0
-            },
-            "rolltags": [],
-            "automationtags": []
-          },
-          "effects": [],
-          "flags": {},
-          "_stats": {
-            "coreVersion": "14.370",
-            "systemId": "tormenta20",
-            "systemVersion": "1.6.7",
-            "createdTime": null,
-            "modifiedTime": null,
-            "lastModifiedBy": null,
-            "compendiumSource": null,
-            "duplicateSource": null,
-            "exportSource": null
-          },
-          "folder": null,
-          "sort": 900000,
-          "ownership": {
-            "default": 0
-          },
-          "_id": "mcZbJD02et6jGKmF"
+          "_id": "BVwMpib4zKw2lRD0"
         },
         {
           "name": "Escudo pesado",
@@ -4579,7 +3826,7 @@
           "img": "systems/tormenta20/icons/itens/equipamentos/escudo-pesado.webp",
           "effects": [],
           "folder": null,
-          "sort": 1000000,
+          "sort": 300000,
           "flags": {},
           "system": {
             "description": {
@@ -4648,7 +3895,88 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "HeIJIttJxgU83sa5"
+          "_id": "KI3AL2CEUrR2IaR8"
+        },
+        {
+          "name": "espada bas-tarda",
+          "type": "tesouro",
+          "img": "systems/tormenta20/icons/itens/gerais/alforge.webp",
+          "system": {
+            "description": {
+              "value": "espada bas-tarda<br>",
+              "unidentified": ""
+            },
+            "source": "Tormenta20 — Edição Jogo do Ano, p. 162",
+            "carregado": true,
+            "peso": 0,
+            "espacos": 0,
+            "qtd": 1,
+            "preco": 30,
+            "pv": {
+              "value": 0,
+              "max": 0
+            },
+            "rd": 0,
+            "container": false,
+            "origin": "",
+            "tags": [],
+            "chatFlavor": "",
+            "rolls": [],
+            "chatGif": "",
+            "ativacao": {
+              "custo": 0,
+              "condicao": "",
+              "execucao": "",
+              "qtd": "",
+              "special": ""
+            },
+            "consume": {
+              "amount": 0,
+              "mpMultiplier": false,
+              "target": "",
+              "type": ""
+            },
+            "duracao": {
+              "units": "inst",
+              "value": 0,
+              "special": ""
+            },
+            "range": {
+              "units": "",
+              "value": 0
+            },
+            "alcance": "",
+            "alvo": "",
+            "area": "",
+            "efeito": "",
+            "resistencia": {
+              "txt": "",
+              "pericia": "",
+              "atributo": "",
+              "bonus": 0
+            },
+            "rolltags": [],
+            "automationtags": []
+          },
+          "effects": [],
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          },
+          "folder": null,
+          "sort": 400000,
+          "ownership": {
+            "default": 0
+          },
+          "_id": "9bd9wW43obKpat53"
         },
         {
           "name": "Meia armadura",
@@ -4656,7 +3984,7 @@
           "img": "systems/tormenta20/icons/itens/equipamentos/meia-armadura.webp",
           "effects": [],
           "folder": null,
-          "sort": 1100000,
+          "sort": 500000,
           "flags": {},
           "system": {
             "description": {
@@ -4725,7 +4053,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "FgVSbNIfYABQWulp"
+          "_id": "xYw1yolNgSSsvn2i"
         },
         {
           "name": "Virotes",
@@ -4733,7 +4061,7 @@
           "img": "systems/tormenta20/icons/itens/equipamentos/virotes.webp",
           "effects": [],
           "folder": null,
-          "sort": 1200000,
+          "sort": 600000,
           "flags": {},
           "system": {
             "description": {
@@ -4818,7 +4146,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "xXkX85egl37FhImR"
+          "_id": "C7p7O5xiieCdHnvY"
         },
         {
           "name": "Lutar em Formação",
@@ -4879,7 +4207,7 @@
                 "expired": false
               },
               "disabled": true,
-              "_id": "BfZrQtup2FYwgn7Y",
+              "_id": "xnxfCVsk8SyL8iWo",
               "transfer": true,
               "name": "Lutar em Formação",
               "img": "icons/environment/people/infantry-army.webp",
@@ -4955,7 +4283,7 @@
           },
           "_id": "JibIZfc7ousBUuog",
           "folder": null,
-          "sort": 1300000,
+          "sort": 700000,
           "ownership": {
             "default": 0
           }
@@ -5762,279 +5090,12 @@
       },
       "items": [
         {
-          "name": "A base dos batalhões puristas.",
-          "type": "poder",
-          "img": "systems/tormenta20/icons/poderes/classes/conjuradores/alta-arcana.webp",
-          "effects": [],
-          "folder": null,
-          "sort": 100000,
-          "flags": {},
-          "system": {
-            "description": {
-              "value": "São recrutados entre crianças da Supremacia (normalmente entre 10 a 12 anos) e enviados a um dos vários campos militares do reino. Lá aprendem a seguir ordens, a usar o equipamento dos batalhões e a seguir a doutrina purista.",
-              "unidentified": ""
-            },
-            "source": "Tormenta20 — Edição Jogo do Ano, p. 39",
-            "ativacao": {
-              "execucao": "",
-              "custo": 0,
-              "qtd": "",
-              "condicao": "",
-              "special": ""
-            },
-            "duracao": {
-              "value": 0,
-              "units": "inst",
-              "special": ""
-            },
-            "range": {
-              "value": null,
-              "units": ""
-            },
-            "efeito": "",
-            "alcance": "none",
-            "area": "",
-            "resistencia": {
-              "pericia": "",
-              "atributo": "sab",
-              "bonus": 0,
-              "txt": ""
-            },
-            "rolls": [],
-            "tipo": "ability",
-            "subtipo": "Arcanista",
-            "chatFlavor": "",
-            "tags": [
-              "Arcanista"
-            ],
-            "origin": "",
-            "chatGif": "",
-            "rolltags": [],
-            "automationtags": []
-          },
-          "ownership": {
-            "default": 0
-          },
-          "_stats": {
-            "coreVersion": "14.370",
-            "systemId": "tormenta20",
-            "systemVersion": "1.6.7",
-            "createdTime": null,
-            "modifiedTime": null,
-            "lastModifiedBy": null,
-            "compendiumSource": null,
-            "duplicateSource": null,
-            "exportSource": null
-          },
-          "_id": "t1mzf6aykbci1112"
-        },
-        {
-          "name": "É",
-          "type": "poder",
-          "img": "systems/tormenta20/icons/poderes/classes/conjuradores/alta-arcana.webp",
-          "effects": [],
-          "folder": null,
-          "sort": 200000,
-          "flags": {},
-          "system": {
-            "description": {
-              "value": "um treino brutal e eficaz. Muitos morrem. Os que sobrevivem se tornam jovens fortes e enrijecidos, repletos de cicatrizes no corpo e na alma.",
-              "unidentified": ""
-            },
-            "source": "Tormenta20 — Edição Jogo do Ano, p. 39",
-            "ativacao": {
-              "execucao": "",
-              "custo": 0,
-              "qtd": "",
-              "condicao": "",
-              "special": ""
-            },
-            "duracao": {
-              "value": 0,
-              "units": "inst",
-              "special": ""
-            },
-            "range": {
-              "value": null,
-              "units": ""
-            },
-            "efeito": "",
-            "alcance": "none",
-            "area": "",
-            "resistencia": {
-              "pericia": "",
-              "atributo": "sab",
-              "bonus": 0,
-              "txt": ""
-            },
-            "rolls": [],
-            "tipo": "ability",
-            "subtipo": "Arcanista",
-            "chatFlavor": "",
-            "tags": [
-              "Arcanista"
-            ],
-            "origin": "",
-            "chatGif": "",
-            "rolltags": [],
-            "automationtags": []
-          },
-          "ownership": {
-            "default": 0
-          },
-          "_stats": {
-            "coreVersion": "14.370",
-            "systemId": "tormenta20",
-            "systemVersion": "1.6.7",
-            "createdTime": null,
-            "modifiedTime": null,
-            "lastModifiedBy": null,
-            "compendiumSource": null,
-            "duplicateSource": null,
-            "exportSource": null
-          },
-          "_id": "tiQJUYbRblyBtzEt"
-        },
-        {
-          "name": "Quando estão chegando à maioridade",
-          "type": "poder",
-          "img": "systems/tormenta20/icons/poderes/classes/conjuradores/alta-arcana.webp",
-          "effects": [],
-          "folder": null,
-          "sort": 300000,
-          "flags": {},
-          "system": {
-            "description": {
-              "value": ", são enviados à cidade militar de Warton (ou a outro quartel) para concluir seu treinamento e serem alocados a um batalhão. A etapa final de sua formação é na verdade uma lavagem cerebral que transforma os futuros soldados em máquinas de matar, sem qualquer traço de compaixão ou remorso.",
-              "unidentified": ""
-            },
-            "source": "Tormenta20 — Edição Jogo do Ano, p. 39",
-            "ativacao": {
-              "custo": 0,
-              "qtd": "",
-              "condicao": "",
-              "special": ""
-            },
-            "duracao": {
-              "value": 0,
-              "units": "inst",
-              "special": ""
-            },
-            "range": {
-              "value": null,
-              "units": ""
-            },
-            "efeito": "",
-            "alcance": "none",
-            "area": "",
-            "resistencia": {
-              "pericia": "",
-              "atributo": "sab",
-              "bonus": 0,
-              "txt": ""
-            },
-            "rolls": [],
-            "tipo": "ability",
-            "subtipo": "Arcanista",
-            "chatFlavor": "",
-            "tags": [
-              "Arcanista"
-            ],
-            "origin": "",
-            "chatGif": "",
-            "rolltags": [],
-            "automationtags": []
-          },
-          "ownership": {
-            "default": 0
-          },
-          "_stats": {
-            "coreVersion": "14.370",
-            "systemId": "tormenta20",
-            "systemVersion": "1.6.7",
-            "createdTime": null,
-            "modifiedTime": null,
-            "lastModifiedBy": null,
-            "compendiumSource": null,
-            "duplicateSource": null,
-            "exportSource": null
-          },
-          "_id": "ka3AaiR5pwotixKJ"
-        },
-        {
-          "name": "Capítulo Sete",
-          "type": "poder",
-          "img": "systems/tormenta20/icons/poderes/classes/conjuradores/alta-arcana.webp",
-          "effects": [],
-          "folder": null,
-          "sort": 400000,
-          "flags": {},
-          "system": {
-            "description": {
-              "value": "294 ristas",
-              "unidentified": ""
-            },
-            "source": "Tormenta20 — Edição Jogo do Ano, p. 39",
-            "ativacao": {
-              "execucao": "",
-              "custo": 0,
-              "qtd": "",
-              "condicao": "",
-              "special": ""
-            },
-            "duracao": {
-              "value": 0,
-              "units": "inst",
-              "special": ""
-            },
-            "range": {
-              "value": null,
-              "units": ""
-            },
-            "efeito": "",
-            "alcance": "none",
-            "area": "",
-            "resistencia": {
-              "pericia": "",
-              "atributo": "sab",
-              "bonus": 0,
-              "txt": ""
-            },
-            "rolls": [],
-            "tipo": "ability",
-            "subtipo": "Arcanista",
-            "chatFlavor": "",
-            "tags": [
-              "Arcanista"
-            ],
-            "origin": "",
-            "chatGif": "",
-            "rolltags": [],
-            "automationtags": []
-          },
-          "ownership": {
-            "default": 0
-          },
-          "_stats": {
-            "coreVersion": "14.370",
-            "systemId": "tormenta20",
-            "systemVersion": "1.6.7",
-            "createdTime": null,
-            "modifiedTime": null,
-            "lastModifiedBy": null,
-            "compendiumSource": null,
-            "duplicateSource": null,
-            "exportSource": null
-          },
-          "_id": "eyzcYMxU3uKCjznA"
-        },
-        {
           "name": "Espada bastarda",
           "type": "arma",
           "img": "systems/tormenta20/icons/itens/equipamentos/espada-bastarda.webp",
           "effects": [],
           "folder": null,
-          "sort": 500000,
+          "sort": 100000,
           "flags": {},
           "system": {
             "description": {
@@ -6174,7 +5235,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "8o6TF8m3BBBmg6LK"
+          "_id": "JA0bKoIl6tGEdfBz"
         },
         {
           "name": "Besta pesada",
@@ -6182,7 +5243,7 @@
           "img": "systems/tormenta20/icons/itens/equipamentos/besta-pesada.webp",
           "effects": [],
           "folder": null,
-          "sort": 600000,
+          "sort": 200000,
           "flags": {},
           "system": {
             "description": {
@@ -6322,250 +5383,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "AGRwiiI1sq7I21R0"
-        },
-        {
-          "name": "repletos de cicatrizes no corpo",
-          "type": "tesouro",
-          "img": "systems/tormenta20/icons/itens/gerais/alforge.webp",
-          "system": {
-            "description": {
-              "value": "repletos de cicatrizes no corpo e na alma Quando estão chegando à maioridade (15 a 17 anos)<br>",
-              "unidentified": ""
-            },
-            "source": "Tormenta20 — Edição Jogo do Ano, p. 162",
-            "carregado": true,
-            "peso": 0,
-            "espacos": 0,
-            "qtd": 1,
-            "preco": 30,
-            "pv": {
-              "value": 0,
-              "max": 0
-            },
-            "rd": 0,
-            "container": false,
-            "origin": "",
-            "tags": [],
-            "chatFlavor": "",
-            "rolls": [],
-            "chatGif": "",
-            "ativacao": {
-              "custo": 0,
-              "condicao": "",
-              "execucao": "",
-              "qtd": "",
-              "special": ""
-            },
-            "consume": {
-              "amount": 0,
-              "mpMultiplier": false,
-              "target": "",
-              "type": ""
-            },
-            "duracao": {
-              "units": "inst",
-              "value": 0,
-              "special": ""
-            },
-            "range": {
-              "units": "",
-              "value": 0
-            },
-            "alcance": "",
-            "alvo": "",
-            "area": "",
-            "efeito": "",
-            "resistencia": {
-              "txt": "",
-              "pericia": "",
-              "atributo": "",
-              "bonus": 0
-            },
-            "rolltags": [],
-            "automationtags": []
-          },
-          "effects": [],
-          "flags": {},
-          "_stats": {
-            "coreVersion": "14.370",
-            "systemId": "tormenta20",
-            "systemVersion": "1.6.7",
-            "createdTime": null,
-            "modifiedTime": null,
-            "lastModifiedBy": null,
-            "compendiumSource": null,
-            "duplicateSource": null,
-            "exportSource": null
-          },
-          "folder": null,
-          "sort": 700000,
-          "ownership": {
-            "default": 0
-          },
-          "_id": "cNVu24m6ukIsx4k9"
-        },
-        {
-          "name": "são enviados à cidade militar",
-          "type": "tesouro",
-          "img": "systems/tormenta20/icons/itens/gerais/alforge.webp",
-          "system": {
-            "description": {
-              "value": "são enviados à cidade militar de Warton (ou a outro quartel) para concluir seu treinamento e serem alocados a um batalhão A etapa final de sua formação é na verdade uma lavagem cerebral que transforma os futuros soldados em máquinas de matar<br>",
-              "unidentified": ""
-            },
-            "source": "Tormenta20 — Edição Jogo do Ano, p. 162",
-            "carregado": true,
-            "peso": 0,
-            "espacos": 0,
-            "qtd": 1,
-            "preco": 30,
-            "pv": {
-              "value": 0,
-              "max": 0
-            },
-            "rd": 0,
-            "container": false,
-            "origin": "",
-            "tags": [],
-            "chatFlavor": "",
-            "rolls": [],
-            "chatGif": "",
-            "ativacao": {
-              "custo": 0,
-              "condicao": "",
-              "execucao": "",
-              "qtd": "",
-              "special": ""
-            },
-            "consume": {
-              "amount": 0,
-              "mpMultiplier": false,
-              "target": "",
-              "type": ""
-            },
-            "duracao": {
-              "units": "inst",
-              "value": 0,
-              "special": ""
-            },
-            "range": {
-              "units": "",
-              "value": 0
-            },
-            "alcance": "",
-            "alvo": "",
-            "area": "",
-            "efeito": "",
-            "resistencia": {
-              "txt": "",
-              "pericia": "",
-              "atributo": "",
-              "bonus": 0
-            },
-            "rolltags": [],
-            "automationtags": []
-          },
-          "effects": [],
-          "flags": {},
-          "_stats": {
-            "coreVersion": "14.370",
-            "systemId": "tormenta20",
-            "systemVersion": "1.6.7",
-            "createdTime": null,
-            "modifiedTime": null,
-            "lastModifiedBy": null,
-            "compendiumSource": null,
-            "duplicateSource": null,
-            "exportSource": null
-          },
-          "folder": null,
-          "sort": 800000,
-          "ownership": {
-            "default": 0
-          },
-          "_id": "lnqRjxBAt5jFVbwg"
-        },
-        {
-          "name": "sem qualquer traço de compaixão",
-          "type": "tesouro",
-          "img": "systems/tormenta20/icons/itens/gerais/alforge.webp",
-          "system": {
-            "description": {
-              "value": "sem qualquer traço de compaixão ou remorso Capítulo Sete 294 ristas Os soldados puristas<br>",
-              "unidentified": ""
-            },
-            "source": "Tormenta20 — Edição Jogo do Ano, p. 162",
-            "carregado": true,
-            "peso": 0,
-            "espacos": 0,
-            "qtd": 1,
-            "preco": 30,
-            "pv": {
-              "value": 0,
-              "max": 0
-            },
-            "rd": 0,
-            "container": false,
-            "origin": "",
-            "tags": [],
-            "chatFlavor": "",
-            "rolls": [],
-            "chatGif": "",
-            "ativacao": {
-              "custo": 0,
-              "condicao": "",
-              "execucao": "",
-              "qtd": "",
-              "special": ""
-            },
-            "consume": {
-              "amount": 0,
-              "mpMultiplier": false,
-              "target": "",
-              "type": ""
-            },
-            "duracao": {
-              "units": "inst",
-              "value": 0,
-              "special": ""
-            },
-            "range": {
-              "units": "",
-              "value": 0
-            },
-            "alcance": "",
-            "alvo": "",
-            "area": "",
-            "efeito": "",
-            "resistencia": {
-              "txt": "",
-              "pericia": "",
-              "atributo": "",
-              "bonus": 0
-            },
-            "rolltags": [],
-            "automationtags": []
-          },
-          "effects": [],
-          "flags": {},
-          "_stats": {
-            "coreVersion": "14.370",
-            "systemId": "tormenta20",
-            "systemVersion": "1.6.7",
-            "createdTime": null,
-            "modifiedTime": null,
-            "lastModifiedBy": null,
-            "compendiumSource": null,
-            "duplicateSource": null,
-            "exportSource": null
-          },
-          "folder": null,
-          "sort": 900000,
-          "ownership": {
-            "default": 0
-          },
-          "_id": "q93b8E8BIxE4tFwD"
+          "_id": "ZSk7y9fJwswcQnQ4"
         },
         {
           "name": "Escudo pesado",
@@ -6573,7 +5391,7 @@
           "img": "systems/tormenta20/icons/itens/equipamentos/escudo-pesado.webp",
           "effects": [],
           "folder": null,
-          "sort": 1000000,
+          "sort": 300000,
           "flags": {},
           "system": {
             "description": {
@@ -6642,7 +5460,88 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "sADdE8S4NXkttdD7"
+          "_id": "Kl69nvqxBADaBc4i"
+        },
+        {
+          "name": "espada bas-tarda",
+          "type": "tesouro",
+          "img": "systems/tormenta20/icons/itens/gerais/alforge.webp",
+          "system": {
+            "description": {
+              "value": "espada bas-tarda<br>",
+              "unidentified": ""
+            },
+            "source": "Tormenta20 — Edição Jogo do Ano, p. 162",
+            "carregado": true,
+            "peso": 0,
+            "espacos": 0,
+            "qtd": 1,
+            "preco": 30,
+            "pv": {
+              "value": 0,
+              "max": 0
+            },
+            "rd": 0,
+            "container": false,
+            "origin": "",
+            "tags": [],
+            "chatFlavor": "",
+            "rolls": [],
+            "chatGif": "",
+            "ativacao": {
+              "custo": 0,
+              "condicao": "",
+              "execucao": "",
+              "qtd": "",
+              "special": ""
+            },
+            "consume": {
+              "amount": 0,
+              "mpMultiplier": false,
+              "target": "",
+              "type": ""
+            },
+            "duracao": {
+              "units": "inst",
+              "value": 0,
+              "special": ""
+            },
+            "range": {
+              "units": "",
+              "value": 0
+            },
+            "alcance": "",
+            "alvo": "",
+            "area": "",
+            "efeito": "",
+            "resistencia": {
+              "txt": "",
+              "pericia": "",
+              "atributo": "",
+              "bonus": 0
+            },
+            "rolltags": [],
+            "automationtags": []
+          },
+          "effects": [],
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          },
+          "folder": null,
+          "sort": 400000,
+          "ownership": {
+            "default": 0
+          },
+          "_id": "v7rz3PlIbmeI823e"
         },
         {
           "name": "Meia armadura",
@@ -6650,7 +5549,7 @@
           "img": "systems/tormenta20/icons/itens/equipamentos/meia-armadura.webp",
           "effects": [],
           "folder": null,
-          "sort": 1100000,
+          "sort": 500000,
           "flags": {},
           "system": {
             "description": {
@@ -6719,7 +5618,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "i0beuGZX2gK9A1KD"
+          "_id": "mcZbJD02et6jGKmF"
         },
         {
           "name": "Virotes",
@@ -6727,7 +5626,7 @@
           "img": "systems/tormenta20/icons/itens/equipamentos/virotes.webp",
           "effects": [],
           "folder": null,
-          "sort": 1200000,
+          "sort": 600000,
           "flags": {},
           "system": {
             "description": {
@@ -6812,7 +5711,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "DQnpPpEfFZcEgoqH"
+          "_id": "HeIJIttJxgU83sa5"
         },
         {
           "name": "Lutar em Formação",
@@ -6873,7 +5772,7 @@
                 "expired": false
               },
               "disabled": true,
-              "_id": "Oheyn72olOCqYbI9",
+              "_id": "FgVSbNIfYABQWulp",
               "transfer": true,
               "name": "Lutar em Formação",
               "img": "icons/environment/people/infantry-army.webp",
@@ -6949,7 +5848,7 @@
           },
           "_id": "0zZyMdKtDhag4xLF",
           "folder": null,
-          "sort": 1300000,
+          "sort": 700000,
           "ownership": {
             "default": 0
           }
@@ -7071,11 +5970,11 @@
   "items": [],
   "journal": [
     {
-      "_id": "CJ1whlMVQPU0XwkC",
+      "_id": "t1mzf6aykbci1112",
       "name": "Ilustração (p. 32)",
       "pages": [
         {
-          "_id": "7cegB5KWG9mdXbDG",
+          "_id": "tiQJUYbRblyBtzEt",
           "name": "Ilustração (p. 32)",
           "type": "image",
           "title": {
@@ -7131,11 +6030,11 @@
       }
     },
     {
-      "_id": "zdhcTDIaEORWaxz7",
+      "_id": "ka3AaiR5pwotixKJ",
       "name": "Ilustração (p. 43)",
       "pages": [
         {
-          "_id": "n2l3pGfOevUI8kMw",
+          "_id": "eyzcYMxU3uKCjznA",
           "name": "Ilustração (p. 43)",
           "type": "image",
           "title": {
@@ -7334,7 +6233,7 @@
         "activeOnly": false
       },
       "templates": [],
-      "_id": "lTypMHkSWIRjzsPl",
+      "_id": "xXkX85egl37FhImR",
       "sort": 100000,
       "_stats": {
         "coreVersion": "14.370",
@@ -7490,7 +6389,7 @@
         "activeOnly": false
       },
       "templates": [],
-      "_id": "NGw8yqXgIlyPM3Sx",
+      "_id": "BfZrQtup2FYwgn7Y",
       "sort": 200000,
       "_stats": {
         "coreVersion": "14.370",

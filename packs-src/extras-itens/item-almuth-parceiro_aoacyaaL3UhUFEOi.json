@@ -1,0 +1,66 @@
+{
+  "name": "Almuth (Parceiro)",
+  "type": "poder",
+  "img": "modules/guerra-artoniana-t20/assets/aventura-01/tokens/almuth-benkhart.webp",
+  "effects": [],
+  "flags": {},
+  "system": {
+    "description": {
+      "value": "<p>Almuth é um <strong>parceiro atirador veterano</strong> (Tormenta20, p. 260).</p><p>Almuth, a Taverneira, torna-se parceira se o personagem passar em um teste de perícia social (CD 25; exceto Intimidação) ao beber com ela nas ruínas de Karst.</p>",
+      "unidentified": ""
+    },
+    "source": "Guerra Artoniana, Aventura 6",
+    "ativacao": {
+      "execucao": "passive",
+      "custo": 0,
+      "qtd": "",
+      "condicao": "",
+      "special": ""
+    },
+    "duracao": {
+      "value": 0,
+      "units": "inst",
+      "special": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+      "pericia": "",
+      "atributo": "",
+      "bonus": 0,
+      "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Parceiros",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [],
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+  },
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "folder": "YZlfeaGwbYOHiRz9",
+  "ownership": {
+    "default": 0
+  },
+  "sort": 400000,
+  "_id": "aoacyaaL3UhUFEOi",
+  "_key": "!items!aoacyaaL3UhUFEOi"
+}

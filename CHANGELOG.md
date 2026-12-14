@@ -11,3 +11,6 @@
 
 ## 0.4.0
 - Aventuras 14, 15 e 16: atores, cenas, diários de ilustração e Extras (Pistola-Tambor, Vassoura do Contra).
+
+## 0.5.0
+- Aventuras 17, 18, 19a, 19b e 20; parceiros Shivara I, Dondala, Aeripharian e Drannor. Campanha completa (23 capítulos).

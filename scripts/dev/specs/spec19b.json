@@ -1,0 +1,114 @@
+{
+ "code": "19b",
+ "number": 19,
+ "title": "Reino Sombrio",
+ "pdf": "/mnt/user-data/uploads/T20-Guerra-Artoniana-v1_2.pdf",
+ "pages": [
+  332,
+  341
+ ],
+ "work": "/tmp/sbh",
+ "skip": [],
+ "loose": true,
+ "creatures": [
+  [
+   "Entessombra",
+   null
+  ],
+  [
+   "Falange de Kazymir",
+   null
+  ],
+  [
+   "Horda Zumbi",
+   null
+  ],
+  [
+   "Necrodraco Zumbi",
+   null
+  ],
+  [
+   "Shivara das Trevas",
+   null
+  ]
+ ],
+ "sources": [
+  {
+   "pdf": "/mnt/user-data/uploads/T20-Basico29092026-v1_3.pdf",
+   "pages": [
+    304,
+    304
+   ],
+   "skip": [
+    1,
+    2
+   ],
+   "loose": true,
+   "creatures": [
+    [
+     "Falange",
+     null
+    ]
+   ]
+  },
+  {
+   "pdf": "/mnt/user-data/uploads/T20-Basico29092026-v1_3.pdf",
+   "pages": [
+    304,
+    304
+   ],
+   "skip": [
+    0,
+    1
+   ],
+   "loose": true,
+   "creatures": [
+    [
+     "Necromante",
+     null
+    ]
+   ]
+  },
+  {
+   "pdf": "/mnt/user-data/uploads/T20-Basico29092026-v1_3.pdf",
+   "pages": [
+    305,
+    305
+   ],
+   "skip": [],
+   "loose": true,
+   "creatures": [
+    [
+     "Vampiro",
+     null
+    ]
+   ]
+  }
+ ],
+ "npcs": [],
+ "auto_handouts": true,
+ "handouts": [],
+ "maps": [
+  {
+   "name": "Reino Sombrio - Necrodragões Zumbis"
+  },
+  {
+   "name": "Horda dos Mortos"
+  },
+  {
+   "name": "Mata Macabra - Entessombra"
+  },
+  {
+   "name": "Mansão de Malleus - Falanges"
+  },
+  {
+   "name": "Castelo de Kazymir - Falanges e Necromante"
+  },
+  {
+   "name": "Castelo de Kazymir - Noivas Vampiras"
+  },
+  {
+   "name": "Salão de Jantar - Shivara das Trevas"
+  }
+ ]
+}

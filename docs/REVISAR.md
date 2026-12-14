@@ -36,3 +36,10 @@
 - **Fichas do livro básico:** Golem de Ferro, Colosso Supremo, Soldado Purista, Cavaleiro do Leopardo Sangrento, Capelão de Guerra. Dançarino de Guerra Veterano e Companhia Blindada são repetidos da aventura 12; "Grupo de Assalto de Elite" é o Grupo de Assalto Veterano da aventura 12.
 - **Extras:** Pistola-Tambor (arma de fogo) e Vassoura do Contra (esotérico). Não criados: Armadura do Cavaleiro Morto e ingredientes da aventura 14.
 - Magias fora do compêndio (Seta Infalível de Talude e outras) ficaram só no texto.
+
+## Aventuras 17 a 20
+- **Tokens pela legenda/visual:** Krazag (p. 323; pode ser o Razza'Kham), Aeripharian, Drannor Divinauta, Maryx Corta-Sangue, Soldado Superior. Sem token: Amrynn, Optix, Von Krauser (as duas formas), Avatar de Nimb, Conselho Finntroll.
+- **Aventura 20:** a ficha do Von Krauser tem duas formas (com e sem Shorder), em atores separados; o quadro "Batalha épica" e o perigo "Assalto à base do vilão" não viraram atores. As cenas seguem os títulos do livro.
+- **Aventura 19b:** Falange, Necromante e Vampiro vêm do livro básico; as cenas do Castelo de Kazymir separam a luta com a falange e a das noivas vampiras.
+- **Capítulo "Os Anos do Maremoto" (pp. 284-289)** não tem criaturas nem cenas e não foi incluído como aventura.
+- **Parceiros novos nos Extras:** Shivara I (Defesa +4 como efeito), Dondala (+20 PM; o bônus no subterrâneo vem desativado), Aeripharian e Drannor Divinauta (só descrição).

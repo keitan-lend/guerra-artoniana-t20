@@ -1,0 +1,55 @@
+{
+ "code": "20",
+ "number": 20,
+ "title": "O Cerco de Valkaria",
+ "pdf": "/mnt/user-data/uploads/T20-Guerra-Artoniana-v1_2.pdf",
+ "pages": [
+  342,
+  359
+ ],
+ "work": "/tmp/sbh",
+ "skip": [
+  0,
+  1
+ ],
+ "loose": true,
+ "creatures": [
+  [
+   "Avatar de Nimb",
+   null
+  ],
+  [
+   "Conselho Finntroll",
+   null
+  ],
+  [
+   "General Supremo Hermann Von Krauser",
+   null
+  ],
+  [
+   "Hermann Von Krauser com Shorder",
+   null
+  ]
+ ],
+ "sources": [],
+ "npcs": [],
+ "auto_handouts": true,
+ "handouts": [],
+ "maps": [
+  {
+   "name": "Contra Nimb - Éter Divino"
+  },
+  {
+   "name": "Contra Trollkyrka - Conselho Finntroll"
+  },
+  {
+   "name": "A Batalha de Valkaria - Muralhas"
+  },
+  {
+   "name": "Invasão da Fortaleza Móvel"
+  },
+  {
+   "name": "Para Acabar com uma Guerra - Von Krauser"
+  }
+ ]
+}

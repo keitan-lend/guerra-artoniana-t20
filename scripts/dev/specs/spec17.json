@@ -1,0 +1,86 @@
+{
+ "code": "17",
+ "number": 17,
+ "title": "Ecos do Passado",
+ "pdf": "/mnt/user-data/uploads/T20-Guerra-Artoniana-v1_2.pdf",
+ "pages": [
+  294,
+  307
+ ],
+ "work": "/tmp/sbh",
+ "skip": [],
+ "loose": true,
+ "creatures": [
+  [
+   "Amrynn, Arquinavegante",
+   null
+  ],
+  [
+   "Maryx Corta-Sangue",
+   "maryx-corta-sangue"
+  ],
+  [
+   "Soldado Superior",
+   "soldado-superior"
+  ]
+ ],
+ "sources": [
+  {
+   "pdf": "/mnt/user-data/uploads/T20-Basico29092026-v1_3.pdf",
+   "pages": [
+    301,
+    301
+   ],
+   "skip": [
+    0,
+    2
+   ],
+   "loose": true,
+   "creatures": [
+    [
+     "Capitão-Baluarte",
+     null
+    ]
+   ]
+  },
+  {
+   "pdf": "/mnt/user-data/uploads/T20-Guerra-Artoniana-v1_2.pdf",
+   "pages": [
+    171,
+    171
+   ],
+   "skip": [
+    1
+   ],
+   "loose": false,
+   "creatures": [
+    [
+     "Companhia Blindada",
+     "aventura-12/tokens/companhia-blindada"
+    ]
+   ]
+  }
+ ],
+ "npcs": [
+  [
+   "Aeripharian",
+   "aeripharian"
+  ]
+ ],
+ "auto_handouts": true,
+ "handouts": [],
+ "maps": [
+  {
+   "name": "Caverna do Saber - Soldados Puristas"
+  },
+  {
+   "name": "Acampamento - Maryx Corta-Sangue"
+  },
+  {
+   "name": "Torre de Amrynn - Confronto"
+  },
+  {
+   "name": "Topo da Torre - Infinita Guerra"
+  }
+ ]
+}

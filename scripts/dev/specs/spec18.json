@@ -1,0 +1,38 @@
+{
+ "code": "18",
+ "number": 18,
+ "title": "Fantasma de Aço",
+ "pdf": "/mnt/user-data/uploads/T20-Guerra-Artoniana-v1_2.pdf",
+ "pages": [
+  308,
+  317
+ ],
+ "work": "/tmp/sbh",
+ "skip": [
+  0
+ ],
+ "loose": true,
+ "creatures": [
+  [
+   "Optix",
+   null
+  ]
+ ],
+ "sources": [],
+ "npcs": [
+  [
+   "Drannor Divinauta",
+   "drannor-divinauta"
+  ]
+ ],
+ "auto_handouts": true,
+ "handouts": [],
+ "maps": [
+  {
+   "name": "Um Antro de Escória e Esperança - Optix"
+  },
+  {
+   "name": "Sangue nas Estrelas - Covil do Fantasma de Aço"
+  }
+ ]
+}

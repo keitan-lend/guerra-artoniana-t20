@@ -1,0 +1,60 @@
+{
+ "code": "19a",
+ "number": 19,
+ "title": "Reino dos Monstros",
+ "pdf": "/mnt/user-data/uploads/T20-Guerra-Artoniana-v1_2.pdf",
+ "pages": [
+  318,
+  331
+ ],
+ "work": "/tmp/sbh",
+ "skip": [],
+ "loose": true,
+ "creatures": [
+  [
+   "Krazag",
+   "krazag"
+  ],
+  [
+   "Povo-Escorpião",
+   null
+  ],
+  [
+   "Oook-gak",
+   null
+  ],
+  [
+   "Mizra",
+   null
+  ],
+  [
+   "Razza’Kham",
+   null
+  ],
+  [
+   "Vurix",
+   null
+  ]
+ ],
+ "sources": [],
+ "npcs": [],
+ "auto_handouts": true,
+ "handouts": [],
+ "maps": [
+  {
+   "name": "A Cidadela de Krazag"
+  },
+  {
+   "name": "Os Pantaneiros"
+  },
+  {
+   "name": "A Caverna Esconderijo - Razza’Kham"
+  },
+  {
+   "name": "Servos da Fúria - Mizra e Oook-gak"
+  },
+  {
+   "name": "A Tribo de Shivara - Krazag"
+  }
+ ]
+}

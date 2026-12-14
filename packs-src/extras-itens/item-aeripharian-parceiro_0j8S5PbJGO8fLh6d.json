@@ -1,0 +1,66 @@
+{
+  "name": "Aeripharian (Parceiro)",
+  "type": "poder",
+  "img": "modules/guerra-artoniana-t20/assets/aventura-17/tokens/aeripharian.webp",
+  "effects": [],
+  "flags": {},
+  "system": {
+    "description": {
+      "value": "<p>Aeripharian é um <strong>parceiro magivocador e ajudante (Conhecimento, Misticismo e Ofício [alquimista]) veterano</strong> (Tormenta20, p. 260).</p><p>Elfo sábio e professor de magia da Academia Arcana, que acompanha o grupo para resgatar Shivara.</p>",
+      "unidentified": ""
+    },
+    "source": "Guerra Artoniana, p. 290",
+    "ativacao": {
+      "execucao": "passive",
+      "custo": 0,
+      "qtd": "",
+      "condicao": "",
+      "special": ""
+    },
+    "duracao": {
+      "value": 0,
+      "units": "inst",
+      "special": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+      "pericia": "",
+      "atributo": "",
+      "bonus": 0,
+      "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Parceiros",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [],
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+  },
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "folder": "YZlfeaGwbYOHiRz9",
+  "ownership": {
+    "default": 0
+  },
+  "sort": 520000,
+  "_id": "0j8S5PbJGO8fLh6d",
+  "_key": "!items!0j8S5PbJGO8fLh6d"
+}

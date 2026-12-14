@@ -1,0 +1,151 @@
+{
+ "name": "Pistola-tambor x2",
+ "type": "arma",
+ "img": "systems/tormenta20/icons/itens/equipamentos/adaga.webp",
+ "effects": [],
+ "folder": null,
+ "sort": 300000,
+ "flags": {},
+ "system": {
+  "description": {
+   "value": "<section class=\"secret\">Pistola-tambor x2</section>",
+   "unidentified": ""
+  },
+  "source": "Tormenta20 — Edição Jogo do Ano, p. 146",
+  "equipado": 1,
+  "equipado2": {
+   "slot": 0,
+   "type": "hand"
+  },
+  "carregado": true,
+  "peso": 0.5,
+  "espacos": 1,
+  "qtd": 1,
+  "preco": 2,
+  "pv": {
+   "value": 0,
+   "max": 0
+  },
+  "rd": 0,
+  "rolls": [
+   {
+    "name": "Ataque",
+    "key": "ataque0",
+    "type": "ataque",
+    "parts": [
+     [
+      "1d20",
+      "",
+      ""
+     ],
+     [
+      "luta",
+      "",
+      ""
+     ],
+     [
+      null,
+      "",
+      ""
+     ]
+    ],
+    "adaptavel": "",
+    "versatil": ""
+   },
+   {
+    "name": "Dano",
+    "key": "dano1",
+    "type": "dano",
+    "parts": [
+     [
+      "4d8+40",
+      "perfuracao",
+      "weapon"
+     ],
+     [
+      "",
+      "",
+      ""
+     ]
+    ],
+    "versatil": "",
+    "adaptavel": ""
+   }
+  ],
+  "criticoM": 15,
+  "criticoX": 3,
+  "alcance": "short",
+  "tipoUso": "sim",
+  "propriedades": {
+   "ada": false,
+   "agi": false,
+   "alo": false,
+   "arr": true,
+   "dst": false,
+   "dup": false,
+   "mun": false,
+   "ver": false,
+   "adaptavel": false,
+   "agil": false,
+   "alongada": false,
+   "arremesso": true,
+   "ataqueDistancia": false,
+   "duasMaos": false,
+   "dupla": false,
+   "leve": true,
+   "municao": false,
+   "versatil": false,
+   "des": false
+  },
+  "ativacao": {
+   "custo": null,
+   "condicao": "",
+   "execucao": "",
+   "qtd": "",
+   "special": ""
+  },
+  "chatFlavor": "",
+  "consume": {
+   "type": "",
+   "target": "",
+   "amount": null,
+   "mpMultiplier": false
+  },
+  "proposito": "corpo-a-corpo",
+  "origin": "",
+  "tags": [],
+  "chatGif": "",
+  "upgrades": {
+   "melhoria1": "",
+   "melhoria2": "",
+   "melhoria3": "",
+   "melhoria4": "",
+   "material": "",
+   "encanto1": "",
+   "encanto2": "",
+   "encanto3": ""
+  },
+  "ataques": 0,
+  "proficiencia": "simples",
+  "empunhadura": "leve",
+  "size": "normal",
+  "rolltags": [],
+  "automationtags": [],
+  "enableAutoUpgrades": true
+ },
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.370",
+  "systemId": "tormenta20",
+  "systemVersion": "1.6.7",
+  "createdTime": null,
+  "modifiedTime": null,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_id": "fqBuEKspLWUSBsUJ"
+}

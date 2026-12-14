@@ -75,15 +75,26 @@ PARC = [
 ]
 docs += PARC
 fi, pasta_itens = folder('Itens', 700000); docs.append(pasta_itens)
-def equip(name, desc, source, img, espacos=1, effects=(), sort=0):
+def equip(name, desc, source, img, espacos=1, effects=(), sort=0, tipo='acessorio'):
     i = sid('item', name)
     return {'folder': fi, 'name': name, 'type': 'equipamento', '_id': i, 'img': img, 'effects': [effect(i, *e) for e in effects],
             'system': {'description': {'value': desc, 'unidentified': ''}, 'source': source, 'equipado': False, 'equipado2': {'slot': 0, 'type': 'body'}, 'carregado': True, 'peso': 0, 'espacos': espacos, 'qtd': 1, 'preco': 0,
-                       'pv': {'value': 3, 'min': 0, 'max': 3}, 'rd': 0, 'tipo': 'acessorio', 'armadura': {'value': 0, 'penalidade': 0, 'maxAtr': 0}, 'origin': '', 'tags': [], 'rolltags': [], 'chatFlavor': '', 'chatGif': '',
+                       'pv': {'value': 3, 'min': 0, 'max': 3}, 'rd': 0, 'tipo': tipo, 'armadura': {'value': 0, 'penalidade': 0, 'maxAtr': 0}, 'origin': '', 'tags': [], 'rolltags': [], 'chatFlavor': '', 'chatGif': '',
                        'ativacao': {'custo': 0, 'condicao': '', 'execucao': '', 'qtd': '', 'special': ''}, 'upgrades': {'melhoria1': '', 'melhoria2': '', 'melhoria3': '', 'melhoria4': '', 'material': '', 'encanto1': '', 'encanto2': '', 'encanto3': ''},
                        'melhorias': {}, 'encantos': {}, 'enableAutoUpgrades': False, 'rolls': []},
             '_stats': dict(STATS), 'sort': sort, 'ownership': {'default': 0}, 'flags': {}, '_key': f'!items!{i}'}
+def arma_modelo(name, desc, source, img, dano, critm, critx, alcance, preco, sort):
+    import copy
+    w = copy.deepcopy(json.load(open(Path(__file__).resolve().parent / 'modelo-arma.json', encoding='utf-8')))
+    i = sid('item', name); s_ = w['system']
+    w.update({'_id': i, 'name': name, 'img': img, 'folder': fi, 'sort': sort, '_key': f'!items!{i}', 'effects': [], 'ownership': {'default': 0}, '_stats': dict(STATS)})
+    s_.update({'description': {'value': desc, 'unidentified': ''}, 'source': source, 'criticoM': critm, 'criticoX': critx, 'alcance': alcance, 'proficiencia': 'fogo', 'preco': preco, 'espacos': 1, 'equipado': False})
+    for r in s_['rolls']:
+        if r['type'] == 'dano': r['parts'][0][0] = dano
+    return w
 docs += [
+ arma_modelo('Pistola-Tambor', '<p>Arma de fogo com um tambor giratório que armazena 4 munições. O tambor é parte de um mecanismo complexo e conta como uma melhoria para a arma. Recarregar uma pistola-tambor é uma ação completa. Arma de Fogo, à distância, uma mão, perfuração.</p>', 'Guerra Artoniana, p. 277', 'icons/svg/sword.svg', '2d6', 19, 3, 'short', 2100, 730000),
+ equip('Vassoura do Contra', '<p>Vassoura voadora que sempre voa para o lado oposto ao pretendido por quem a usa. Um teste de Misticismo (CD 25) revela o segredo e permite controlá-la normalmente; mesmo sem ele, é possível enganá-la movendo-se na direção oposta (Enganação CD 25).</p>', 'Guerra Artoniana, p. 237', 'icons/svg/item-bag.svg', tipo='esoterico', sort=740000),
  parceiro('Knox Quíron (Parceiro)', 'veterano', 'icons/svg/mystery-man.svg', 'Guerra Artoniana, Aventura 13b',
           'Ginete eleghariano, campeão da Grande Final das Corridas de Cavalo. Fornece +2 em Cavalgar, Percepção e Sobrevivência e +2 em testes de resistência de um personagem montado (o bônus de resistência só vale montado; ative-o manualmente).',
           effects=ef('Knox Quíron (Parceiro)', 'icons/svg/mystery-man.svg', [('system.pericias.cava.bonus', 2), ('system.pericias.perc.bonus', 2), ('system.pericias.sobr.bonus', 2)]), sort=490000),

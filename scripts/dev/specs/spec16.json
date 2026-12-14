@@ -1,0 +1,144 @@
+{
+ "code": "16",
+ "number": 16,
+ "title": "A Batalha do Iörvaen",
+ "pdf": "/mnt/user-data/uploads/T20-Guerra-Artoniana-v1_2.pdf",
+ "pages": [
+  266,
+  285
+ ],
+ "work": "/tmp/sbh",
+ "skip": [
+  0,
+  1
+ ],
+ "loose": true,
+ "creatures": [
+  [
+   "Hermann Von Krauser",
+   null
+  ],
+  [
+   "Coronel Dietrich Kranz",
+   null
+  ],
+  [
+   "Ivan Zogarov, Sargento-Mor Veterano",
+   null
+  ],
+  [
+   "Vikras Klinsmann",
+   "vikras-klinsmann"
+  ]
+ ],
+ "sources": [
+  {
+   "pdf": "/mnt/user-data/uploads/T20-Basico29092026-v1_3.pdf",
+   "pages": [
+    300,
+    300
+   ],
+   "skip": [
+    0,
+    2
+   ],
+   "loose": true,
+   "creatures": [
+    [
+     "Soldado Purista",
+     null
+    ]
+   ]
+  },
+  {
+   "pdf": "/mnt/user-data/uploads/T20-Basico29092026-v1_3.pdf",
+   "pages": [
+    301,
+    301
+   ],
+   "skip": [
+    0,
+    1
+   ],
+   "loose": true,
+   "creatures": [
+    [
+     "Cavaleiro do Leopardo Sangrento",
+     null
+    ]
+   ]
+  },
+  {
+   "pdf": "/mnt/user-data/uploads/T20-Basico29092026-v1_3.pdf",
+   "pages": [
+    301,
+    301
+   ],
+   "skip": [
+    1,
+    2
+   ],
+   "loose": true,
+   "creatures": [
+    [
+     "Capelão de Guerra",
+     null
+    ]
+   ]
+  },
+  {
+   "pdf": "/mnt/user-data/uploads/T20-Guerra-Artoniana-v1_2.pdf",
+   "pages": [
+    168,
+    168
+   ],
+   "skip": [
+    0
+   ],
+   "loose": false,
+   "creatures": [
+    [
+     "Dançarino de Guerra Veterano",
+     "aventura-12/tokens/dancarino-de-guerra-veterano"
+    ]
+   ]
+  },
+  {
+   "pdf": "/mnt/user-data/uploads/T20-Guerra-Artoniana-v1_2.pdf",
+   "pages": [
+    171,
+    171
+   ],
+   "skip": [
+    1
+   ],
+   "loose": false,
+   "creatures": [
+    [
+     "Companhia Blindada",
+     "aventura-12/tokens/companhia-blindada"
+    ]
+   ]
+  }
+ ],
+ "npcs": [],
+ "auto_handouts": true,
+ "handouts": [],
+ "maps": [
+  {
+   "name": "Contra o Arsenal do Leste"
+  },
+  {
+   "name": "Contra o Arsenal Primeiro"
+  },
+  {
+   "name": "Batalha do Iörvaen - Campo Aberto"
+  },
+  {
+   "name": "Batalha do Iörvaen - Acampamento"
+  },
+  {
+   "name": "A Tenda de Comando"
+  }
+ ]
+}

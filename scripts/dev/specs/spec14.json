@@ -1,0 +1,85 @@
+{
+ "code": "14",
+ "number": 14,
+ "title": "Entre o Cetro e a Fogueira",
+ "pdf": "/mnt/user-data/uploads/T20-Guerra-Artoniana-v1_2.pdf",
+ "pages": [
+  228,
+  249
+ ],
+ "work": "/tmp/sbh",
+ "skip": [],
+ "loose": true,
+ "creatures": [
+  [
+   "Soldado Mecânico",
+   null
+  ],
+  [
+   "Turba Linchadora",
+   null
+  ],
+  [
+   "Ahik Gravardes",
+   "ahik-gravardes"
+  ],
+  [
+   "Assassino Espinha",
+   null
+  ],
+  [
+   "Gárgula Abascanta",
+   null
+  ],
+  [
+   "Arqueira da Mantícora",
+   null
+  ],
+  [
+   "Mercenário da Mantícora",
+   null
+  ],
+  [
+   "Mantícora de Estimação",
+   null
+  ],
+  [
+   "Agente do Graath Veterano",
+   null
+  ],
+  [
+   "Assassino do Graath",
+   null
+  ]
+ ],
+ "sources": [],
+ "npcs": [],
+ "auto_handouts": true,
+ "handouts": [],
+ "maps": [
+  {
+   "name": "Golens Perseguidores"
+  },
+  {
+   "name": "Submundo de Sophand"
+  },
+  {
+   "name": "Encontro no Reino da Magia Proibida"
+  },
+  {
+   "name": "A Gárgula Abascanta"
+  },
+  {
+   "name": "O Bruxo de Tassander - Turba Linchadora"
+  },
+  {
+   "name": "Cárcere de Sal - Pilar de Rasthalhur"
+  },
+  {
+   "name": "A Biblioteca dos Inquisidores"
+  },
+  {
+   "name": "O Parlamento dos Magos"
+  }
+ ]
+}

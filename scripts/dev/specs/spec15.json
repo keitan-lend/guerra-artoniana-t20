@@ -1,0 +1,102 @@
+{
+ "code": "15",
+ "number": 15,
+ "title": "Malditos Nobres!",
+ "pdf": "/mnt/user-data/uploads/T20-Guerra-Artoniana-v1_2.pdf",
+ "pages": [
+  250,
+  265
+ ],
+ "work": "/tmp/sbh",
+ "skip": [
+  0
+ ],
+ "loose": true,
+ "creatures": [
+  [
+   "Sazin Kozar",
+   null
+  ],
+  [
+   "Escolta de Elite",
+   null
+  ],
+  [
+   "Thuvalinn Letra Fria",
+   null
+  ]
+ ],
+ "sources": [
+  {
+   "pdf": "/mnt/user-data/uploads/T20-Basico29092026-v1_3.pdf",
+   "pages": [
+    294,
+    294
+   ],
+   "skip": [],
+   "loose": true,
+   "creatures": [
+    [
+     "Golem de Ferro",
+     null
+    ]
+   ]
+  },
+  {
+   "pdf": "/mnt/user-data/uploads/T20-Basico29092026-v1_3.pdf",
+   "pages": [
+    302,
+    302
+   ],
+   "skip": [],
+   "loose": true,
+   "creatures": [
+    [
+     "Colosso Supremo",
+     null
+    ]
+   ]
+  },
+  {
+   "pdf": "/mnt/user-data/uploads/T20-Guerra-Artoniana-v1_2.pdf",
+   "pages": [
+    169,
+    169
+   ],
+   "skip": [
+    0,
+    1
+   ],
+   "loose": false,
+   "creatures": [
+    [
+     "Grupo de Assalto de Elite",
+     null
+    ]
+   ]
+  }
+ ],
+ "npcs": [
+  [
+   "Fiz-Grin",
+   "fiz-grin"
+  ],
+  [
+   "Sir Bradwen",
+   "sir-bradwen"
+  ]
+ ],
+ "auto_handouts": true,
+ "handouts": [],
+ "maps": [
+  {
+   "name": "A Fuga de Fiz-Grin"
+  },
+  {
+   "name": "A Prisão do Arquiduque"
+  },
+  {
+   "name": "A Hora de Deheon"
+  }
+ ]
+}

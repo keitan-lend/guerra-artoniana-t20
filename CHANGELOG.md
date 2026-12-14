@@ -8,3 +8,6 @@
 
 ## 0.3.0
 - Aventuras 11, 12, 13a, 13b e 13c: atores, cenas por local de batalha, diários de ilustração e Extras.
+
+## 0.4.0
+- Aventuras 14, 15 e 16: atores, cenas, diários de ilustração e Extras (Pistola-Tambor, Vassoura do Contra).

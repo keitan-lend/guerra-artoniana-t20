@@ -28,3 +28,11 @@
 - **Fichas do livro básico usadas:** Troll das Cavernas, Troll, Finntroll Feitor, Capelão de Guerra, Capitão-Baluarte, Cavaleiro do Leopardo Sangrento, Colosso Supremo, Hidra, Serpe, Gárgula, Grifo, Centauro Combatente/Xamã, Sargento-mor. Magias fora do compêndio (Soco de Arsenal, Açoite Flamejante) ficaram só no texto.
 - **Extras novos:** Knox Quíron e Hippion (parceiros), Ginete Altivo (poder concedido, +2 em ataque só descrito), Madeixa de Hippion e Braço Metálico de Ivan Zogarov (acessórios; o braço está sem efeitos automáticos).
 - **Não criados:** braço de gelo eterno e armas do Wortric (aventura 7), "Espada baronial" e demais itens do livro básico.
+
+## Aventuras 14, 15 e 16
+- **Cenas:** uma por encontro com criaturas citadas no livro. Na 14, o encontro final (O Parlamento dos Magos) e, na 16, as posições da batalha (Campo Aberto e Acampamento) e os arsenais foram nomeados só pelos títulos; conferir se há mais locais.
+- **Fiz-Grin e Sir Bradwen** (aventura 15) são atores só com nome e imagem. A legenda da p. 248 cita "Yspirala" e "Fiz-Grin"; conferir se a imagem do dragão-fada é mesmo do Fiz-Grin.
+- **Tokens:** Ahik Gravardes e Klinsmann pela legenda; sem token: Hermann Von Krauser, Coronel Kranz, Ivan Zogarov.
+- **Fichas do livro básico:** Golem de Ferro, Colosso Supremo, Soldado Purista, Cavaleiro do Leopardo Sangrento, Capelão de Guerra. Dançarino de Guerra Veterano e Companhia Blindada são repetidos da aventura 12; "Grupo de Assalto de Elite" é o Grupo de Assalto Veterano da aventura 12.
+- **Extras:** Pistola-Tambor (arma de fogo) e Vassoura do Contra (esotérico). Não criados: Armadura do Cavaleiro Morto e ingredientes da aventura 14.
+- Magias fora do compêndio (Seta Infalível de Talude e outras) ficaram só no texto.

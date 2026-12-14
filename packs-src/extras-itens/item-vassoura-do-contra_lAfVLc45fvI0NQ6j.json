@@ -1,0 +1,80 @@
+{
+  "folder": "cPcM3erVeDc6Oa1W",
+  "name": "Vassoura do Contra",
+  "type": "equipamento",
+  "_id": "lAfVLc45fvI0NQ6j",
+  "img": "icons/svg/item-bag.svg",
+  "effects": [],
+  "system": {
+    "description": {
+      "value": "<p>Vassoura voadora que sempre voa para o lado oposto ao pretendido por quem a usa. Um teste de Misticismo (CD 25) revela o segredo e permite controlá-la normalmente; mesmo sem ele, é possível enganá-la movendo-se na direção oposta (Enganação CD 25).</p>",
+      "unidentified": ""
+    },
+    "source": "Guerra Artoniana, p. 237",
+    "equipado": false,
+    "equipado2": {
+      "slot": 0,
+      "type": "body"
+    },
+    "carregado": true,
+    "peso": 0,
+    "espacos": 1,
+    "qtd": 1,
+    "preco": 0,
+    "pv": {
+      "value": 3,
+      "min": 0,
+      "max": 3
+    },
+    "rd": 0,
+    "tipo": "esoterico",
+    "armadura": {
+      "value": 0,
+      "penalidade": 0,
+      "maxAtr": 0
+    },
+    "origin": "",
+    "tags": [],
+    "rolltags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "ativacao": {
+      "custo": 0,
+      "condicao": "",
+      "execucao": "",
+      "qtd": "",
+      "special": ""
+    },
+    "upgrades": {
+      "melhoria1": "",
+      "melhoria2": "",
+      "melhoria3": "",
+      "melhoria4": "",
+      "material": "",
+      "encanto1": "",
+      "encanto2": "",
+      "encanto3": ""
+    },
+    "melhorias": {},
+    "encantos": {},
+    "enableAutoUpgrades": false,
+    "rolls": []
+  },
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "sort": 740000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_key": "!items!lAfVLc45fvI0NQ6j"
+}

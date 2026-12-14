@@ -133,7 +133,7 @@
           "divindade": "",
           "equipamento": "",
           "resistencias": "",
-          "tesouro": "Padrão. Guardas Onde há ordem e civilização, há algum tipo de guarda ou milícia. Embora guardas sejam mais co muns nas ruas de cidades e vilas, também podem ser encontrados patrulhando estradas ou guarnecendo postos de fronteira. Como aventureiros às vezes ope ram fora da lei, podem ter problemas com guardas.",
+          "tesouro": "Padrão.",
           "role": "solo",
           "origem": "",
           "ataquescac": "Espada curta +9 (1d6+5, 19).",
@@ -6697,7 +6697,7 @@
       "_id": "x3xzb77kMM0Yi1Wb",
       "name": "Soldado purista",
       "type": "npc",
-      "img": "icons/svg/mystery-man.svg",
+      "img": "modules/guerra-artoniana-t20/assets/aventura-03/tokens/soldado-de-yudennach.webp",
       "system": {
         "atributos": {
           "for": {
@@ -7590,7 +7590,7 @@
           "priority": 0
         },
         "texture": {
-          "src": "icons/svg/mystery-man.svg",
+          "src": "modules/guerra-artoniana-t20/assets/aventura-03/tokens/soldado-de-yudennach.webp",
           "tint": "#ffffff",
           "scaleX": 1.2,
           "scaleY": 1.2,

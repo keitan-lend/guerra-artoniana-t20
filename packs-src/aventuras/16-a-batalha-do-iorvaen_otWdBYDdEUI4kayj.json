@@ -128,7 +128,7 @@
             "value": "",
             "public": ""
           },
-          "raca": "Á",
+          "raca": "19",
           "tipo": "mon",
           "divindade": "",
           "equipamento": "",
@@ -658,83 +658,16 @@
             "alq": []
           }
         },
-        "name": "Hermann Von Krauser ND 19 á Iniciativa +25, Percepção +21"
+        "name": "Hermann Von Krauser ND 19"
       },
       "items": [
-        {
-          "name": "Hermann Von Krauser ND 19",
-          "type": "poder",
-          "img": "systems/tormenta20/icons/poderes/classes/conjuradores/alta-arcana.webp",
-          "effects": [],
-          "folder": null,
-          "sort": 100000,
-          "flags": {},
-          "system": {
-            "description": {
-              "value": "á Iniciativa +25, Percepção +21",
-              "unidentified": ""
-            },
-            "source": "Tormenta20 — Edição Jogo do Ano, p. 39",
-            "ativacao": {
-              "execucao": "",
-              "custo": 0,
-              "qtd": "",
-              "condicao": "",
-              "special": ""
-            },
-            "duracao": {
-              "value": 0,
-              "units": "inst",
-              "special": ""
-            },
-            "range": {
-              "value": null,
-              "units": ""
-            },
-            "efeito": "",
-            "alcance": "none",
-            "area": "",
-            "resistencia": {
-              "pericia": "",
-              "atributo": "sab",
-              "bonus": 0,
-              "txt": ""
-            },
-            "rolls": [],
-            "tipo": "ability",
-            "subtipo": "Arcanista",
-            "chatFlavor": "",
-            "tags": [
-              "Arcanista"
-            ],
-            "origin": "",
-            "chatGif": "",
-            "rolltags": [],
-            "automationtags": []
-          },
-          "ownership": {
-            "default": 0
-          },
-          "_stats": {
-            "coreVersion": "14.370",
-            "systemId": "tormenta20",
-            "systemVersion": "1.6.7",
-            "createdTime": null,
-            "modifiedTime": null,
-            "lastModifiedBy": null,
-            "compendiumSource": null,
-            "duplicateSource": null,
-            "exportSource": null
-          },
-          "_id": "lzdYNH8b5HBJIsaO"
-        },
         {
           "name": "Espada bastarda",
           "type": "arma",
           "img": "systems/tormenta20/icons/itens/equipamentos/espada-bastarda.webp",
           "effects": [],
           "folder": null,
-          "sort": 200000,
+          "sort": 100000,
           "flags": {},
           "system": {
             "description": {
@@ -874,7 +807,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "7xgpguVWkSmodf8k"
+          "_id": "lzdYNH8b5HBJIsaO"
         },
         {
           "name": "Pistola-tambor x2",
@@ -882,7 +815,7 @@
           "img": "systems/tormenta20/icons/itens/equipamentos/adaga.webp",
           "effects": [],
           "folder": null,
-          "sort": 300000,
+          "sort": 200000,
           "flags": {},
           "system": {
             "description": {
@@ -1025,7 +958,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "fqBuEKspLWUSBsUJ"
+          "_id": "7xgpguVWkSmodf8k"
         },
         {
           "name": "Anel da Liberdade",
@@ -1033,7 +966,7 @@
           "img": "systems/tormenta20/icons/itens/itens-magicos/anel.webp",
           "effects": [],
           "folder": null,
-          "sort": 400000,
+          "sort": 300000,
           "flags": {},
           "system": {
             "description": {
@@ -1102,7 +1035,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "HNsxIFSfyBATtl4P"
+          "_id": "fqBuEKspLWUSBsUJ"
         },
         {
           "name": "Armadura completa",
@@ -1110,7 +1043,7 @@
           "img": "systems/tormenta20/icons/itens/equipamentos/armadura-completa.webp",
           "effects": [],
           "folder": null,
-          "sort": 500000,
+          "sort": 400000,
           "flags": {},
           "system": {
             "description": {
@@ -1179,7 +1112,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "rJTAVYih1PZL6TwY"
+          "_id": "HNsxIFSfyBATtl4P"
         },
         {
           "name": "mapa bélico",
@@ -1256,11 +1189,11 @@
             "exportSource": null
           },
           "folder": null,
-          "sort": 600000,
+          "sort": 500000,
           "ownership": {
             "default": 0
           },
-          "_id": "s3BxWnB20ehDJS1o"
+          "_id": "rJTAVYih1PZL6TwY"
         },
         {
           "name": "Mitral",
@@ -1349,11 +1282,11 @@
             "exportSource": null
           },
           "folder": null,
-          "sort": 700000,
+          "sort": 600000,
           "ownership": {
             "default": 0
           },
-          "_id": "yViZN8oq1j3HNY2M"
+          "_id": "s3BxWnB20ehDJS1o"
         },
         {
           "name": "Gerador de Campo de Força",
@@ -1415,7 +1348,7 @@
           },
           "_id": "owFRdwWIbNpAKZo8",
           "folder": null,
-          "sort": 800000,
+          "sort": 700000,
           "ownership": {
             "default": 0
           }
@@ -1480,7 +1413,7 @@
           },
           "_id": "u8yHC92S78jxQkEk",
           "folder": null,
-          "sort": 900000,
+          "sort": 800000,
           "ownership": {
             "default": 0
           }
@@ -1545,7 +1478,7 @@
           },
           "_id": "X5ab9XCyP7TEzj3U",
           "folder": null,
-          "sort": 1000000,
+          "sort": 900000,
           "ownership": {
             "default": 0
           }
@@ -1556,7 +1489,7 @@
           "img": "systems/tormenta20/icons/poderes/combate.webp",
           "system": {
             "description": {
-              "value": "<p>Se Von Krauser for afetado á por um efeito mental, de movimento, de metamorfose ou de morte instantânea, ele anula esse efeito. Efeitos de morte instantânea incluem aqueles que reduzem é seus PV a 0 ou menos instantaneamente (como Assassino Fantasmagórico), que aprisionam ou destroem seu corpo ou alma (como Buraco Negro e Roubar a Alma) e similares. O mestre tem a palavra final se um efeito é ou não de morte instantânea. Recarga (padrão).</p>",
+              "value": "<p>Se Von Krauser for afetado por um efeito mental, de movimento, de metamorfose ou de morte instantânea, ele anula esse efeito. Efeitos de morte instantânea incluem aqueles que reduzem seus PV a 0 ou menos instantaneamente (como Assassino Fantasmagórico), que aprisionam ou destroem seu corpo ou alma (como Buraco Negro e Roubar a Alma) e similares. O mestre tem a palavra final se um efeito é ou não de morte instantânea. Recarga (padrão).</p>",
               "unidentified": ""
             },
             "source": "",
@@ -1610,7 +1543,7 @@
           },
           "_id": "PUBE0ravOfsnpVFM",
           "folder": null,
-          "sort": 1100000,
+          "sort": 1000000,
           "ownership": {
             "default": 0
           }
@@ -1621,7 +1554,7 @@
           "img": "systems/tormenta20/icons/poderes/combate.webp",
           "system": {
             "description": {
-              "value": "<p>Von Krauser grita ordens para seus aliados em alcance médio. Eles recebem +5 em á testes de perícia, +1d8+5 em rolagens de dano e +2 na Defesa até o fim da cena.</p>",
+              "value": "<p>Von Krauser grita ordens para seus aliados em alcance médio. Eles recebem +5 em testes de perícia, +1d8+5 em rolagens de dano e +2 na Defesa até o fim da cena.</p>",
               "unidentified": ""
             },
             "source": "",
@@ -1675,7 +1608,7 @@
           },
           "_id": "IDCBbQ7TFYvN7sWK",
           "folder": null,
-          "sort": 1200000,
+          "sort": 1100000,
           "ownership": {
             "default": 0
           }
@@ -2604,7 +2537,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "8CaNf9skP17LHiCH"
+          "_id": "yViZN8oq1j3HNY2M"
         },
         {
           "name": "Armadura completa",
@@ -2681,7 +2614,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "TNT5dwqZkJTQH2Jd"
+          "_id": "8CaNf9skP17LHiCH"
         },
         {
           "name": "Ordenar",
@@ -3686,7 +3619,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "SrqT5CbwAR4JmRnw"
+          "_id": "TNT5dwqZkJTQH2Jd"
         },
         {
           "name": "Soco de ferro",
@@ -3837,7 +3770,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "zB22BUf53OiycbNH"
+          "_id": "SrqT5CbwAR4JmRnw"
         },
         {
           "name": "Armadura completa",
@@ -3914,7 +3847,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "YZPkpr6eGYs8YAKF"
+          "_id": "zB22BUf53OiycbNH"
         },
         {
           "name": "braço metálico (veja p 164)",
@@ -3995,7 +3928,7 @@
           "ownership": {
             "default": 0
           },
-          "_id": "DfraJkpFL82jAdj2"
+          "_id": "YZPkpr6eGYs8YAKF"
         },
         {
           "name": "Agarrar Aprimorado",
@@ -4056,7 +3989,7 @@
                 "expired": false
               },
               "disabled": false,
-              "_id": "cW9pWX1dFOnWYjPD",
+              "_id": "DfraJkpFL82jAdj2",
               "transfer": false,
               "name": "Agarrado",
               "img": "systems/tormenta20/icons/conditions/agarrado.svg",
@@ -4128,7 +4061,7 @@
           "img": "systems/tormenta20/icons/poderes/combate.webp",
           "system": {
             "description": {
-              "value": "<p>Zogarov faz uma investida e faz seus dois ataques de espada bastarda e seu ataque de soco de ferro. Os três ataques rece­bem o bônus de +2 da investida e podem ser feitos contra qualquer alvo no alcance. Estripar Zogarov pode fazer ataques com a espada bastarda contra inimigos agarrados como se fosse uma arma leve, e causa +4d6 pontos de dano com esta arma contra criaturas agarradas. criaturas</p>",
+              "value": "<p>Zogarov faz uma investida e faz seus dois ataques de espada bastarda e seu ataque de soco de ferro. Os três ataques rece­bem o bônus de +2 da investida e podem ser feitos contra qualquer alvo no alcance. Estripar Zogarov pode fazer ataques com a espada bastarda contra inimigos agarrados como se fosse uma arma leve, e causa +4d6 pontos de dano com esta arma contra criaturas agarradas.</p>",
               "unidentified": ""
             },
             "source": "",
@@ -5231,7 +5164,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "nRl7h894Nl7KuDLC"
+          "_id": "cW9pWX1dFOnWYjPD"
         },
         {
           "name": "Armadura completa",
@@ -5308,7 +5241,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "BH91uVzzQT9rWlCb"
+          "_id": "nRl7h894Nl7KuDLC"
         },
         {
           "name": "Humilhar",
@@ -5621,7 +5554,7 @@
       "_id": "G9xHx7A0jv0sNYsx",
       "name": "Soldado Purista",
       "type": "npc",
-      "img": "icons/svg/mystery-man.svg",
+      "img": "modules/guerra-artoniana-t20/assets/aventura-03/tokens/soldado-de-yudennach.webp",
       "system": {
         "atributos": {
           "for": {
@@ -6452,7 +6385,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "GdJTOEdgCGIs8f5Z"
+          "_id": "BH91uVzzQT9rWlCb"
         },
         {
           "name": "Besta pesada",
@@ -6600,7 +6533,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "Onbv8JBhbaJWvCGq"
+          "_id": "GdJTOEdgCGIs8f5Z"
         },
         {
           "name": "Escudo pesado",
@@ -6677,7 +6610,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "Ix7QJkIAwWnbrJ1T"
+          "_id": "Onbv8JBhbaJWvCGq"
         },
         {
           "name": "espada bas-tarda",
@@ -6758,7 +6691,7 @@
           "ownership": {
             "default": 0
           },
-          "_id": "3OSBDtCtNpbmKrog"
+          "_id": "Ix7QJkIAwWnbrJ1T"
         },
         {
           "name": "Meia armadura",
@@ -6835,7 +6768,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "Q6VyrqJaIaXDu6hZ"
+          "_id": "3OSBDtCtNpbmKrog"
         },
         {
           "name": "Virotes",
@@ -6928,7 +6861,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "uZ0s8KdbfX1mkqBT"
+          "_id": "Q6VyrqJaIaXDu6hZ"
         },
         {
           "name": "Lutar em Formação",
@@ -6989,7 +6922,7 @@
                 "expired": false
               },
               "disabled": true,
-              "_id": "icb1X1Buis3aNhr6",
+              "_id": "uZ0s8KdbfX1mkqBT",
               "transfer": true,
               "name": "Lutar em Formação",
               "img": "icons/environment/people/infantry-army.webp",
@@ -7123,7 +7056,7 @@
           "priority": 0
         },
         "texture": {
-          "src": "icons/svg/mystery-man.svg",
+          "src": "modules/guerra-artoniana-t20/assets/aventura-03/tokens/soldado-de-yudennach.webp",
           "tint": "#ffffff",
           "scaleX": 1.2,
           "scaleY": 1.2,
@@ -7305,7 +7238,7 @@
             "value": "",
             "public": ""
           },
-          "raca": "À",
+          "raca": "Humano",
           "tipo": "hum",
           "divindade": "",
           "equipamento": "",
@@ -7925,7 +7858,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "cbelcblHuOJK2wem"
+          "_id": "icb1X1Buis3aNhr6"
         },
         {
           "name": "corpo a corpo. Se acertar,",
@@ -8003,7 +7936,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "q1ud6uArUk1ShBV3"
+          "_id": "cbelcblHuOJK2wem"
         },
         {
           "name": "Espada bastarda",
@@ -8151,7 +8084,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "IBSokky1NVtuhM3F"
+          "_id": "q1ud6uArUk1ShBV3"
         },
         {
           "name": "Armadura completa",
@@ -8228,7 +8161,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "cJ8X4hhKGUEWpz6X"
+          "_id": "IBSokky1NVtuhM3F"
         },
         {
           "name": "espada bastar-da aumentada pungente de",
@@ -8309,7 +8242,7 @@
           "ownership": {
             "default": 0
           },
-          "_id": "1PCxAyyckVkDUn7X"
+          "_id": "cJ8X4hhKGUEWpz6X"
         },
         {
           "name": "Cavaleiro Místico",
@@ -9312,7 +9245,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "SgX3IZ4SCmLB2moQ"
+          "_id": "1PCxAyyckVkDUn7X"
         },
         {
           "name": "Armadura completa",
@@ -9389,7 +9322,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "rhh9MuUKgB2Qawy7"
+          "_id": "SgX3IZ4SCmLB2moQ"
         },
         {
           "name": "Escudo leve",
@@ -9466,7 +9399,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "WjB0WIBR7X8qrfJy"
+          "_id": "rhh9MuUKgB2Qawy7"
         },
         {
           "name": "Símbolo Sagrado",
@@ -9539,7 +9472,7 @@
                 "expired": false
               },
               "disabled": false,
-              "_id": "9QnFnmqNAFWfuj8y",
+              "_id": "f3rvzDy99az30phJ",
               "transfer": true,
               "_stats": {
                 "coreVersion": "14.370",
@@ -9607,7 +9540,7 @@
           "ownership": {
             "default": 0
           },
-          "_id": "f3rvzDy99az30phJ"
+          "_id": "WjB0WIBR7X8qrfJy"
         },
         {
           "_id": "PPablbhcvZU5lzWQ",
@@ -9616,7 +9549,7 @@
           "img": "systems/tormenta20/icons/magias/arma-magica.webp",
           "effects": [
             {
-              "_id": "VX281KsiP16Lnjkx",
+              "_id": "9QnFnmqNAFWfuj8y",
               "flags": {
                 "tormenta20": {}
               },
@@ -9688,7 +9621,7 @@
               }
             },
             {
-              "_id": "OQ3IDMxK3FiqMR80",
+              "_id": "VX281KsiP16Lnjkx",
               "flags": {
                 "tormenta20": {}
               },
@@ -9765,7 +9698,7 @@
                 "expired": false
               },
               "disabled": true,
-              "_id": "qoNbVnP6t35DGtpA",
+              "_id": "OQ3IDMxK3FiqMR80",
               "transfer": false,
               "name": "Arma Mágica",
               "img": "icons/svg/upgrade.svg",
@@ -9830,7 +9763,7 @@
                 "expired": false
               },
               "disabled": true,
-              "_id": "x05lNKxLll5hMqPY",
+              "_id": "qoNbVnP6t35DGtpA",
               "transfer": false,
               "name": "Arma Mágica",
               "img": "icons/svg/upgrade.svg",
@@ -9976,7 +9909,7 @@
           "img": "systems/tormenta20/icons/magias/bencao.webp",
           "effects": [
             {
-              "_id": "nuUCE1mIU5fEo8t0",
+              "_id": "x05lNKxLll5hMqPY",
               "flags": {
                 "tormenta20": {}
               },
@@ -10048,7 +9981,7 @@
               }
             },
             {
-              "_id": "NUppQjPmBd6MumQO",
+              "_id": "nuUCE1mIU5fEo8t0",
               "flags": {
                 "tormenta20": {}
               },
@@ -10120,7 +10053,7 @@
               }
             },
             {
-              "_id": "3OxHkMOv5F5rr5nm",
+              "_id": "NUppQjPmBd6MumQO",
               "disabled": false,
               "duration": {
                 "value": null,
@@ -10269,7 +10202,7 @@
           "img": "systems/tormenta20/icons/magias/curar-ferimentos.webp",
           "effects": [
             {
-              "_id": "LrWkZr78L6tsHbnz",
+              "_id": "3OxHkMOv5F5rr5nm",
               "flags": {
                 "tormenta20": {}
               },
@@ -10334,7 +10267,7 @@
               }
             },
             {
-              "_id": "W5xxFFX4NRJNaoZL",
+              "_id": "LrWkZr78L6tsHbnz",
               "flags": {
                 "tormenta20": {}
               },
@@ -10399,7 +10332,7 @@
               }
             },
             {
-              "_id": "gG3q4YlpfomCEXq5",
+              "_id": "W5xxFFX4NRJNaoZL",
               "flags": {
                 "tormenta20": {}
               },
@@ -10456,7 +10389,7 @@
               }
             },
             {
-              "_id": "OfVbvSaKDJv9mqtl",
+              "_id": "gG3q4YlpfomCEXq5",
               "flags": {
                 "tormenta20": {}
               },
@@ -10521,7 +10454,7 @@
               }
             },
             {
-              "_id": "vmBa1LpbarPfoDVe",
+              "_id": "OfVbvSaKDJv9mqtl",
               "flags": {
                 "tormenta20": {}
               },
@@ -11651,7 +11584,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "5w5nrzMxOQqynpb0"
+          "_id": "vmBa1LpbarPfoDVe"
         },
         {
           "name": "Sapatos de Camurça",
@@ -11724,7 +11657,7 @@
                 "expired": false
               },
               "disabled": false,
-              "_id": "xTMkVmUt8gNwPo2p",
+              "_id": "eoABXWALOmMGeAKD",
               "transfer": true,
               "_stats": {
                 "coreVersion": "14.370",
@@ -11792,7 +11725,7 @@
           "ownership": {
             "default": 0
           },
-          "_id": "eoABXWALOmMGeAKD"
+          "_id": "5w5nrzMxOQqynpb0"
         },
         {
           "name": "Matar",
@@ -12870,7 +12803,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "CCZPajc3Mehkb214"
+          "_id": "xTMkVmUt8gNwPo2p"
         },
         {
           "name": "Armadura completa",
@@ -12947,7 +12880,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "qWHGOnaMLlSP52Sg"
+          "_id": "CCZPajc3Mehkb214"
         },
         {
           "name": "Escudo pesado",
@@ -13024,7 +12957,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "V5UNVgLStgkqmHvP"
+          "_id": "qWHGOnaMLlSP52Sg"
         },
         {
           "name": "poção de Curar Ferimentos (2d8+2)",
@@ -13105,7 +13038,7 @@
           "ownership": {
             "default": 0
           },
-          "_id": "7ibnY7PATsekhJNG"
+          "_id": "V5UNVgLStgkqmHvP"
         },
         {
           "name": "Empurrão",
@@ -13354,11 +13287,11 @@
   "items": [],
   "journal": [
     {
-      "_id": "FeUUoPliCqLfX8MY",
+      "_id": "gFtdSpYNyadMw6Zf",
       "name": "Ilustração (p. 262)",
       "pages": [
         {
-          "_id": "Q5oIMKmm4KveegEV",
+          "_id": "FeUUoPliCqLfX8MY",
           "name": "Ilustração (p. 262)",
           "type": "image",
           "title": {
@@ -13414,11 +13347,11 @@
       }
     },
     {
-      "_id": "r93tvtov28WfDhF5",
+      "_id": "Q5oIMKmm4KveegEV",
       "name": "Ilustração (p. 279)",
       "pages": [
         {
-          "_id": "2lSqbSrzNEnzrDj1",
+          "_id": "r93tvtov28WfDhF5",
           "name": "Ilustração (p. 279)",
           "type": "image",
           "title": {
@@ -13474,11 +13407,11 @@
       }
     },
     {
-      "_id": "VTeLOwJyeZ98sejY",
+      "_id": "2lSqbSrzNEnzrDj1",
       "name": "Ilustração (p. 280)",
       "pages": [
         {
-          "_id": "t862kyAxPAaRpZ0k",
+          "_id": "VTeLOwJyeZ98sejY",
           "name": "Ilustração (p. 280)",
           "type": "image",
           "title": {
@@ -13677,7 +13610,7 @@
         "activeOnly": false
       },
       "templates": [],
-      "_id": "GtQfzH1aje87J3sB",
+      "_id": "7ibnY7PATsekhJNG",
       "sort": 100000,
       "_stats": {
         "coreVersion": "14.370",
@@ -13833,7 +13766,7 @@
         "activeOnly": false
       },
       "templates": [],
-      "_id": "OiSwTHoB9qoYIVTq",
+      "_id": "GtQfzH1aje87J3sB",
       "sort": 200000,
       "_stats": {
         "coreVersion": "14.370",
@@ -13989,7 +13922,7 @@
         "activeOnly": false
       },
       "templates": [],
-      "_id": "w5r4fvWmMHPGbaUe",
+      "_id": "OiSwTHoB9qoYIVTq",
       "sort": 300000,
       "_stats": {
         "coreVersion": "14.370",
@@ -14145,7 +14078,7 @@
         "activeOnly": false
       },
       "templates": [],
-      "_id": "RyrhgA7H9MfdrAdU",
+      "_id": "w5r4fvWmMHPGbaUe",
       "sort": 400000,
       "_stats": {
         "coreVersion": "14.370",
@@ -14301,7 +14234,7 @@
         "activeOnly": false
       },
       "templates": [],
-      "_id": "gFtdSpYNyadMw6Zf",
+      "_id": "RyrhgA7H9MfdrAdU",
       "sort": 500000,
       "_stats": {
         "coreVersion": "14.370",

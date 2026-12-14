@@ -849,7 +849,7 @@
           "img": "systems/tormenta20/icons/poderes/ameacas/dilacerar.webp",
           "system": {
             "description": {
-              "value": "<p>Ao acertar seus dois ataques de garra, o bando de defeituosos menores aplica uma mordida sobre a parte ferida, causando +1d6 pontos de dano. Bando Se um ataque do bando exceder a Defesa do inimigo por 10 ou mais, ele causa o dobro do dano. Se um ataque do bando errar, ele ainda assim causa metade do dano. Um bando é imune a manobras de combate e efeitos que afetam apenas uma criatura e não causam dano, mas tem vulnerabilidade a dano de área. Um personagem com o poder Trespassar que acerte a criatura pode usá-lo para fazer um ataque adicional contra ela (mas apenas uma vez por turno).</p>",
+              "value": "<p>Ao acertar seus dois ataques de garra, o bando de defeituosos menores aplica uma mordida sobre a parte ferida, causando +1d6 pontos de dano.</p>",
               "unidentified": ""
             },
             "source": "",
@@ -919,6 +919,71 @@
           "_id": "owFRdwWIbNpAKZo8",
           "folder": null,
           "sort": 200000,
+          "ownership": {
+            "default": 0
+          }
+        },
+        {
+          "name": "Bando",
+          "type": "poder",
+          "img": "systems/tormenta20/icons/poderes/combate.webp",
+          "system": {
+            "description": {
+              "value": "<p>Se um ataque do bando exceder a Defesa do inimigo por 10 ou mais, ele causa o dobro do dano. Se um ataque do bando errar, ele ainda assim causa metade do dano. Um bando é imune a manobras de combate e efeitos que afetam apenas uma criatura e não causam dano, mas tem vulnerabilidade a dano de área. Um personagem com o poder Trespassar que acerte a criatura pode usá-lo para fazer um ataque adicional contra ela (mas apenas uma vez por turno).</p>",
+              "unidentified": ""
+            },
+            "source": "",
+            "ativacao": {
+              "execucao": "",
+              "custo": 0,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "efeito": "",
+            "alcance": "none",
+            "area": "",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
+              "bonus": 0,
+              "txt": ""
+            },
+            "rolls": [],
+            "tipo": "ability",
+            "subtipo": "",
+            "origin": "",
+            "tags": [],
+            "chatFlavor": "",
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": []
+          },
+          "effects": [],
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          },
+          "_id": "1uQGngetiRKxqU5k",
+          "folder": null,
+          "sort": 300000,
           "ownership": {
             "default": 0
           }
@@ -2542,7 +2607,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "u8yHC92S78jxQkEk",
+          "_id": "X5ab9XCyP7TEzj3U",
           "folder": null,
           "sort": 900000,
           "ownership": {
@@ -2607,7 +2672,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "X5ab9XCyP7TEzj3U",
+          "_id": "PUBE0ravOfsnpVFM",
           "folder": null,
           "sort": 1000000,
           "ownership": {
@@ -2672,7 +2737,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "PUBE0ravOfsnpVFM",
+          "_id": "IDCBbQ7TFYvN7sWK",
           "folder": null,
           "sort": 1100000,
           "ownership": {
@@ -3838,7 +3903,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "JibIZfc7ousBUuog",
+          "_id": "xMUX9Xs0gOcelUtP",
           "folder": null,
           "sort": 300000,
           "ownership": {
@@ -3903,7 +3968,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "xMUX9Xs0gOcelUtP",
+          "_id": "sE7frWEDU1BPlLi9",
           "folder": null,
           "sort": 400000,
           "ownership": {
@@ -5279,7 +5344,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "wspfox5VjVNHvWyF",
+          "_id": "lAxMIq6hXg0ziVvV",
           "folder": null,
           "sort": 500000,
           "ownership": {
@@ -5344,7 +5409,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "lAxMIq6hXg0ziVvV",
+          "_id": "ZAFkVY2EwTjaS2oE",
           "folder": null,
           "sort": 600000,
           "ownership": {
@@ -5409,7 +5474,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "ZAFkVY2EwTjaS2oE",
+          "_id": "yBMdZ00w4orqZap1",
           "folder": null,
           "sort": 700000,
           "ownership": {
@@ -5474,7 +5539,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "yBMdZ00w4orqZap1",
+          "_id": "HhzWL99LJkkUKpd4",
           "folder": null,
           "sort": 800000,
           "ownership": {
@@ -5597,7 +5662,7 @@
       "_id": "sOzyTosmV4hiJHKv",
       "name": "Soldado Purista",
       "type": "npc",
-      "img": "icons/svg/mystery-man.svg",
+      "img": "modules/guerra-artoniana-t20/assets/aventura-03/tokens/soldado-de-yudennach.webp",
       "system": {
         "atributos": {
           "for": {
@@ -7039,7 +7104,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "w97wAvFpDPbR0dCr",
+          "_id": "e6nUQbgdmAALT9d8",
           "folder": null,
           "sort": 700000,
           "ownership": {
@@ -7099,7 +7164,7 @@
           "priority": 0
         },
         "texture": {
-          "src": "icons/svg/mystery-man.svg",
+          "src": "modules/guerra-artoniana-t20/assets/aventura-03/tokens/soldado-de-yudennach.webp",
           "tint": "#ffffff",
           "scaleX": 1.2,
           "scaleY": 1.2,
@@ -8280,7 +8345,7 @@
           "_id": "CCyUbkGPafRBxMxu"
         },
         {
-          "_id": "jOtrN29Th283a09P",
+          "_id": "1yvRPPZtO5W3FVQ3",
           "name": "Arma Mágica",
           "type": "magia",
           "img": "systems/tormenta20/icons/magias/arma-magica.webp",
@@ -8640,7 +8705,7 @@
           }
         },
         {
-          "_id": "YScLMLvN33X7ELOO",
+          "_id": "PRbs99zjzksMYLre",
           "name": "Bênção",
           "type": "magia",
           "img": "systems/tormenta20/icons/magias/bencao.webp",
@@ -8933,7 +8998,7 @@
           }
         },
         {
-          "_id": "tc7tApftN4ZY1APi",
+          "_id": "9bKAUC3icdgmBANY",
           "name": "Curar Ferimentos",
           "type": "magia",
           "img": "systems/tormenta20/icons/magias/curar-ferimentos.webp",
@@ -9362,7 +9427,7 @@
             "rolls": []
           },
           "effects": [],
-          "_id": "yHqTq9QdNIQjaTZw",
+          "_id": "GmqmkvDmj4Amoe5M",
           "folder": null,
           "sort": 800000,
           "ownership": {

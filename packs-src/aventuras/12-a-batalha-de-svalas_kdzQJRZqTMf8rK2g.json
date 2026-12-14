@@ -4945,7 +4945,7 @@
           "origem": "",
           "ataquescac": "[Bando] Espada bastarda +30 (2d12+20, 19).",
           "movimento": "",
-          "ataquesad": "[Bando] Besta pesada +28 (2d12+20, 19). Coesão Enquanto tiver mais da metade de seus PV, o grupo de assalto recebe +5 em testes de resistência. Ódio Puro Veja a página 164."
+          "ataquesad": "[Bando] Besta pesada +28 (2d12+20, 19)."
         },
         "tracos": {
           "tamanho": "gra",
@@ -6043,6 +6043,71 @@
             "exportSource": null
           },
           "_id": "E6UngMWOno4Xw4UL"
+        },
+        {
+          "name": "Coesão",
+          "type": "poder",
+          "img": "systems/tormenta20/icons/poderes/combate.webp",
+          "system": {
+            "description": {
+              "value": "<p>Enquanto tiver mais da metade de seus PV, o grupo de assalto recebe +5 em testes de resistência. Ódio Puro Veja a página 164.</p>",
+              "unidentified": ""
+            },
+            "source": "",
+            "ativacao": {
+              "execucao": "",
+              "custo": 0,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "efeito": "",
+            "alcance": "none",
+            "area": "",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
+              "bonus": 0,
+              "txt": ""
+            },
+            "rolls": [],
+            "tipo": "ability",
+            "subtipo": "",
+            "origin": "",
+            "tags": [],
+            "chatFlavor": "",
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": []
+          },
+          "effects": [],
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          },
+          "_id": "ZAFkVY2EwTjaS2oE",
+          "folder": null,
+          "sort": 600000,
+          "ownership": {
+            "default": 0
+          }
         }
       ],
       "effects": [],
@@ -6289,7 +6354,7 @@
           "origem": "",
           "ataquescac": "Cimitarra x2 +23 (1d6+10, 18/x3).",
           "movimento": "",
-          "ataquesad": "Besta leve x2 +23 (1d8+10, 19). Aventura 12 166"
+          "ataquesad": "Besta leve x2 +23 (1d8+10, 19)."
         },
         "tracos": {
           "tamanho": "med",
@@ -7349,7 +7414,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "OiQt29LBV4wmiGSS",
+          "_id": "YWMHUFqMuWkZKjxT",
           "folder": null,
           "sort": 500000,
           "ownership": {
@@ -7414,7 +7479,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "YWMHUFqMuWkZKjxT",
+          "_id": "w97wAvFpDPbR0dCr",
           "folder": null,
           "sort": 600000,
           "ownership": {
@@ -7479,7 +7544,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "w97wAvFpDPbR0dCr",
+          "_id": "e6nUQbgdmAALT9d8",
           "folder": null,
           "sort": 700000,
           "ownership": {
@@ -7544,7 +7609,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "e6nUQbgdmAALT9d8",
+          "_id": "utLUlXZkI6d8A9Sw",
           "folder": null,
           "sort": 800000,
           "ownership": {
@@ -7552,7 +7617,7 @@
           }
         },
         {
-          "_id": "utLUlXZkI6d8A9Sw",
+          "_id": "euaJyTwdSiY0zvAY",
           "name": "Saque Rápido",
           "type": "poder",
           "img": "systems/tormenta20/icons/poderes/combate.webp",
@@ -8842,7 +8907,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "MK2p8OYSJ7hXq4w2",
+          "_id": "8BgfFrYUAO4ycS6g",
           "folder": null,
           "sort": 300000,
           "ownership": {
@@ -10090,7 +10155,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "PRbs99zjzksMYLre",
+          "_id": "tc7tApftN4ZY1APi",
           "folder": null,
           "sort": 500000,
           "ownership": {
@@ -10155,7 +10220,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "tc7tApftN4ZY1APi",
+          "_id": "9bKAUC3icdgmBANY",
           "folder": null,
           "sort": 600000,
           "ownership": {
@@ -11231,7 +11296,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "afNmz184ZTRMOGjE",
+          "_id": "8pZU8T1Ogj7EvSQz",
           "folder": null,
           "sort": 300000,
           "ownership": {
@@ -11239,12 +11304,12 @@
           }
         },
         {
-          "name": "Capitão da Ordem Magibélica Leon",
+          "name": "Capitão da Ordem Magibélica",
           "type": "poder",
           "img": "systems/tormenta20/icons/poderes/combate.webp",
           "system": {
             "description": {
-              "value": "<p>Jäger lan-ça magias como um arcanista de 10º ní vel (CD 29). Ele pode lançar magias arca nas de armadura sem precisar de testes de Misticismo. • Concentração de Combate (Pa drão, 3 PM) Até o final da cena, sempre que faz um ataque, Leonn Jäger rola dois dados e usa o melhor resultado. • Crânio Voador (Padrão, 9PM) Um crânio de energia negativa causa 7d8+7 pontos de dano de trevas em uma criatura em al cance médio e deixa o alvo e to das as criaturas a 3m dele abala das (Fort reduz à metade e evita a condição). • Velocidade (Padrão, 3 PM, sus tentada) Leonn Jäger pode exe cutar uma ação padrão adicional por turno, que não pode ser usa da para lançar magias.</p>",
+              "value": "<p>Leonn Jäger lan-ça magias como um arcanista de 10º ní vel (CD 29). Ele pode lançar magias arca nas de armadura sem precisar de testes de Misticismo. • Concentração de Combate (Pa drão, 3 PM) Até o final da cena, sempre que faz um ataque, Leonn Jäger rola dois dados e usa o melhor resultado. • Crânio Voador (Padrão, 9PM) Um crânio de energia negativa causa 7d8+7 pontos de dano de trevas em uma criatura em al cance médio e deixa o alvo e to das as criaturas a 3m dele abala das (Fort reduz à metade e evita a condição). • Velocidade (Padrão, 3 PM, sus tentada) Leonn Jäger pode exe cutar uma ação padrão adicional por turno, que não pode ser usa da para lançar magias.</p>",
               "unidentified": ""
             },
             "source": "",
@@ -11296,7 +11361,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "8pZU8T1Ogj7EvSQz",
+          "_id": "c9uKa4Cec0DGMVHy",
           "folder": null,
           "sort": 400000,
           "ownership": {

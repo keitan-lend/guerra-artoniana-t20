@@ -116,7 +116,8 @@
    "fort": "+10",
    "ref": "+4",
    "von": "+1",
-   "atk": "Espada bastarda +9 (1d10+9, 19)"
+   "atk": "Espada bastarda +9 (1d10+9, 19)",
+   "token": "soldado-de-yudennach"
   },
   {
    "name": "Soldado alabardeiro",

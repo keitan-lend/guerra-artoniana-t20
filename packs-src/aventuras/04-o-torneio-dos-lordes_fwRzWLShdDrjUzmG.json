@@ -138,7 +138,7 @@
           "tesouro": "Padrão.",
           "role": "solo",
           "origem": "",
-          "ataquescac": "Machado de guerra +10 (1d12+4, x3) mordida +10 (1d6+4). Aventura 4 “Ah, a alegria da vitória. Não a vossa vitória, é claro, mas o triunfo obtido contra os meus inimigos! Já podeis voltar para onde quer que vos escondeis do resto do mundo. Cumprirei minha parte do acordo, claro. A palavra de um nobre vale mais do que ouro e joias. Vós tereis sua audiência com Shivara!” Depois disso, os personagens podem ir ao encontro de Lady Ayleth e relatar o sucesso da missão. Vocês retornam vitoriosos do Torneio dos Lordes, trazendo a promessa de uma audiência com a Rainha -Imperatriz, uma justa recompensa e cicatrizes para se lembrar dos seus feitos. Porém, quando estão chegando na estalagem que está servindo de esconderijo para Lady Ayleth, vocês escutam gritos e veem pessoas correndo na rua! Apertando o passo, vocês chegam ao prédio, na frente do qual veem cadáveres de guardas de Karst e de outros guerreiros. De dentro da estalagem, escutam lamentos de feridos e o clangor de aço contra aço — sons que revelam que o combate lá dentro ainda não acabou… A aventura acaba neste “cliffhanger”! As respostas sobre o que aconteceu com Lady Ayleth e seus seguidores, e sobre quem é o responsável por esse ataque, ficam para a próxima aventura, porque agora é hora de subir para o 5º nível! riaturas Duas Mentes Bossk/Vassk faz uma ação padrão adicional em cada um de seus turnos. Além disso, quando faz um teste de Vontade, rola dois dados e usa o melhor.",
+          "ataquescac": "Machado de guerra +10 (1d12+4, x3) mordida +10 (1d6+4).",
           "movimento": "",
           "ataquesad": ""
         },
@@ -911,6 +911,71 @@
             "exportSource": null
           },
           "_id": "5mpoR5ao9f98cdPt"
+        },
+        {
+          "name": "Duas Mentes",
+          "type": "poder",
+          "img": "systems/tormenta20/icons/poderes/combate.webp",
+          "system": {
+            "description": {
+              "value": "<p>Bossk/Vassk faz uma ação padrão adicional em cada um de seus turnos. Além disso, quando faz um teste de Vontade, rola dois dados e usa o melhor.</p>",
+              "unidentified": ""
+            },
+            "source": "",
+            "ativacao": {
+              "execucao": "",
+              "custo": 0,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "efeito": "",
+            "alcance": "none",
+            "area": "",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
+              "bonus": 0,
+              "txt": ""
+            },
+            "rolls": [],
+            "tipo": "ability",
+            "subtipo": "",
+            "origin": "",
+            "tags": [],
+            "chatFlavor": "",
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": []
+          },
+          "effects": [],
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          },
+          "_id": "owFRdwWIbNpAKZo8",
+          "folder": null,
+          "sort": 300000,
+          "ownership": {
+            "default": 0
+          }
         }
       ],
       "effects": [],
@@ -1918,7 +1983,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "1uQGngetiRKxqU5k",
+          "_id": "K2ub6oZbxcviYzjL",
           "folder": null,
           "sort": 200000,
           "ownership": {
@@ -1983,7 +2048,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "K2ub6oZbxcviYzjL",
+          "_id": "NJHdAI6uWr46AAvb",
           "folder": null,
           "sort": 300000,
           "ownership": {
@@ -3156,7 +3221,7 @@
           "_id": "Kbu5wRamb6C3G8Uo"
         },
         {
-          "_id": "NJHdAI6uWr46AAvb",
+          "_id": "J8Ds9SMBLh6ZamIb",
           "name": "Audácia",
           "type": "poder",
           "img": "systems/tormenta20/icons/poderes/classes/especialistas/audacia.webp",
@@ -3356,7 +3421,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "J8Ds9SMBLh6ZamIb",
+          "_id": "JibIZfc7ousBUuog",
           "folder": null,
           "sort": 500000,
           "ownership": {
@@ -3421,7 +3486,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "JibIZfc7ousBUuog",
+          "_id": "xMUX9Xs0gOcelUtP",
           "folder": null,
           "sort": 600000,
           "ownership": {
@@ -3434,7 +3499,7 @@
           "img": "systems/tormenta20/icons/poderes/combate.webp",
           "system": {
             "description": {
-              "value": "<p>Quando Katrina dispara com sua pistola-florete (à distância ou em corpo a corpo), todas as criaturas adjacentes a ela ficam abaladas e surdas (Fort CD 18 reduz a duração para 1 rodada). Pistola-Florete Quando ataca em corpo a corpo com sua pistola-florete, Katrina pode disparar sua bala para causar +2d6 pontos de dano de perfuração.</p>",
+              "value": "<p>Quando Katrina dispara com sua pistola-florete (à distância ou em corpo a corpo), todas as criaturas adjacentes a ela ficam abaladas e surdas (Fort CD 18 reduz a duração para 1 rodada).</p>",
               "unidentified": ""
             },
             "source": "",
@@ -3486,9 +3551,74 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "xMUX9Xs0gOcelUtP",
+          "_id": "sE7frWEDU1BPlLi9",
           "folder": null,
           "sort": 700000,
+          "ownership": {
+            "default": 0
+          }
+        },
+        {
+          "name": "Pistola-florete",
+          "type": "poder",
+          "img": "systems/tormenta20/icons/poderes/combate.webp",
+          "system": {
+            "description": {
+              "value": "<p>Quando ataca em corpo a corpo com sua pistola-florete, Katrina pode disparar sua bala para causar +2d6 pontos de dano de perfuração.</p>",
+              "unidentified": ""
+            },
+            "source": "",
+            "ativacao": {
+              "execucao": "",
+              "custo": 0,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "efeito": "",
+            "alcance": "none",
+            "area": "",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
+              "bonus": 0,
+              "txt": ""
+            },
+            "rolls": [],
+            "tipo": "ability",
+            "subtipo": "",
+            "origin": "",
+            "tags": [],
+            "chatFlavor": "",
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": []
+          },
+          "effects": [],
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          },
+          "_id": "pxLPxSMMVW9X6vIp",
+          "folder": null,
+          "sort": 800000,
           "ownership": {
             "default": 0
           }
@@ -3551,9 +3681,9 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "sE7frWEDU1BPlLi9",
+          "_id": "Qxx4YdQA1luR8OZF",
           "folder": null,
-          "sort": 800000,
+          "sort": 900000,
           "ownership": {
             "default": 0
           }
@@ -4633,7 +4763,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "lAxMIq6hXg0ziVvV",
+          "_id": "yBMdZ00w4orqZap1",
           "folder": null,
           "sort": 200000,
           "ownership": {
@@ -4718,7 +4848,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "ZAFkVY2EwTjaS2oE",
+          "_id": "HhzWL99LJkkUKpd4",
           "folder": null,
           "sort": 300000,
           "ownership": {
@@ -4967,7 +5097,7 @@
           "divindade": "",
           "equipamento": "",
           "resistencias": "evasão",
-          "tesouro": "1d4-1 ovos de cocatriz (cada ovo permite preparar uma refeição coc-au-triz).",
+          "tesouro": "1d4-1 ovos de cocatriz (cada ovo permite preparar",
           "role": "solo",
           "origem": "",
           "ataquescac": "Bicada +14 (2d4+8 perfuração).",
@@ -5736,7 +5866,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "yBMdZ00w4orqZap1",
+          "_id": "GMr6RMwFHl7Pz8WJ",
           "folder": null,
           "sort": 200000,
           "ownership": {
@@ -5801,7 +5931,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "HhzWL99LJkkUKpd4",
+          "_id": "jOtrN29Th283a09P",
           "folder": null,
           "sort": 300000,
           "ownership": {
@@ -6054,7 +6184,7 @@
           "tesouro": "Nenhum.",
           "role": "solo",
           "origem": "",
-          "ataquescac": "Galhada +16 (2d8+12 perfuração, x3). Agarralhada O dai-kabuto recebe +2 em testes para agarrar e derrubar.",
+          "ataquescac": "Galhada +16 (2d8+12 perfuração, x3).",
           "movimento": "",
           "ataquesad": ""
         },
@@ -6763,6 +6893,71 @@
           "_id": "s3Zm45JxgRRqVw57"
         },
         {
+          "name": "Agarralhada",
+          "type": "poder",
+          "img": "systems/tormenta20/icons/poderes/combate.webp",
+          "system": {
+            "description": {
+              "value": "<p>O dai-kabuto recebe +2 em testes para agarrar e derrubar.</p>",
+              "unidentified": ""
+            },
+            "source": "",
+            "ativacao": {
+              "execucao": "",
+              "custo": 0,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "efeito": "",
+            "alcance": "none",
+            "area": "",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
+              "bonus": 0,
+              "txt": ""
+            },
+            "rolls": [],
+            "tipo": "ability",
+            "subtipo": "",
+            "origin": "",
+            "tags": [],
+            "chatFlavor": "",
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": []
+          },
+          "effects": [],
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          },
+          "_id": "euaJyTwdSiY0zvAY",
+          "folder": null,
+          "sort": 200000,
+          "ownership": {
+            "default": 0
+          }
+        },
+        {
           "name": "Agarrar Aprimorado",
           "type": "poder",
           "img": "systems/tormenta20/icons/poderes/ameacas/agarrar.webp",
@@ -6880,9 +7075,9 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "e6nUQbgdmAALT9d8",
+          "_id": "YScLMLvN33X7ELOO",
           "folder": null,
-          "sort": 200000,
+          "sort": 300000,
           "ownership": {
             "default": 0
           }
@@ -7972,7 +8167,7 @@
           "img": "systems/tormenta20/icons/poderes/combate.webp",
           "system": {
             "description": {
-              "value": "<p>Os ataques desarmados de Venn ignoram 10 pontos de redução de dano dos alvos. Aventura 4</p>",
+              "value": "<p>Os ataques desarmados de Venn ignoram 10 pontos de redução de dano dos alvos.</p>",
               "unidentified": ""
             },
             "source": "",
@@ -8024,7 +8219,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "1yvRPPZtO5W3FVQ3",
+          "_id": "fS6GbUOOXRvf33X6",
           "folder": null,
           "sort": 300000,
           "ownership": {
@@ -8089,7 +8284,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "MK2p8OYSJ7hXq4w2",
+          "_id": "PPablbhcvZU5lzWQ",
           "folder": null,
           "sort": 400000,
           "ownership": {
@@ -8154,7 +8349,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "8BgfFrYUAO4ycS6g",
+          "_id": "afNmz184ZTRMOGjE",
           "folder": null,
           "sort": 500000,
           "ownership": {
@@ -9470,7 +9665,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "tc7tApftN4ZY1APi",
+          "_id": "yHqTq9QdNIQjaTZw",
           "folder": null,
           "sort": 600000,
           "ownership": {
@@ -9535,7 +9730,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "9bKAUC3icdgmBANY",
+          "_id": "GmqmkvDmj4Amoe5M",
           "folder": null,
           "sort": 700000,
           "ownership": {
@@ -9600,7 +9795,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "IztHIErgkMbaPoC8",
+          "_id": "ET1qvS6lDRVsDPws",
           "folder": null,
           "sort": 800000,
           "ownership": {
@@ -9850,10 +10045,10 @@
           "divindade": "",
           "equipamento": "",
           "resistencias": "imunidade a confuso e metamorfose; resistência a devotos de Khalmyr +5",
-          "tesouro": "Resíduos (CD 20 para extrair, valem T$ 150 para fabricar poções e pergaminhos contendo magias de ilusão). klunc Pouco se sabe sobre a origem do bárbaro Klunc, exceto que trata-se de um humano (ainda que muitos duvidem). Por seu tamanho assombroso e intelecto próximo ao de uma samambaia artesanal, suspeita-se que venha de uma tribo ainda mais primitiva que ” outros bárbaros, autênticos homens das cavernas que mal dominaram o fogo. Esta ficha representa Klunc antes dele se tornar o estoico herói do Reinado.",
+          "tesouro": "Resíduos (CD 20 para",
           "role": "solo",
           "origem": "",
-          "ataquescac": "Duas garras +17 (1d8+3), 1d3 mordidas +17 (1d6+3) e 1d4+1 tentáculos +17 (1d6+3). Borrão O tigre-de-Hyninn tem 25% de chance de ignorar ataques e efeitos (incluindo de área) contra ele. Esta habilidade permanece ativa mesmo que ele morra.",
+          "ataquescac": "Duas garras +17 (1d8+3), 1d3 mordidas +17 (1d6+3) e 1d4+1 tentáculos +17 (1d6+3).",
           "movimento": "",
           "ataquesad": ""
         },
@@ -10863,6 +11058,71 @@
           "_id": "pyf5BNeOo4eNcNpG"
         },
         {
+          "name": "Borrão",
+          "type": "poder",
+          "img": "systems/tormenta20/icons/poderes/combate.webp",
+          "system": {
+            "description": {
+              "value": "<p>O tigre-de-Hyninn tem 25% de chance de ignorar ataques e efeitos (incluindo de área) contra ele. Esta habilidade permanece ativa mesmo que ele morra.</p>",
+              "unidentified": ""
+            },
+            "source": "",
+            "ativacao": {
+              "execucao": "",
+              "custo": 0,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "efeito": "",
+            "alcance": "none",
+            "area": "",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
+              "bonus": 0,
+              "txt": ""
+            },
+            "rolls": [],
+            "tipo": "ability",
+            "subtipo": "",
+            "origin": "",
+            "tags": [],
+            "chatFlavor": "",
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": []
+          },
+          "effects": [],
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          },
+          "_id": "5BCOlDjbour6LU0J",
+          "folder": null,
+          "sort": 400000,
+          "ownership": {
+            "default": 0
+          }
+        },
+        {
           "name": "Entre Planos",
           "type": "poder",
           "img": "systems/tormenta20/icons/poderes/combate.webp",
@@ -10920,9 +11180,9 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "c9uKa4Cec0DGMVHy",
+          "_id": "z2ElK2bWH6JkFpcf",
           "folder": null,
-          "sort": 400000,
+          "sort": 500000,
           "ownership": {
             "default": 0
           }
@@ -10985,9 +11245,9 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "nMJTyBvuOKzulSxr",
+          "_id": "4OaEwzg9qZ9dWAtV",
           "folder": null,
-          "sort": 500000,
+          "sort": 600000,
           "ownership": {
             "default": 0
           }
@@ -11993,7 +12253,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "C9qzScy9D6ztknpW",
+          "_id": "DswyQoXM8cStWWwP",
           "folder": null,
           "sort": 200000,
           "ownership": {
@@ -12058,7 +12318,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "juAqdaddeTtQfOeA",
+          "_id": "188f3dLF1X3O0LvY",
           "folder": null,
           "sort": 300000,
           "ownership": {

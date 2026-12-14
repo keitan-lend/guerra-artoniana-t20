@@ -1185,7 +1185,7 @@
           "img": "systems/tormenta20/icons/poderes/combate.webp",
           "system": {
             "description": {
-              "value": "<p>Optix dispara luz concentrada em uma esfera de 3m de raio em alcance médio. Criaturas nessa área sofrem 6d6+30 pontos de dano de fogo e ficam em chamas (Ref CD 44 reduz à metade e evita as chamas). Resiliência Optix não fica inconsciente quando é reduzido a 0 PV ou menos e só morre quando é reduzido a -500 PV.</p>",
+              "value": "<p>Optix dispara luz concentrada em uma esfera de 3m de raio em alcance médio. Criaturas nessa área sofrem 6d6+30 pontos de dano de fogo e ficam em chamas (Ref CD 44 reduz à metade e evita as chamas).</p>",
               "unidentified": ""
             },
             "source": "",
@@ -1240,6 +1240,71 @@
           "_id": "IDCBbQ7TFYvN7sWK",
           "folder": null,
           "sort": 700000,
+          "ownership": {
+            "default": 0
+          }
+        },
+        {
+          "name": "Resiliência",
+          "type": "poder",
+          "img": "systems/tormenta20/icons/poderes/combate.webp",
+          "system": {
+            "description": {
+              "value": "<p>Optix não fica inconsciente quando é reduzido a 0 PV ou menos e só morre quando é reduzido a -500 PV.</p>",
+              "unidentified": ""
+            },
+            "source": "",
+            "ativacao": {
+              "execucao": "",
+              "custo": 0,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "efeito": "",
+            "alcance": "none",
+            "area": "",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
+              "bonus": 0,
+              "txt": ""
+            },
+            "rolls": [],
+            "tipo": "ability",
+            "subtipo": "",
+            "origin": "",
+            "tags": [],
+            "chatFlavor": "",
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": []
+          },
+          "effects": [],
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          },
+          "_id": "RPGExaRf1OLDRoQv",
+          "folder": null,
+          "sort": 800000,
           "ownership": {
             "default": 0
           }
@@ -1302,9 +1367,9 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "RPGExaRf1OLDRoQv",
+          "_id": "0zZyMdKtDhag4xLF",
           "folder": null,
-          "sort": 800000,
+          "sort": 900000,
           "ownership": {
             "default": 0
           }
@@ -1315,7 +1380,7 @@
           "img": "systems/tormenta20/icons/poderes/ameacas/vulnerabilidade.webp",
           "system": {
             "description": {
-              "value": "<p>A ÁGUA Se for exposto a água, é Optix sofre os mesmos efeitos de … ser exposto a uma quantidade equivalente de ácido.</p>",
+              "value": "<p>A ÁGUA Se for exposto a água, Optix sofre os mesmos efeitos de … ser exposto a uma quantidade equivalente de ácido.</p>",
               "unidentified": ""
             },
             "source": "",
@@ -1367,9 +1432,9 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "0zZyMdKtDhag4xLF",
+          "_id": "wspfox5VjVNHvWyF",
           "folder": null,
-          "sort": 900000,
+          "sort": 1000000,
           "ownership": {
             "default": 0
           }

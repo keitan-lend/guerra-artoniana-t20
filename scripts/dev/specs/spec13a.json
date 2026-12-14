@@ -77,7 +77,7 @@
    "creatures": [
     [
      "Soldado Purista",
-     null
+     "aventura-03/tokens/soldado-de-yudennach"
     ]
    ]
   },
@@ -130,6 +130,24 @@
      null
     ]
    ]
+  },
+  {
+   "pdf": "/mnt/user-data/uploads/T20-Guerra-Artoniana-v1_2.pdf",
+   "pages": [
+    285,
+    285
+   ],
+   "skip": [
+    0,
+    1
+   ],
+   "loose": true,
+   "creatures": [
+    [
+     "Lorde General Vikras Klinsmann",
+     "aventura-16/tokens/vikras-klinsmann"
+    ]
+   ]
   }
  ],
  "npcs": [
@@ -149,16 +167,16 @@
    "name": "Templo - Pilar da Luz Celeste"
   },
   {
-   "name": "Aldeia - Ginetes Puristas"
+   "name": "Aldeia - Colosso e Ginetes Puristas"
   },
   {
-   "name": "Tenda do Lorde General Klinsmann"
+   "name": "Roschfallen - General Klinsmann"
   },
   {
-   "name": "Roschfallen - Colosso Supremo"
+   "name": "Norm - Pátio do Castelo da Luz"
   },
   {
-   "name": "Castelo de Aramur - Agentes do Graath"
+   "name": "Norm - A Batalha de Norm"
   }
  ]
 }

@@ -29,12 +29,19 @@ def read_source(src):
             p_, n_, nd_, L_ = B[c[2]['copy']]
         else:
             p_, n_, nd_, L_ = B[idx]; idx += 1
-        res.append({'name': name, 'token': tok, 'page': p_, 'nd': nd_, 'text': clean_block(L_, name, nd_)})
+        txt = clean_block(L_, name, nd_)
+        meta = c[2] if len(c) > 2 and isinstance(c[2], dict) else {}
+        if 'drop_between' in meta:               # remove trecho de narrativa que entrou no meio da ficha
+            ls = txt.split('\n'); a_ = next(i for i, l in enumerate(ls) if re.search(meta['drop_between'][0], l)); b_ = next(i for i, l in enumerate(ls) if i > a_ and re.search(meta['drop_between'][1], l))
+            txt = '\n'.join(ls[:a_] + ls[b_:])
+        for a_, b_ in meta.get('subs', []): txt = txt.replace(a_, b_)       # correções pontuais de grafia do livro
+        res.append({'name': name, 'token': tok, 'page': p_, 'nd': nd_, 'text': txt})
     return res
 def clean_block(L, name, nd):
     lines = []
     for l in L:
-        l = re.sub(r'^\s+', '', l); l = re.sub(r'^[a-zA-Z0-9]\s{3,}', '', l)
+        l = re.sub(r'^\s+', '', l); l = re.sub(r'^[A-Za-zÀ-ú0-9]\s{3,}', '', l)
+        if re.fullmatch(r'Aventura \d+[abc]?|\d{2,3}|[Cc]?riaturas?|[Cc]riatura', l.strip()) and lines: continue   # rodapé/cabeçalho de página
         l = re.sub(r'\s{3,}[A-Za-z•]$', '', l)                      # letra solta da coluna vizinha no fim da linha
         if re.fullmatch(r'[\W\d]{0,2}|[A-Za-z]', l.strip()) and lines: continue      # ruído de coluna: ',' '1' soltos
         lines.append(l)
@@ -43,6 +50,20 @@ def clean_block(L, name, nd):
     for i, l in enumerate(lines[1:], 1):
         if re.match(r'^(Humanoide|Monstro|Animal|Morto-vivo|Construto|Espírito)\b', l.strip()):
             del lines[1:i]; break
+    # títulos de habilidade sem parênteses (ex.: "Bando A falange...", "Duas Mentes Bossk/Vassk faz...") -> acrescenta "(Passiva)" para o parser reconhecer
+    STARTERS = {'A','O','As','Os','Um','Uma','Se','Ao','Quando','Cada','Sempre','Seus','Suas','Esta','Este','Todo','Toda','Qualquer','Sofre','Recebe','Dobra','Faz','Pode','Ganha','Não','Em','Por','Seu','Sua','Esse','Essa','Enquanto','No','Na','Nas','Nos','Como'}
+    LAB = r'(Iniciativa|Defesa|Pontos|Deslocamento|Corpo|À|For|Perícias|Equipamento|Tesouro|Imunidades|Magias|Humanoide|Monstro|Animal|Morto|Construto|Espírito)\b'
+    TIT = re.compile(r"^([A-ZÁÉÍÓÚÂÊÔ][\wÀ-ú'’-]+(?: [A-ZÁÉÍÓÚÂÊÔ][\wÀ-ú'’-]+){0,2}) (?=(?:A|O|As|Os|Um|Uma|Se|Ao|Quando|Cada|Sempre|Seus|Suas|Esta|Este|Todo|Toda|Qualquer|Sofre|Recebe|Dobra|Faz|Pode|Ganha|Não|Em|Por|Seu|Sua|Esse|Essa|Enquanto|Uma|No|Na|Nas|Nos|Como|Se)\b|" + re.escape(name.split(',')[0]) + r")")
+    for j in range(2, len(lines)):
+        l = lines[j]; prev = lines[j - 1].rstrip()
+        if re.match(LAB, l) or '(' in l.split(' ')[0] or not re.search(r'[.)!:]$', prev) or re.match(r'^For\b', prev): continue
+        if re.search(r'\((?:Movimento|Padrão|Reação|Livre|Completa|Passiva|Especial|\d)', l[:80]): continue      # já tem o tipo de ação
+        m = TIT.match(l)
+        if m and not re.match(r'^\(', l[m.end():]):
+            words = m.group(1).split(' ')
+            while len(words) > 1 and words[-1] in STARTERS: words.pop()      # "Estampido Ensurdecedor Quando..." -> título só "Estampido Ensurdecedor"
+            end = len(' '.join(words))
+            lines[j] = l[:end] + ' (Passiva)' + l[end:]
     for j, l in enumerate(lines):             # texto de outra ficha que escapa depois do Tesouro é descartado
         if re.search(r'\bTesouro\s+\S', l) or l.rstrip().endswith('Tesouro'):
             lines = lines[:j + 1 + (1 if l.rstrip().endswith('Tesouro') else 0)]; break

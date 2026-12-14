@@ -1102,7 +1102,7 @@
           "img": "systems/tormenta20/icons/poderes/combate.webp",
           "system": {
             "description": {
-              "value": "<p>O cavaleiro finntroll cavalga um troll treinado, um parceiro montaria Grande. Enquanto estiver montado, seu deslocamento se torna 12m, ele recebe uma ação de movimento extra (apenas para se deslocar), os seguintes ataques (em adição ao seu açoite) e Dilacerar. • Corpo a Corpo. Mordida +22 (1d8+12) e duas garras +22 (2d6+12). • Dilacerar. Se o cavaleiro acerta os dois ataques de garra em uma mesma criatura no mesmo turno, causa mais 4d6+12 pontos de dano. Aventura 11 156 puristas! O número de soldados trazidos empalidece aqueles presenciados na Batalha de Karst, e o batalhão conta até mesmo com máquinas mecanomágicas para subjugar, mais uma vez, a terra que os heróis tanto lutaram para tornar independente. É preciso combatê-los novamente… Mas na próxima aventura. Por enquanto, é hora de subir de nível. riaturas</p>",
+              "value": "<p>O cavaleiro finntroll cavalga um troll treinado, um parceiro montaria Grande. Enquanto estiver montado, seu deslocamento se torna 12m, ele recebe uma ação de movimento extra (apenas para se deslocar), os seguintes ataques (em adição ao seu açoite) e Dilacerar. • Corpo a Corpo. Mordida +22 (1d8+12) e duas garras +22 (2d6+12). • Dilacerar. Se o cavaleiro acerta os dois ataques de garra em uma mesma criatura no mesmo turno, causa mais 4d6+12 pontos de dano. puristas! O número de soldados trazidos empalidece aqueles presenciados na Batalha de Karst, e o batalhão conta até mesmo com máquinas mecanomágicas para subjugar, mais uma vez, a terra que os heróis tanto lutaram para tornar independente. É preciso combatê-los novamente… Mas na próxima aventura. Por enquanto, é hora de subir de nível.</p>",
               "unidentified": ""
             },
             "source": "",
@@ -4893,7 +4893,7 @@
           "img": "systems/tormenta20/icons/poderes/combate.webp",
           "system": {
             "description": {
-              "value": "<p>O tanaloom deforma seu corpo para passar por espaços estreitos, suficientes para criaturas Médias ou maiores, percorrendo até metade do seu deslocamento. Monólito Um tanaloom pode permanecer imóvel. Se estiver assim, um personagem deve passar num teste de</p>",
+              "value": "<p>O tanaloom deforma seu corpo para passar por espaços estreitos, suficientes para criaturas Médias ou maiores, percorrendo até metade do seu deslocamento.</p>",
               "unidentified": ""
             },
             "source": "",
@@ -4948,6 +4948,71 @@
           "_id": "tc7tApftN4ZY1APi",
           "folder": null,
           "sort": 400000,
+          "ownership": {
+            "default": 0
+          }
+        },
+        {
+          "name": "Monólito",
+          "type": "poder",
+          "img": "systems/tormenta20/icons/poderes/combate.webp",
+          "system": {
+            "description": {
+              "value": "<p>Um tanaloom pode permanecer imóvel. Se estiver assim, um personagem deve passar num teste de</p>",
+              "unidentified": ""
+            },
+            "source": "",
+            "ativacao": {
+              "execucao": "",
+              "custo": 0,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "efeito": "",
+            "alcance": "none",
+            "area": "",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
+              "bonus": 0,
+              "txt": ""
+            },
+            "rolls": [],
+            "tipo": "ability",
+            "subtipo": "",
+            "origin": "",
+            "tags": [],
+            "chatFlavor": "",
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": []
+          },
+          "effects": [],
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          },
+          "_id": "9bKAUC3icdgmBANY",
+          "folder": null,
+          "sort": 500000,
           "ownership": {
             "default": 0
           }
@@ -5010,9 +5075,9 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "9bKAUC3icdgmBANY",
+          "_id": "IztHIErgkMbaPoC8",
           "folder": null,
-          "sort": 500000,
+          "sort": 600000,
           "ownership": {
             "default": 0
           }
@@ -5075,9 +5140,9 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "IztHIErgkMbaPoC8",
+          "_id": "yHqTq9QdNIQjaTZw",
           "folder": null,
-          "sort": 600000,
+          "sort": 700000,
           "ownership": {
             "default": 0
           }
@@ -6241,7 +6306,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "c9uKa4Cec0DGMVHy",
+          "_id": "nMJTyBvuOKzulSxr",
           "folder": null,
           "sort": 300000,
           "ownership": {
@@ -6306,7 +6371,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "nMJTyBvuOKzulSxr",
+          "_id": "h9Pt5gf9aikkd1sX",
           "folder": null,
           "sort": 400000,
           "ownership": {
@@ -7490,7 +7555,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "h9Pt5gf9aikkd1sX",
+          "_id": "5BCOlDjbour6LU0J",
           "folder": null,
           "sort": 300000,
           "ownership": {
@@ -8499,7 +8564,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "5BCOlDjbour6LU0J",
+          "_id": "z2ElK2bWH6JkFpcf",
           "folder": null,
           "sort": 200000,
           "ownership": {
@@ -8564,7 +8629,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "z2ElK2bWH6JkFpcf",
+          "_id": "4OaEwzg9qZ9dWAtV",
           "folder": null,
           "sort": 300000,
           "ownership": {
@@ -8629,7 +8694,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "4OaEwzg9qZ9dWAtV",
+          "_id": "wR6sK5UXUYSyUPM3",
           "folder": null,
           "sort": 400000,
           "ownership": {
@@ -8694,7 +8759,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "wR6sK5UXUYSyUPM3",
+          "_id": "pz6CkcqRDXjPgKrO",
           "folder": null,
           "sort": 500000,
           "ownership": {

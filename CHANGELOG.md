@@ -14,3 +14,6 @@
 
 ## 0.5.0
 - Aventuras 17, 18, 19a, 19b e 20; parceiros Shivara I, Dondala, Aeripharian e Drannor. Campanha completa (23 capítulos).
+
+## 0.5.1
+- Revisão geral: limpeza de letras soltas, rodapés e narrativa nas fichas; habilidades sem parênteses reconhecidas; Klinsmann na 13a; cenas da 13a conforme o livro.

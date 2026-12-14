@@ -133,7 +133,7 @@
           "divindade": "",
           "equipamento": "",
           "resistencias": "",
-          "tesouro": "Metade. Nargom Mandíbula Para os veteranos de Tormenta20, esta é uma ficha de Nargom antes dele se tornar o ardiloso herói do Reinado. Adotado por Draco Mandíbula, o capitão do Caronte — um temido navio nos Três Mares —, Nargom cresceu como parte de sua tripulação, sendo ensinado para que um dia pudesse ser um pirata ainda melhor que o próprio capitão. A vida de Nargom mudou quando Espinha, ime diato e companheiro em segredo de Draco, orquestrou um motim que resultou na morte do capitão e na tomada do navio. Por algum capricho divino, Nargom sobreviveu depois de andar na prancha e partiu para o Reinado, onde está agora.",
+          "tesouro": "Metade.",
           "role": "solo",
           "origem": "",
           "ataquescac": "Cimitarra +9 (1d6+6, 18).",
@@ -2457,7 +2457,7 @@
           "img": "systems/tormenta20/icons/poderes/combate.webp",
           "system": {
             "description": {
-              "value": "<p>Nargom pode recarregar suas duas armas de fogo como uma ação de movimento e, quando ataca com uma arma de fogo, não sofre a penalidade padrão Aventura 6 102 riaturas de -5 em testes de ataque contra oponentes envolvidos em combate corpo a corpo.</p>",
+              "value": "<p>Nargom pode recarregar suas duas armas de fogo como uma ação de movimento e, quando ataca com uma arma de fogo, não sofre a penalidade padrão de -5 em testes de ataque contra oponentes envolvidos em combate corpo a corpo.</p>",
               "unidentified": ""
             },
             "source": "",
@@ -2758,7 +2758,7 @@
           "divindade": "",
           "equipamento": "",
           "resistencias": "fortificação 25%; imunidade a sangramento, natureza vegetal; redução de dano 10/corte; vulnerabilidade a fogo",
-          "tesouro": "Padrão mais lasca de ente (CD 23 para extrair, vale T$ 70 para fabricar um dedo de ente).",
+          "tesouro": "Padrão mais lasca de ente (CD 23 para extrair, vale",
           "role": "solo",
           "origem": "",
           "ataquescac": "Duas pancadas +26 (4d8+16).",

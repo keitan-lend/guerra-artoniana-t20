@@ -1538,7 +1538,7 @@
           "origem": "",
           "ataquescac": "[Bando] Espada bastarda +21 (1d10+9, 19).",
           "movimento": "",
-          "ataquesad": "[Bando] Besta pesada +19 (1d12+4, 19). Coesão Enquanto tiver mais da metade de seus PV, o grupo de assalto recebe +5 em testes de resistência. Ódio Puro Veja a página 164."
+          "ataquesad": "[Bando] Besta pesada +19 (1d12+4, 19)."
         },
         "tracos": {
           "tamanho": "gra",
@@ -2636,6 +2636,71 @@
             "exportSource": null
           },
           "_id": "I7DLaYbCoB2YAnRm"
+        },
+        {
+          "name": "Coesão",
+          "type": "poder",
+          "img": "systems/tormenta20/icons/poderes/combate.webp",
+          "system": {
+            "description": {
+              "value": "<p>Enquanto tiver mais da metade de seus PV, o grupo de assalto recebe +5 em testes de resistência. Ódio Puro Veja a página 164.</p>",
+              "unidentified": ""
+            },
+            "source": "",
+            "ativacao": {
+              "execucao": "",
+              "custo": 0,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "efeito": "",
+            "alcance": "none",
+            "area": "",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
+              "bonus": 0,
+              "txt": ""
+            },
+            "rolls": [],
+            "tipo": "ability",
+            "subtipo": "",
+            "origin": "",
+            "tags": [],
+            "chatFlavor": "",
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": []
+          },
+          "effects": [],
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          },
+          "_id": "K2ub6oZbxcviYzjL",
+          "folder": null,
+          "sort": 600000,
+          "ownership": {
+            "default": 0
+          }
         }
       ],
       "effects": [],
@@ -3776,7 +3841,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "X5ab9XCyP7TEzj3U",
+          "_id": "PUBE0ravOfsnpVFM",
           "folder": null,
           "sort": 400000,
           "ownership": {
@@ -3784,7 +3849,7 @@
           }
         },
         {
-          "_id": "PUBE0ravOfsnpVFM",
+          "_id": "IDCBbQ7TFYvN7sWK",
           "name": "Gritar Ordens",
           "type": "poder",
           "img": "systems/tormenta20/icons/poderes/classes/especialistas/gritar-ordens.webp",
@@ -5220,7 +5285,7 @@
           "_id": "mlM4zsR5rZ4WLk3U"
         },
         {
-          "_id": "RPGExaRf1OLDRoQv",
+          "_id": "0zZyMdKtDhag4xLF",
           "name": "Carga de Cavalaria",
           "type": "poder",
           "img": "systems/tormenta20/icons/poderes/combate.webp",
@@ -5412,7 +5477,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "0zZyMdKtDhag4xLF",
+          "_id": "wspfox5VjVNHvWyF",
           "folder": null,
           "sort": 600000,
           "ownership": {
@@ -5477,7 +5542,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "wspfox5VjVNHvWyF",
+          "_id": "lAxMIq6hXg0ziVvV",
           "folder": null,
           "sort": 700000,
           "ownership": {
@@ -6853,7 +6918,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "Qxx4YdQA1luR8OZF",
+          "_id": "OiQt29LBV4wmiGSS",
           "folder": null,
           "sort": 500000,
           "ownership": {
@@ -6918,7 +6983,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "OiQt29LBV4wmiGSS",
+          "_id": "YWMHUFqMuWkZKjxT",
           "folder": null,
           "sort": 600000,
           "ownership": {
@@ -6983,7 +7048,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "YWMHUFqMuWkZKjxT",
+          "_id": "w97wAvFpDPbR0dCr",
           "folder": null,
           "sort": 700000,
           "ownership": {
@@ -7048,7 +7113,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "w97wAvFpDPbR0dCr",
+          "_id": "e6nUQbgdmAALT9d8",
           "folder": null,
           "sort": 800000,
           "ownership": {
@@ -8320,7 +8385,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "jOtrN29Th283a09P",
+          "_id": "1yvRPPZtO5W3FVQ3",
           "folder": null,
           "sort": 400000,
           "ownership": {
@@ -8385,7 +8450,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "1yvRPPZtO5W3FVQ3",
+          "_id": "MK2p8OYSJ7hXq4w2",
           "folder": null,
           "sort": 500000,
           "ownership": {
@@ -8450,7 +8515,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "MK2p8OYSJ7hXq4w2",
+          "_id": "8BgfFrYUAO4ycS6g",
           "folder": null,
           "sort": 600000,
           "ownership": {
@@ -8515,7 +8580,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "YScLMLvN33X7ELOO",
+          "_id": "PRbs99zjzksMYLre",
           "folder": null,
           "sort": 700000,
           "ownership": {
@@ -9756,7 +9821,7 @@
           "_id": "8b5wZ5xlOrGirHHo"
         },
         {
-          "_id": "fS6GbUOOXRvf33X6",
+          "_id": "PPablbhcvZU5lzWQ",
           "name": "Arma Mágica",
           "type": "magia",
           "img": "systems/tormenta20/icons/magias/arma-magica.webp",
@@ -10116,7 +10181,7 @@
           }
         },
         {
-          "_id": "IztHIErgkMbaPoC8",
+          "_id": "yHqTq9QdNIQjaTZw",
           "name": "Bênção",
           "type": "magia",
           "img": "systems/tormenta20/icons/magias/bencao.webp",
@@ -10409,7 +10474,7 @@
           }
         },
         {
-          "_id": "GmqmkvDmj4Amoe5M",
+          "_id": "ET1qvS6lDRVsDPws",
           "name": "Curar Ferimentos",
           "type": "magia",
           "img": "systems/tormenta20/icons/magias/curar-ferimentos.webp",
@@ -10838,7 +10903,7 @@
             "rolls": []
           },
           "effects": [],
-          "_id": "juAqdaddeTtQfOeA",
+          "_id": "1O8K4ffkrgJHtlZy",
           "folder": null,
           "sort": 800000,
           "ownership": {
@@ -12083,7 +12148,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "1O8K4ffkrgJHtlZy",
+          "_id": "EvrrSENElkGMst7Y",
           "folder": null,
           "sort": 400000,
           "ownership": {
@@ -12216,7 +12281,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "EvrrSENElkGMst7Y",
+          "_id": "DswyQoXM8cStWWwP",
           "folder": null,
           "sort": 500000,
           "ownership": {
@@ -12458,7 +12523,7 @@
             "value": "",
             "public": ""
           },
-          "raca": "À",
+          "raca": "Humano",
           "tipo": "hum",
           "divindade": "",
           "equipamento": "",
@@ -13522,7 +13587,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "pz6CkcqRDXjPgKrO",
+          "_id": "NUx9Yk6N7L270ejg",
           "folder": null,
           "sort": 600000,
           "ownership": {
@@ -13645,7 +13710,7 @@
       "_id": "mIBtObbJgDCOX2Ia",
       "name": "Soldado Purista",
       "type": "npc",
-      "img": "icons/svg/mystery-man.svg",
+      "img": "modules/guerra-artoniana-t20/assets/aventura-03/tokens/soldado-de-yudennach.webp",
       "system": {
         "atributos": {
           "for": {
@@ -15087,7 +15152,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "qsJRoEcGlM8t4cTb",
+          "_id": "3TuQzYdyvNgKSNV8",
           "folder": null,
           "sort": 700000,
           "ownership": {
@@ -15147,7 +15212,7 @@
           "priority": 0
         },
         "texture": {
-          "src": "icons/svg/mystery-man.svg",
+          "src": "modules/guerra-artoniana-t20/assets/aventura-03/tokens/soldado-de-yudennach.webp",
           "tint": "#ffffff",
           "scaleX": 1.2,
           "scaleY": 1.2,
@@ -16053,7 +16118,7 @@
           "img": "systems/tormenta20/icons/poderes/combate.webp",
           "system": {
             "description": {
-              "value": "<p>O colosso possui duas balistas, uma em cada ombro. Cada balista é tripulada por soldados que a carregam e a disparam em rodadas alternadas (ata que +39, 6d8 pontos de dano de perfuração, crítico 19, alcance médio). É possível atacar as tripulações para Capítulo Sete 296 O avanço indetenível dos batalhões puristas impedir os disparos. Cada tripulação possui Defesa 26, 50 PV e usa os testes de resistência do colosso.</p>",
+              "value": "<p>O colosso possui duas balistas, uma em cada ombro. Cada balista é tripulada por soldados que a carregam e a disparam em rodadas alternadas (ata que +39, 6d8 pontos de dano de perfuração, crítico 19, alcance médio). É possível atacar as tripulações para Capítulo Sete O avanço indetenível dos batalhões puristas impedir os disparos. Cada tripulação possui Defesa 26, 50 PV e usa os testes de resistência do colosso.</p>",
               "unidentified": ""
             },
             "source": "",
@@ -16105,7 +16170,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "kJA0zXIjUyKocR80",
+          "_id": "vGr365YFFlVMj71T",
           "folder": null,
           "sort": 200000,
           "ownership": {
@@ -16230,7 +16295,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "vGr365YFFlVMj71T",
+          "_id": "h98STqYB6EMZ3bTF",
           "folder": null,
           "sort": 300000,
           "ownership": {
@@ -16295,7 +16360,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "h98STqYB6EMZ3bTF",
+          "_id": "DDzbPdKX9rWl5hPQ",
           "folder": null,
           "sort": 400000,
           "ownership": {
@@ -16360,7 +16425,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "DDzbPdKX9rWl5hPQ",
+          "_id": "6bhPBqi1NFbMmToR",
           "folder": null,
           "sort": 500000,
           "ownership": {
@@ -16425,7 +16490,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "6bhPBqi1NFbMmToR",
+          "_id": "NkAMINxp8jwTaNz1",
           "folder": null,
           "sort": 600000,
           "ownership": {
@@ -16678,7 +16743,7 @@
           "tesouro": "Padrão.",
           "role": "solo",
           "origem": "",
-          "ataquescac": "Cinco mordidas +34 (3d6+16). Capítulo Sete 306",
+          "ataquescac": "Cinco mordidas +34 (3d6+16). Capítulo Sete",
           "movimento": "",
           "ataquesad": ""
         },
@@ -17440,7 +17505,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "NkAMINxp8jwTaNz1",
+          "_id": "r8qcyRoakocT8ZMv",
           "folder": null,
           "sort": 200000,
           "ownership": {
@@ -18684,7 +18749,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "3RvYQsvP8hE1W68i",
+          "_id": "JAoB4fGqN9PqAtBA",
           "folder": null,
           "sort": 500000,
           "ownership": {
@@ -18749,7 +18814,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "JAoB4fGqN9PqAtBA",
+          "_id": "oKs6SZRcphu5nQlA",
           "folder": null,
           "sort": 600000,
           "ownership": {
@@ -18869,7 +18934,1195 @@
       }
     },
     {
-      "_id": "OGsYUp809SEpfumG",
+      "_id": "OB7bAKUF09vI6JUL",
+      "name": "Lorde General Vikras Klinsmann",
+      "type": "npc",
+      "img": "modules/guerra-artoniana-t20/assets/aventura-16/tokens/vikras-klinsmann.webp",
+      "system": {
+        "atributos": {
+          "for": {
+            "value": 0,
+            "bonus": 0,
+            "base": 2,
+            "racial": 0
+          },
+          "des": {
+            "value": 0,
+            "bonus": 0,
+            "base": 3,
+            "racial": 0
+          },
+          "con": {
+            "value": 0,
+            "bonus": 0,
+            "base": 3,
+            "racial": 0
+          },
+          "int": {
+            "value": 0,
+            "bonus": 0,
+            "base": 5,
+            "racial": 0
+          },
+          "sab": {
+            "value": 0,
+            "bonus": 0,
+            "base": 1,
+            "racial": 0
+          },
+          "car": {
+            "value": 0,
+            "bonus": 0,
+            "base": 8,
+            "racial": 0
+          }
+        },
+        "attributes": {
+          "cd": 20,
+          "pv": {
+            "value": 455,
+            "min": -500,
+            "max": 455,
+            "temp": 0
+          },
+          "pm": {
+            "value": 0,
+            "min": 0,
+            "max": 0,
+            "temp": 0
+          },
+          "movement": {
+            "burrow": {
+              "base": 0,
+              "bonus": []
+            },
+            "climb": {
+              "base": 0,
+              "bonus": []
+            },
+            "fly": {
+              "base": 0,
+              "bonus": []
+            },
+            "swim": {
+              "base": 0,
+              "bonus": []
+            },
+            "walk": {
+              "base": 6,
+              "bonus": []
+            },
+            "unit": "m",
+            "hover": false,
+            "tags": []
+          },
+          "defesa": {
+            "base": 34,
+            "value": 0,
+            "outros": 0,
+            "atributo": "des",
+            "pda": 0,
+            "bonus": [],
+            "condi": 0
+          },
+          "sentidos": {
+            "value": [],
+            "custom": ""
+          },
+          "conjuracao": "int",
+          "nivel": {
+            "value": 1,
+            "xp": {
+              "value": 0,
+              "pct": 0,
+              "proximo": 0
+            }
+          },
+          "nd": "14",
+          "carga": {
+            "value": 0,
+            "base": 10,
+            "bonus": [],
+            "max": 0,
+            "pct": 0,
+            "encumbered": false,
+            "atributo": "for",
+            "limit": 0
+          },
+          "treino": 0
+        },
+        "detalhes": {
+          "biography": {
+            "value": "",
+            "public": ""
+          },
+          "raca": "Purista",
+          "tipo": "hum",
+          "divindade": "",
+          "equipamento": "",
+          "resistencias": "redução de dano 10",
+          "tesouro": "Dobro.",
+          "role": "solo",
+          "origem": "",
+          "ataquescac": "Espada bastarda x2 +35 (2d12+25, 19)",
+          "movimento": "",
+          "ataquesad": ""
+        },
+        "tracos": {
+          "tamanho": "med",
+          "resistencias": {
+            "perda": {
+              "value": 0,
+              "base": 0,
+              "bonus": [],
+              "imunidade": false,
+              "vulnerabilidade": false,
+              "excecao": 0,
+              "danoPorDado": false
+            },
+            "acido": {
+              "value": 0,
+              "base": 0,
+              "bonus": [],
+              "imunidade": false,
+              "vulnerabilidade": false,
+              "excecao": 0,
+              "danoPorDado": false
+            },
+            "corte": {
+              "value": 0,
+              "base": 0,
+              "bonus": [],
+              "imunidade": false,
+              "vulnerabilidade": false,
+              "excecao": 0,
+              "danoPorDado": false
+            },
+            "eletricidade": {
+              "value": 0,
+              "base": 0,
+              "bonus": [],
+              "imunidade": false,
+              "vulnerabilidade": false,
+              "excecao": 0,
+              "danoPorDado": false
+            },
+            "essencia": {
+              "value": 0,
+              "base": 0,
+              "bonus": [],
+              "imunidade": false,
+              "vulnerabilidade": false,
+              "excecao": 0,
+              "danoPorDado": false
+            },
+            "fogo": {
+              "value": 0,
+              "base": 0,
+              "bonus": [],
+              "imunidade": false,
+              "vulnerabilidade": false,
+              "excecao": 0,
+              "danoPorDado": false
+            },
+            "frio": {
+              "value": 0,
+              "base": 0,
+              "bonus": [],
+              "imunidade": false,
+              "vulnerabilidade": false,
+              "excecao": 0,
+              "danoPorDado": false
+            },
+            "impacto": {
+              "value": 0,
+              "base": 0,
+              "bonus": [],
+              "imunidade": false,
+              "vulnerabilidade": false,
+              "excecao": 0,
+              "danoPorDado": false
+            },
+            "luz": {
+              "value": 0,
+              "base": 0,
+              "bonus": [],
+              "imunidade": false,
+              "vulnerabilidade": false,
+              "excecao": 0,
+              "danoPorDado": false
+            },
+            "psiquico": {
+              "value": 0,
+              "base": 0,
+              "bonus": [],
+              "imunidade": false,
+              "vulnerabilidade": false,
+              "excecao": 0,
+              "danoPorDado": false
+            },
+            "perfuracao": {
+              "value": 0,
+              "base": 0,
+              "bonus": [],
+              "imunidade": false,
+              "vulnerabilidade": false,
+              "excecao": 0,
+              "danoPorDado": false
+            },
+            "trevas": {
+              "value": 0,
+              "base": 0,
+              "bonus": [],
+              "imunidade": false,
+              "vulnerabilidade": false,
+              "excecao": 0,
+              "danoPorDado": false
+            },
+            "dano": {
+              "value": 0,
+              "imunidade": false,
+              "vulnerabilidade": false,
+              "base": 10,
+              "bonus": [],
+              "excecao": 0,
+              "danoPorDado": false
+            }
+          },
+          "ic": {
+            "value": [],
+            "custom": ""
+          },
+          "idiomas": {
+            "value": [
+              "comum"
+            ]
+          },
+          "profArmaduras": {
+            "value": []
+          },
+          "profArmas": {
+            "value": []
+          }
+        },
+        "dinheiro": {
+          "tl": 0,
+          "to": 0,
+          "tp": 0,
+          "tc": 0
+        },
+        "resources": {
+          "primary": {
+            "value": 0,
+            "max": 0,
+            "label": "Recurso 1"
+          },
+          "secondary": {
+            "value": 0,
+            "max": 0,
+            "label": "Recurso 2"
+          },
+          "tertiary": {
+            "value": 0,
+            "max": 0,
+            "label": "Recurso 3"
+          },
+          "deathsave": {
+            "value": 0,
+            "max": 3,
+            "label": "Falha na Morte"
+          },
+          "shadow": {
+            "value": 0,
+            "max": 5,
+            "label": "Pontos de Sombra"
+          },
+          "catarse": {
+            "value": 0,
+            "max": 3,
+            "label": "Catarse"
+          }
+        },
+        "pericias": {
+          "acro": {
+            "atributo": "des",
+            "outros": 0,
+            "treinado": false,
+            "st": false,
+            "pda": false,
+            "size": false,
+            "custom": false,
+            "label": ""
+          },
+          "ades": {
+            "atributo": "car",
+            "outros": 0,
+            "treinado": false,
+            "st": false,
+            "pda": false,
+            "size": false,
+            "custom": false,
+            "label": ""
+          },
+          "atle": {
+            "atributo": "for",
+            "outros": 0,
+            "treinado": false,
+            "st": false,
+            "pda": false,
+            "size": false,
+            "custom": false,
+            "label": ""
+          },
+          "atua": {
+            "atributo": "car",
+            "outros": 0,
+            "treinado": false,
+            "st": false,
+            "pda": false,
+            "size": false,
+            "custom": false,
+            "label": ""
+          },
+          "cava": {
+            "value": 14,
+            "atributo": "des",
+            "outros": 0,
+            "treinado": true
+          },
+          "conh": {
+            "value": 16,
+            "atributo": "int",
+            "outros": 0,
+            "treinado": true
+          },
+          "cura": {
+            "atributo": "sab",
+            "outros": 0,
+            "treinado": false,
+            "st": false,
+            "pda": false,
+            "size": false,
+            "custom": false,
+            "label": ""
+          },
+          "dipl": {
+            "value": 19,
+            "atributo": "car",
+            "outros": 0,
+            "treinado": true
+          },
+          "enga": {
+            "value": 19,
+            "atributo": "car",
+            "outros": 2,
+            "treinado": true
+          },
+          "fort": {
+            "value": 14,
+            "atributo": "con",
+            "outros": 0,
+            "treinado": true
+          },
+          "furt": {
+            "atributo": "des",
+            "outros": 0,
+            "treinado": false,
+            "st": false,
+            "pda": false,
+            "size": false,
+            "custom": false,
+            "label": ""
+          },
+          "guer": {
+            "value": 16,
+            "atributo": "int",
+            "outros": 6,
+            "treinado": true
+          },
+          "inic": {
+            "value": 14,
+            "atributo": "des",
+            "outros": 0,
+            "treinado": true
+          },
+          "inti": {
+            "value": 19,
+            "atributo": "car",
+            "outros": 5,
+            "treinado": true
+          },
+          "intu": {
+            "value": 12,
+            "atributo": "sab",
+            "outros": 0,
+            "treinado": true
+          },
+          "inve": {
+            "atributo": "int",
+            "outros": 0,
+            "treinado": false,
+            "st": false,
+            "pda": false,
+            "size": false,
+            "custom": false,
+            "label": ""
+          },
+          "joga": {
+            "atributo": "car",
+            "outros": 0,
+            "treinado": false,
+            "st": false,
+            "pda": false,
+            "size": false,
+            "custom": false,
+            "label": ""
+          },
+          "ladi": {
+            "atributo": "des",
+            "outros": 0,
+            "treinado": false,
+            "st": false,
+            "pda": false,
+            "size": false,
+            "custom": false,
+            "label": ""
+          },
+          "luta": {
+            "atributo": "for",
+            "outros": 7,
+            "treinado": true,
+            "st": false,
+            "pda": false,
+            "size": false,
+            "custom": false,
+            "label": ""
+          },
+          "mist": {
+            "atributo": "int",
+            "outros": 0,
+            "treinado": false,
+            "st": false,
+            "pda": false,
+            "size": false,
+            "custom": false,
+            "label": ""
+          },
+          "nobr": {
+            "value": 16,
+            "atributo": "int",
+            "outros": 0,
+            "treinado": true
+          },
+          "ofi0": {
+            "atributo": "int",
+            "outros": 0,
+            "treinado": false,
+            "st": false,
+            "pda": false,
+            "size": false,
+            "custom": false,
+            "label": ""
+          },
+          "perc": {
+            "value": 8,
+            "atributo": "sab",
+            "outros": 0,
+            "treinado": false
+          },
+          "pilo": {
+            "atributo": "des",
+            "outros": 0,
+            "treinado": false,
+            "st": false,
+            "pda": false,
+            "size": false,
+            "custom": false,
+            "label": ""
+          },
+          "pont": {
+            "atributo": "des",
+            "outros": 0,
+            "treinado": false,
+            "st": false,
+            "pda": false,
+            "size": false,
+            "custom": false,
+            "label": ""
+          },
+          "refl": {
+            "value": 14,
+            "atributo": "des",
+            "outros": 8,
+            "treinado": true
+          },
+          "reli": {
+            "atributo": "sab",
+            "outros": 0,
+            "treinado": false,
+            "st": false,
+            "pda": false,
+            "size": false,
+            "custom": false,
+            "label": ""
+          },
+          "sobr": {
+            "atributo": "sab",
+            "outros": 0,
+            "treinado": false,
+            "st": false,
+            "pda": false,
+            "size": false,
+            "custom": false,
+            "label": ""
+          },
+          "vont": {
+            "value": 12,
+            "atributo": "sab",
+            "outros": 16,
+            "treinado": true
+          },
+          "_pc0": {
+            "atributo": "for",
+            "outros": 0,
+            "treinado": false,
+            "st": false,
+            "pda": false,
+            "size": false,
+            "custom": false,
+            "label": ""
+          }
+        },
+        "modificadores": {
+          "atributos": {
+            "geral": [
+              ""
+            ],
+            "fisicos": [
+              ""
+            ],
+            "mentais": [
+              ""
+            ],
+            "for": [
+              ""
+            ],
+            "des": [
+              ""
+            ],
+            "con": [
+              ""
+            ],
+            "int": [
+              ""
+            ],
+            "sab": [
+              ""
+            ],
+            "car": [
+              ""
+            ]
+          },
+          "dano": {
+            "geral": [
+              ""
+            ],
+            "cac": [
+              ""
+            ],
+            "ad": [
+              ""
+            ],
+            "mag": [
+              ""
+            ],
+            "alq": [
+              ""
+            ]
+          },
+          "custoPM": 0,
+          "pericias": {
+            "geral": [
+              ""
+            ],
+            "semataque": [
+              ""
+            ],
+            "ataque": [
+              ""
+            ],
+            "resistencia": [
+              ""
+            ],
+            "atr": {
+              "for": [
+                ""
+              ],
+              "des": [
+                ""
+              ],
+              "con": [
+                ""
+              ],
+              "int": [
+                ""
+              ],
+              "sab": [
+                ""
+              ],
+              "car": [
+                ""
+              ]
+            }
+          },
+          "ataque": {
+            "geral": [],
+            "cac": [],
+            "ad": []
+          },
+          "cura": {
+            "geral": [],
+            "mag": [],
+            "alq": []
+          }
+        },
+        "name": "Lorde General Vikras Klinsmann ND 14"
+      },
+      "items": [
+        {
+          "name": "Espada bastarda",
+          "type": "arma",
+          "img": "systems/tormenta20/icons/itens/equipamentos/espada-bastarda.webp",
+          "effects": [],
+          "folder": null,
+          "sort": 100000,
+          "flags": {},
+          "system": {
+            "description": {
+              "value": "<section class=\"secret\">Espada bastarda x2</section><p style=\"text-align:justify\">Maior e mais pesada que a espada longa, esta arma é tradicionalmente usada pelos cavaleiros de Bielefeld. A espada bastarda é uma arma adaptável. É muito grande para ser usada com uma só mão sem treinamento especial; por isso é uma arma exótica. Ela pode ser usada como uma arma marcial de duas mãos.</p>",
+              "unidentified": ""
+            },
+            "source": "Tormenta20 — Edição Jogo do Ano, p. 147",
+            "equipado": 1,
+            "equipado2": {
+              "slot": 0,
+              "type": "hand"
+            },
+            "carregado": true,
+            "peso": 3,
+            "espacos": 1,
+            "qtd": 1,
+            "preco": 35,
+            "pv": {
+              "value": 0,
+              "max": 0
+            },
+            "rd": 0,
+            "rolls": [
+              {
+                "name": "Ataque",
+                "key": "ataque0",
+                "type": "ataque",
+                "parts": [
+                  [
+                    "1d20",
+                    "",
+                    ""
+                  ],
+                  [
+                    "luta",
+                    "",
+                    ""
+                  ],
+                  [
+                    null,
+                    "",
+                    ""
+                  ]
+                ],
+                "adaptavel": "",
+                "versatil": ""
+              },
+              {
+                "name": "Dano",
+                "key": "dano1",
+                "type": "dano",
+                "parts": [
+                  [
+                    "2d12+25",
+                    "corte",
+                    "weapon"
+                  ],
+                  [
+                    "",
+                    "",
+                    ""
+                  ]
+                ],
+                "adaptavel": "1d12",
+                "versatil": ""
+              }
+            ],
+            "criticoM": 19,
+            "criticoX": 2,
+            "alcance": "",
+            "tipoUso": "sim",
+            "propriedades": {
+              "ada": true,
+              "agi": false,
+              "alo": false,
+              "dup": false,
+              "ver": false,
+              "adaptavel": false,
+              "agil": false,
+              "alongada": false,
+              "arremesso": false,
+              "ataqueDistancia": false,
+              "duasMaos": false,
+              "dupla": false,
+              "leve": false,
+              "municao": false,
+              "versatil": false,
+              "des": false
+            },
+            "ativacao": {
+              "custo": null,
+              "condicao": "",
+              "execucao": "",
+              "qtd": "",
+              "special": ""
+            },
+            "chatFlavor": "",
+            "consume": {
+              "type": "",
+              "target": "",
+              "amount": null,
+              "mpMultiplier": false
+            },
+            "origin": "",
+            "tags": [],
+            "chatGif": "",
+            "upgrades": {
+              "melhoria1": "",
+              "melhoria2": "",
+              "melhoria3": "",
+              "melhoria4": "",
+              "material": "",
+              "encanto1": "",
+              "encanto2": "",
+              "encanto3": ""
+            },
+            "ataques": 0,
+            "proficiencia": "exotica",
+            "proposito": "corpo-a-corpo",
+            "empunhadura": "uma",
+            "size": "normal",
+            "rolltags": [],
+            "automationtags": [],
+            "enableAutoUpgrades": true
+          },
+          "ownership": {
+            "default": 0
+          },
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          },
+          "_id": "7UXJPEUlo2dShBHm"
+        },
+        {
+          "name": "Armadura completa",
+          "type": "equipamento",
+          "img": "systems/tormenta20/icons/itens/equipamentos/armadura-completa.webp",
+          "effects": [],
+          "folder": null,
+          "sort": 200000,
+          "flags": {},
+          "system": {
+            "description": {
+              "value": "Armadura completa de adamante<br><p style=\"text-align:justify\">A mais forte e pesada das armaduras, formada por placas de metal forjadas e encaixadas de modo a cobrir o corpo inteiro. Inclui uma túnica acolchoada para ser usada sob as placas. Correias e fivelas distribuem o peso da armadura pelo corpo inteiro.</p><p style=\"text-align:justify\">Esta armadura precisa ser feita sob medida para cada usuário; um ferreiro cobra T$ 200 para adaptar uma armadura completa a um novo usuário.</p>",
+              "unidentified": ""
+            },
+            "source": "Tormenta20 — Edição Jogo do Ano, p. 154",
+            "equipado": true,
+            "equipado2": {
+              "slot": 0,
+              "type": "body"
+            },
+            "carregado": true,
+            "peso": 25,
+            "espacos": 5,
+            "qtd": 1,
+            "preco": 3000,
+            "pv": {
+              "value": 0,
+              "max": 0
+            },
+            "rd": 0,
+            "tipo": "pesada",
+            "armadura": {
+              "value": 10,
+              "penalidade": -5,
+              "maxAtr": 0
+            },
+            "rolls": [],
+            "origin": "",
+            "tags": [],
+            "chatFlavor": "",
+            "chatGif": "",
+            "ativacao": {
+              "custo": 0,
+              "condicao": "",
+              "execucao": "",
+              "qtd": "",
+              "special": ""
+            },
+            "upgrades": {
+              "melhoria1": "",
+              "melhoria2": "",
+              "melhoria3": "",
+              "melhoria4": "",
+              "material": "",
+              "encanto1": "",
+              "encanto2": "",
+              "encanto3": ""
+            },
+            "rolltags": [],
+            "automationtags": [],
+            "enableAutoUpgrades": true
+          },
+          "ownership": {
+            "default": 0
+          },
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          },
+          "_id": "4o2c2KbO13JIJ7kP"
+        },
+        {
+          "name": "Humilhar",
+          "type": "poder",
+          "img": "systems/tormenta20/icons/poderes/combate.webp",
+          "system": {
+            "description": {
+              "value": "<p>E OFENDER (Movimento) Klinsmann insulta um inimigo em alcance curto que possa ver. A criatura sofre 10d8 pontos de dano psíquico e fica frustrada (Von CD 40 reduz à metade e evita a condição). A condição é cumulativa (uma criatura frustrada fica esmorecida). NÃO! NÃO! NÃO! (Reação) Klinsmann dá um chilique. Quando um aliado de Klinsmann em alcance curto falha em um teste, Klinsmann faz esse aliado rolar o teste novamente. O aliado usa o resultado novo, mesmo se for pior. Recarga (acertar um ataque em um inimigo). Ódio Puro Veja a página 164.</p>",
+              "unidentified": ""
+            },
+            "source": "",
+            "ativacao": {
+              "execucao": "",
+              "custo": 0,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "efeito": "",
+            "alcance": "none",
+            "area": "",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
+              "bonus": 0,
+              "txt": ""
+            },
+            "rolls": [],
+            "tipo": "ability",
+            "subtipo": "",
+            "origin": "",
+            "tags": [],
+            "chatFlavor": "",
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": []
+          },
+          "effects": [],
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          },
+          "_id": "GgmPX8YlsBuMwqRT",
+          "folder": null,
+          "sort": 300000,
+          "ownership": {
+            "default": 0
+          }
+        },
+        {
+          "name": "Olhar de Desprezo",
+          "type": "poder",
+          "img": "systems/tormenta20/icons/poderes/combate.webp",
+          "system": {
+            "description": {
+              "value": "<p>Uma vez por turno, quando um inimigo tenta usar uma ação hostil contra Klinsmann, ele faz um teste de Intimidação oposto à Vontade do agressor. Se Klinsmann vencer o teste oposto, o inimigo perde a ação.</p>",
+              "unidentified": ""
+            },
+            "source": "",
+            "ativacao": {
+              "execucao": "reaction",
+              "custo": 0,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "efeito": "",
+            "alcance": "none",
+            "area": "",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
+              "bonus": 0,
+              "txt": ""
+            },
+            "rolls": [],
+            "tipo": "ability",
+            "subtipo": "",
+            "origin": "",
+            "tags": [],
+            "chatFlavor": "",
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": []
+          },
+          "effects": [],
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          },
+          "_id": "NlbkBbybZp646HO9",
+          "folder": null,
+          "sort": 400000,
+          "ownership": {
+            "default": 0
+          }
+        },
+        {
+          "name": "Ordens do General",
+          "type": "poder",
+          "img": "systems/tormenta20/icons/poderes/combate.webp",
+          "system": {
+            "description": {
+              "value": "<p>Klinsmann dá ordens aos seus comandados. Todos os aliados de Klinsmann em alcance curto recebem um bônus de +8 em testes de ataque e rolagens de dano até o fim da cena.</p>",
+              "unidentified": ""
+            },
+            "source": "",
+            "ativacao": {
+              "execucao": "full",
+              "custo": 0,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "efeito": "",
+            "alcance": "none",
+            "area": "",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
+              "bonus": 0,
+              "txt": ""
+            },
+            "rolls": [],
+            "tipo": "ability",
+            "subtipo": "",
+            "origin": "",
+            "tags": [],
+            "chatFlavor": "",
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": []
+          },
+          "effects": [],
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          },
+          "_id": "chb0r56OYZz2sX0D",
+          "folder": null,
+          "sort": 500000,
+          "ownership": {
+            "default": 0
+          }
+        }
+      ],
+      "effects": [],
+      "folder": "sPPzeuPoKyPFKhb4",
+      "sort": 0,
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "prototypeToken": {
+        "flags": {},
+        "name": "Lorde General Vikras Klinsmann",
+        "displayName": 0,
+        "width": 1,
+        "height": 1,
+        "lockRotation": false,
+        "rotation": 0,
+        "actorLink": false,
+        "disposition": -1,
+        "displayBars": 0,
+        "bar1": {
+          "attribute": "attributes.pv"
+        },
+        "bar2": {
+          "attribute": "attributes.pm"
+        },
+        "randomImg": false,
+        "alpha": 1,
+        "light": {
+          "dim": 0,
+          "bright": 0,
+          "angle": 360,
+          "color": null,
+          "alpha": 1,
+          "animation": {
+            "speed": 5,
+            "intensity": 5,
+            "type": null,
+            "reverse": false
+          },
+          "coloration": 1,
+          "attenuation": 0.5,
+          "luminosity": 0.5,
+          "saturation": 0,
+          "contrast": 0,
+          "shadows": 0,
+          "darkness": {
+            "min": 0,
+            "max": 1
+          },
+          "negative": false,
+          "priority": 0
+        },
+        "texture": {
+          "src": "modules/guerra-artoniana-t20/assets/aventura-16/tokens/vikras-klinsmann.webp",
+          "tint": "#ffffff",
+          "scaleX": 1.2,
+          "scaleY": 1.2,
+          "anchorX": 0.5,
+          "anchorY": 0.5,
+          "fit": "contain",
+          "alphaThreshold": 0.75
+        },
+        "sight": {
+          "angle": 360,
+          "enabled": true,
+          "range": 30,
+          "brightness": 1,
+          "visionMode": "basic",
+          "color": null,
+          "attenuation": 0.1,
+          "saturation": 0,
+          "contrast": 0
+        },
+        "detectionModes": {},
+        "appendNumber": false,
+        "prependAdjective": false,
+        "occludable": {
+          "radius": 0
+        },
+        "ring": {
+          "enabled": false,
+          "colors": {
+            "ring": null,
+            "background": null
+          },
+          "effects": 1,
+          "subject": {
+            "scale": 1,
+            "texture": null
+          }
+        },
+        "turnMarker": {
+          "mode": 1,
+          "animation": null,
+          "src": null,
+          "disposition": false
+        },
+        "movementAction": null,
+        "depth": 2
+      },
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "_id": "r8pSCzZmeRluWU7j",
       "name": "Agente do Graath",
       "type": "npc",
       "img": "modules/guerra-artoniana-t20/assets/aventura-13a/tokens/agente-do-graath.webp",
@@ -19688,7 +20941,7 @@
       }
     },
     {
-      "_id": "K98YEAfJbHUVo9YD",
+      "_id": "J460XVijNfyuu9AH",
       "name": "Rei Khilliar Janz",
       "type": "npc",
       "img": "modules/guerra-artoniana-t20/assets/aventura-13a/tokens/rei-khilliar-janz.webp",
@@ -20511,11 +21764,11 @@
   "items": [],
   "journal": [
     {
-      "_id": "HupmZ4Qx3EG2lg9X",
+      "_id": "6iwX21Brs6waRM2Q",
       "name": "Ilustração (p. 168)",
       "pages": [
         {
-          "_id": "ZvBoFXjpxDcJLwsm",
+          "_id": "bS8sGvHKJiqjwLXc",
           "name": "Ilustração (p. 168)",
           "type": "image",
           "title": {
@@ -20714,7 +21967,7 @@
         "activeOnly": false
       },
       "templates": [],
-      "_id": "7UXJPEUlo2dShBHm",
+      "_id": "0jjp8anhL1YGp85E",
       "sort": 100000,
       "_stats": {
         "coreVersion": "14.370",
@@ -20730,7 +21983,7 @@
     },
     {
       "folder": "KjI0DkicBh7SBMeM",
-      "name": "Aldeia - Ginetes Puristas",
+      "name": "Aldeia - Colosso e Ginetes Puristas",
       "navigation": false,
       "thumb": null,
       "width": 4200,
@@ -20816,319 +22069,7 @@
       "levels": [
         {
           "_id": "defaultLevel0000",
-          "name": "Aldeia - Ginetes Puristas",
-          "background": {
-            "color": "#3d3846",
-            "src": "",
-            "tint": "#ffffff",
-            "alphaThreshold": 0.75
-          },
-          "elevation": {
-            "bottom": 0,
-            "top": null
-          },
-          "foreground": {
-            "src": null,
-            "tint": "#ffffff",
-            "alphaThreshold": 0.75
-          },
-          "fog": {
-            "src": null
-          },
-          "textures": {
-            "anchorX": 0.5,
-            "anchorY": 0.5,
-            "offsetX": 0,
-            "offsetY": 0,
-            "fit": "fill",
-            "scaleX": 1,
-            "scaleY": 1,
-            "rotation": 0
-          },
-          "visibility": {
-            "levels": []
-          },
-          "sort": 0,
-          "flags": {},
-          "_stats": {
-            "coreVersion": "14.370",
-            "systemId": "tormenta20",
-            "systemVersion": "1.6.7",
-            "createdTime": null,
-            "modifiedTime": null,
-            "lastModifiedBy": null,
-            "compendiumSource": null,
-            "duplicateSource": null,
-            "exportSource": null
-          }
-        }
-      ],
-      "initialLevel": "defaultLevel0000",
-      "transition": {
-        "type": null,
-        "duration": 1500,
-        "activeOnly": false
-      },
-      "templates": [],
-      "_id": "4o2c2KbO13JIJ7kP",
-      "sort": 200000,
-      "_stats": {
-        "coreVersion": "14.370",
-        "systemId": "tormenta20",
-        "systemVersion": "1.6.7",
-        "createdTime": null,
-        "modifiedTime": null,
-        "lastModifiedBy": null,
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "exportSource": null
-      }
-    },
-    {
-      "folder": "KjI0DkicBh7SBMeM",
-      "name": "Tenda do Lorde General Klinsmann",
-      "navigation": false,
-      "thumb": null,
-      "width": 4200,
-      "height": 3000,
-      "padding": 0,
-      "initial": {
-        "x": null,
-        "y": null,
-        "scale": null
-      },
-      "grid": {
-        "type": 1,
-        "size": 300,
-        "style": "solidLines",
-        "thickness": 1,
-        "color": "#000000",
-        "alpha": 0.2,
-        "distance": 1.5,
-        "units": "m"
-      },
-      "tokenVision": false,
-      "fog": {
-        "colors": {
-          "explored": null,
-          "unexplored": null
-        },
-        "mode": 0
-      },
-      "environment": {
-        "darknessLevel": 0,
-        "darknessLock": false,
-        "globalLight": {
-          "enabled": true,
-          "alpha": 0.5,
-          "bright": false,
-          "color": null,
-          "coloration": 1,
-          "luminosity": 0,
-          "saturation": 0,
-          "contrast": 0,
-          "shadows": 0,
-          "darkness": {
-            "min": 0,
-            "max": 1
-          }
-        },
-        "cycle": true,
-        "base": {
-          "hue": 0,
-          "intensity": 0,
-          "luminosity": 0,
-          "saturation": 0,
-          "shadows": 0
-        },
-        "dark": {
-          "hue": 0.7138888888888889,
-          "intensity": 0,
-          "luminosity": -0.25,
-          "saturation": 0,
-          "shadows": 0
-        }
-      },
-      "drawings": [],
-      "tokens": [],
-      "lights": [],
-      "notes": [],
-      "sounds": [],
-      "regions": [],
-      "tiles": [],
-      "walls": [],
-      "playlist": null,
-      "playlistSound": null,
-      "journal": null,
-      "journalEntryPage": null,
-      "weather": "",
-      "flags": {},
-      "navName": "",
-      "ownership": {
-        "default": 0
-      },
-      "shiftX": 0,
-      "shiftY": 0,
-      "levels": [
-        {
-          "_id": "defaultLevel0000",
-          "name": "Tenda do Lorde General Klinsmann",
-          "background": {
-            "color": "#3d3846",
-            "src": "",
-            "tint": "#ffffff",
-            "alphaThreshold": 0.75
-          },
-          "elevation": {
-            "bottom": 0,
-            "top": null
-          },
-          "foreground": {
-            "src": null,
-            "tint": "#ffffff",
-            "alphaThreshold": 0.75
-          },
-          "fog": {
-            "src": null
-          },
-          "textures": {
-            "anchorX": 0.5,
-            "anchorY": 0.5,
-            "offsetX": 0,
-            "offsetY": 0,
-            "fit": "fill",
-            "scaleX": 1,
-            "scaleY": 1,
-            "rotation": 0
-          },
-          "visibility": {
-            "levels": []
-          },
-          "sort": 0,
-          "flags": {},
-          "_stats": {
-            "coreVersion": "14.370",
-            "systemId": "tormenta20",
-            "systemVersion": "1.6.7",
-            "createdTime": null,
-            "modifiedTime": null,
-            "lastModifiedBy": null,
-            "compendiumSource": null,
-            "duplicateSource": null,
-            "exportSource": null
-          }
-        }
-      ],
-      "initialLevel": "defaultLevel0000",
-      "transition": {
-        "type": null,
-        "duration": 1500,
-        "activeOnly": false
-      },
-      "templates": [],
-      "_id": "0jjp8anhL1YGp85E",
-      "sort": 300000,
-      "_stats": {
-        "coreVersion": "14.370",
-        "systemId": "tormenta20",
-        "systemVersion": "1.6.7",
-        "createdTime": null,
-        "modifiedTime": null,
-        "lastModifiedBy": null,
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "exportSource": null
-      }
-    },
-    {
-      "folder": "KjI0DkicBh7SBMeM",
-      "name": "Roschfallen - Colosso Supremo",
-      "navigation": false,
-      "thumb": null,
-      "width": 4200,
-      "height": 3000,
-      "padding": 0,
-      "initial": {
-        "x": null,
-        "y": null,
-        "scale": null
-      },
-      "grid": {
-        "type": 1,
-        "size": 300,
-        "style": "solidLines",
-        "thickness": 1,
-        "color": "#000000",
-        "alpha": 0.2,
-        "distance": 1.5,
-        "units": "m"
-      },
-      "tokenVision": false,
-      "fog": {
-        "colors": {
-          "explored": null,
-          "unexplored": null
-        },
-        "mode": 0
-      },
-      "environment": {
-        "darknessLevel": 0,
-        "darknessLock": false,
-        "globalLight": {
-          "enabled": true,
-          "alpha": 0.5,
-          "bright": false,
-          "color": null,
-          "coloration": 1,
-          "luminosity": 0,
-          "saturation": 0,
-          "contrast": 0,
-          "shadows": 0,
-          "darkness": {
-            "min": 0,
-            "max": 1
-          }
-        },
-        "cycle": true,
-        "base": {
-          "hue": 0,
-          "intensity": 0,
-          "luminosity": 0,
-          "saturation": 0,
-          "shadows": 0
-        },
-        "dark": {
-          "hue": 0.7138888888888889,
-          "intensity": 0,
-          "luminosity": -0.25,
-          "saturation": 0,
-          "shadows": 0
-        }
-      },
-      "drawings": [],
-      "tokens": [],
-      "lights": [],
-      "notes": [],
-      "sounds": [],
-      "regions": [],
-      "tiles": [],
-      "walls": [],
-      "playlist": null,
-      "playlistSound": null,
-      "journal": null,
-      "journalEntryPage": null,
-      "weather": "",
-      "flags": {},
-      "navName": "",
-      "ownership": {
-        "default": 0
-      },
-      "shiftX": 0,
-      "shiftY": 0,
-      "levels": [
-        {
-          "_id": "defaultLevel0000",
-          "name": "Roschfallen - Colosso Supremo",
+          "name": "Aldeia - Colosso e Ginetes Puristas",
           "background": {
             "color": "#3d3846",
             "src": "",
@@ -21183,7 +22124,7 @@
       },
       "templates": [],
       "_id": "ujIJQrCRsZRXllth",
-      "sort": 400000,
+      "sort": 200000,
       "_stats": {
         "coreVersion": "14.370",
         "systemId": "tormenta20",
@@ -21198,7 +22139,7 @@
     },
     {
       "folder": "KjI0DkicBh7SBMeM",
-      "name": "Castelo de Aramur - Agentes do Graath",
+      "name": "Roschfallen - General Klinsmann",
       "navigation": false,
       "thumb": null,
       "width": 4200,
@@ -21284,7 +22225,7 @@
       "levels": [
         {
           "_id": "defaultLevel0000",
-          "name": "Castelo de Aramur - Agentes do Graath",
+          "name": "Roschfallen - General Klinsmann",
           "background": {
             "color": "#3d3846",
             "src": "",
@@ -21339,6 +22280,318 @@
       },
       "templates": [],
       "_id": "aY7pd6BYEDnnUyyY",
+      "sort": 300000,
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "folder": "KjI0DkicBh7SBMeM",
+      "name": "Norm - Pátio do Castelo da Luz",
+      "navigation": false,
+      "thumb": null,
+      "width": 4200,
+      "height": 3000,
+      "padding": 0,
+      "initial": {
+        "x": null,
+        "y": null,
+        "scale": null
+      },
+      "grid": {
+        "type": 1,
+        "size": 300,
+        "style": "solidLines",
+        "thickness": 1,
+        "color": "#000000",
+        "alpha": 0.2,
+        "distance": 1.5,
+        "units": "m"
+      },
+      "tokenVision": false,
+      "fog": {
+        "colors": {
+          "explored": null,
+          "unexplored": null
+        },
+        "mode": 0
+      },
+      "environment": {
+        "darknessLevel": 0,
+        "darknessLock": false,
+        "globalLight": {
+          "enabled": true,
+          "alpha": 0.5,
+          "bright": false,
+          "color": null,
+          "coloration": 1,
+          "luminosity": 0,
+          "saturation": 0,
+          "contrast": 0,
+          "shadows": 0,
+          "darkness": {
+            "min": 0,
+            "max": 1
+          }
+        },
+        "cycle": true,
+        "base": {
+          "hue": 0,
+          "intensity": 0,
+          "luminosity": 0,
+          "saturation": 0,
+          "shadows": 0
+        },
+        "dark": {
+          "hue": 0.7138888888888889,
+          "intensity": 0,
+          "luminosity": -0.25,
+          "saturation": 0,
+          "shadows": 0
+        }
+      },
+      "drawings": [],
+      "tokens": [],
+      "lights": [],
+      "notes": [],
+      "sounds": [],
+      "regions": [],
+      "tiles": [],
+      "walls": [],
+      "playlist": null,
+      "playlistSound": null,
+      "journal": null,
+      "journalEntryPage": null,
+      "weather": "",
+      "flags": {},
+      "navName": "",
+      "ownership": {
+        "default": 0
+      },
+      "shiftX": 0,
+      "shiftY": 0,
+      "levels": [
+        {
+          "_id": "defaultLevel0000",
+          "name": "Norm - Pátio do Castelo da Luz",
+          "background": {
+            "color": "#3d3846",
+            "src": "",
+            "tint": "#ffffff",
+            "alphaThreshold": 0.75
+          },
+          "elevation": {
+            "bottom": 0,
+            "top": null
+          },
+          "foreground": {
+            "src": null,
+            "tint": "#ffffff",
+            "alphaThreshold": 0.75
+          },
+          "fog": {
+            "src": null
+          },
+          "textures": {
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "offsetX": 0,
+            "offsetY": 0,
+            "fit": "fill",
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0
+          },
+          "visibility": {
+            "levels": []
+          },
+          "sort": 0,
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        }
+      ],
+      "initialLevel": "defaultLevel0000",
+      "transition": {
+        "type": null,
+        "duration": 1500,
+        "activeOnly": false
+      },
+      "templates": [],
+      "_id": "HupmZ4Qx3EG2lg9X",
+      "sort": 400000,
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "folder": "KjI0DkicBh7SBMeM",
+      "name": "Norm - A Batalha de Norm",
+      "navigation": false,
+      "thumb": null,
+      "width": 4200,
+      "height": 3000,
+      "padding": 0,
+      "initial": {
+        "x": null,
+        "y": null,
+        "scale": null
+      },
+      "grid": {
+        "type": 1,
+        "size": 300,
+        "style": "solidLines",
+        "thickness": 1,
+        "color": "#000000",
+        "alpha": 0.2,
+        "distance": 1.5,
+        "units": "m"
+      },
+      "tokenVision": false,
+      "fog": {
+        "colors": {
+          "explored": null,
+          "unexplored": null
+        },
+        "mode": 0
+      },
+      "environment": {
+        "darknessLevel": 0,
+        "darknessLock": false,
+        "globalLight": {
+          "enabled": true,
+          "alpha": 0.5,
+          "bright": false,
+          "color": null,
+          "coloration": 1,
+          "luminosity": 0,
+          "saturation": 0,
+          "contrast": 0,
+          "shadows": 0,
+          "darkness": {
+            "min": 0,
+            "max": 1
+          }
+        },
+        "cycle": true,
+        "base": {
+          "hue": 0,
+          "intensity": 0,
+          "luminosity": 0,
+          "saturation": 0,
+          "shadows": 0
+        },
+        "dark": {
+          "hue": 0.7138888888888889,
+          "intensity": 0,
+          "luminosity": -0.25,
+          "saturation": 0,
+          "shadows": 0
+        }
+      },
+      "drawings": [],
+      "tokens": [],
+      "lights": [],
+      "notes": [],
+      "sounds": [],
+      "regions": [],
+      "tiles": [],
+      "walls": [],
+      "playlist": null,
+      "playlistSound": null,
+      "journal": null,
+      "journalEntryPage": null,
+      "weather": "",
+      "flags": {},
+      "navName": "",
+      "ownership": {
+        "default": 0
+      },
+      "shiftX": 0,
+      "shiftY": 0,
+      "levels": [
+        {
+          "_id": "defaultLevel0000",
+          "name": "Norm - A Batalha de Norm",
+          "background": {
+            "color": "#3d3846",
+            "src": "",
+            "tint": "#ffffff",
+            "alphaThreshold": 0.75
+          },
+          "elevation": {
+            "bottom": 0,
+            "top": null
+          },
+          "foreground": {
+            "src": null,
+            "tint": "#ffffff",
+            "alphaThreshold": 0.75
+          },
+          "fog": {
+            "src": null
+          },
+          "textures": {
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "offsetX": 0,
+            "offsetY": 0,
+            "fit": "fill",
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0
+          },
+          "visibility": {
+            "levels": []
+          },
+          "sort": 0,
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        }
+      ],
+      "initialLevel": "defaultLevel0000",
+      "transition": {
+        "type": null,
+        "duration": 1500,
+        "activeOnly": false
+      },
+      "templates": [],
+      "_id": "ZvBoFXjpxDcJLwsm",
       "sort": 500000,
       "_stats": {
         "coreVersion": "14.370",

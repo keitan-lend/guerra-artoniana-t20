@@ -43,3 +43,12 @@
 - **Aventura 19b:** Falange, Necromante e Vampiro vêm do livro básico; as cenas do Castelo de Kazymir separam a luta com a falange e a das noivas vampiras.
 - **Capítulo "Os Anos do Maremoto" (pp. 284-289)** não tem criaturas nem cenas e não foi incluído como aventura.
 - **Parceiros novos nos Extras:** Shivara I (Defesa +4 como efeito), Dondala (+20 PM; o bônus no subterrâneo vem desativado), Aeripharian e Drannor Divinauta (só descrição).
+
+## Revisão geral (0.5.1)
+Feita com `scripts/dev/revisar.py` e o CLI oficial do Foundry (leitura de volta dos compêndios: 23 aventuras e 26 documentos de Extras, sem diferenças).
+- **Corrigido:** letras soltas de coluna (`à`, `é`, `á`) colavam no início de linhas de ficha (ex.: Cavaleiro do Leopardo Sangrento, Sacerdote de Hyninn, Hermann Von Krauser, Vampiro) e escondiam Iniciativa/Defesa; rodapés de página ("Aventura N", número da página) e parágrafos de narrativa entravam no meio de fichas (Bossk/Vassk, Tigre-de-Hyninn); habilidades sem parênteses (Bando, Mordiscar, Duas Mentes, Coesão, Mutações etc.) não viravam poderes; títulos de habilidade levavam a primeira palavra da frase; "Leon Jäger" (grafia do livro) virou "Leonn Jäger" no texto.
+- **Adicionado:** Lorde General Vikras Klinsmann na aventura 13a (a ficha está na aventura 16); cenas da 13a renomeadas conforme a cena 8 do livro (Roschfallen e Norm); token "Soldado de Yudennach" para os Soldados Puristas.
+- **PV, ND e armas** das 162 fichas conferem com o texto extraído (0 divergências). **Defesa e resistências** não foram conferidas por cálculo (dependem de itens equipados no sistema): conferir algumas no Foundry.
+- **Atores do quadro da aventura 3** estão com PV 0 (o quadro não traz PV).
+- **Tokens sem uso:** `docs/TOKENS-SEM-USO.md` e `docs/tokens-sem-uso.png`.
+- **Restos conhecidos:** Falange (poder "Bando") e magias fora do compêndio (Soco de Arsenal, Açoite Flamejante) só no texto; Klunc sem linha de Tesouro (como no livro); habilidade "Ou Não" do Avatar de Nimb ficou com o título cortado.

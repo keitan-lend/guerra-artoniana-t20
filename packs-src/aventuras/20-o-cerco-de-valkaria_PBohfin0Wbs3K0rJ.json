@@ -892,7 +892,7 @@
           "img": "systems/tormenta20/icons/poderes/combate.webp",
           "system": {
             "description": {
-              "value": "<p>Sempre que uma criatura em alcance médio executa a mesma ação de sua rodada anterior, sofre 5d20 pontos de dano mental e não pode mais executar aquela ação até o fim da cena (Von CD 49 reduz à metade e evita a restrição de ações). Aventura 20 354 riaturas</p>",
+              "value": "<p>Sempre que uma criatura em alcance médio executa a mesma ação de sua rodada anterior, sofre 5d20 pontos de dano mental e não pode mais executar aquela ação até o fim da cena (Von CD 49 reduz à metade e evita a restrição de ações).</p>",
               "unidentified": ""
             },
             "source": "",
@@ -2284,12 +2284,12 @@
           }
         },
         {
-          "name": "Servidão Arcana Quando",
+          "name": "Servidão Arcana",
           "type": "poder",
           "img": "systems/tormenta20/icons/poderes/combate.webp",
           "system": {
             "description": {
-              "value": "<p>O Conselho lança uma magia, todas as criaturas em alcance médio sofrem dano de essência igual ao dobro dos pontos de mana gastos na magia (Fort CD 51 reduz à metade). Para cada criatura que falhar nesse teste, o Conselho recupera 3 PM (limitado ao custo da magia).</p>",
+              "value": "<p>Quando o Conselho lança uma magia, todas as criaturas em alcance médio sofrem dano de essência igual ao dobro dos pontos de mana gastos na magia (Fort CD 51 reduz à metade). Para cada criatura que falhar nesse teste, o Conselho recupera 3 PM (limitado ao custo da magia).</p>",
               "unidentified": ""
             },
             "source": "",

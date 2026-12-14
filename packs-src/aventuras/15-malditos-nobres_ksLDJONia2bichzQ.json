@@ -2287,7 +2287,7 @@
           "img": "systems/tormenta20/icons/poderes/combate.webp",
           "system": {
             "description": {
-              "value": "<p>A escolta recebe +5 na margem de ameaça contra criaturas que tenham atacado ela ou seu protegido desde seu último turno. Protegido A criatura que a escolta estiver defendendo no momento é seu protegido. Enquanto estiver adjacente à escolta, o protegido usa os melhores valores de Defesa e testes de resistência entre os seus e os da escolta. criaturas</p>",
+              "value": "<p>A escolta recebe +5 na margem de ameaça contra criaturas que tenham atacado ela ou seu protegido desde seu último turno.</p>",
               "unidentified": ""
             },
             "source": "",
@@ -2342,6 +2342,71 @@
           "_id": "NJHdAI6uWr46AAvb",
           "folder": null,
           "sort": 400000,
+          "ownership": {
+            "default": 0
+          }
+        },
+        {
+          "name": "Protegido",
+          "type": "poder",
+          "img": "systems/tormenta20/icons/poderes/combate.webp",
+          "system": {
+            "description": {
+              "value": "<p>A criatura que a escolta estiver defendendo no momento é seu protegido. Enquanto estiver adjacente à escolta, o protegido usa os melhores valores de Defesa e testes de resistência entre os seus e os da escolta.</p>",
+              "unidentified": ""
+            },
+            "source": "",
+            "ativacao": {
+              "execucao": "",
+              "custo": 0,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "efeito": "",
+            "alcance": "none",
+            "area": "",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
+              "bonus": 0,
+              "txt": ""
+            },
+            "rolls": [],
+            "tipo": "ability",
+            "subtipo": "",
+            "origin": "",
+            "tags": [],
+            "chatFlavor": "",
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": []
+          },
+          "effects": [],
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          },
+          "_id": "J8Ds9SMBLh6ZamIb",
+          "folder": null,
+          "sort": 500000,
           "ownership": {
             "default": 0
           }
@@ -2404,9 +2469,9 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "J8Ds9SMBLh6ZamIb",
+          "_id": "JibIZfc7ousBUuog",
           "folder": null,
-          "sort": 500000,
+          "sort": 600000,
           "ownership": {
             "default": 0
           }
@@ -2469,9 +2534,9 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "JibIZfc7ousBUuog",
+          "_id": "xMUX9Xs0gOcelUtP",
           "folder": null,
-          "sort": 600000,
+          "sort": 700000,
           "ownership": {
             "default": 0
           }
@@ -3630,7 +3695,7 @@
           "_id": "tqHsZRBrjjUAMV5J"
         },
         {
-          "_id": "0zZyMdKtDhag4xLF",
+          "_id": "wspfox5VjVNHvWyF",
           "name": "Magia Acelerada",
           "type": "poder",
           "img": "systems/tormenta20/icons/poderes/magia.webp",
@@ -3765,7 +3830,7 @@
           }
         },
         {
-          "_id": "wspfox5VjVNHvWyF",
+          "_id": "lAxMIq6hXg0ziVvV",
           "name": "Arma Espiritual",
           "type": "magia",
           "img": "systems/tormenta20/icons/magias/arma-espiritual.webp",
@@ -4361,7 +4426,7 @@
           }
         },
         {
-          "_id": "w97wAvFpDPbR0dCr",
+          "_id": "e6nUQbgdmAALT9d8",
           "name": "Curar Ferimentos",
           "type": "magia",
           "img": "systems/tormenta20/icons/magias/curar-ferimentos.webp",
@@ -4779,7 +4844,7 @@
           }
         },
         {
-          "_id": "euaJyTwdSiY0zvAY",
+          "_id": "YScLMLvN33X7ELOO",
           "name": "Perdição",
           "type": "magia",
           "img": "systems/tormenta20/icons/magias/perdicao.webp",
@@ -5000,7 +5065,7 @@
           }
         },
         {
-          "_id": "8BgfFrYUAO4ycS6g",
+          "_id": "fS6GbUOOXRvf33X6",
           "name": "Raio Solar",
           "type": "magia",
           "img": "systems/tormenta20/icons/magias/raio-solar.webp",
@@ -6364,7 +6429,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "afNmz184ZTRMOGjE",
+          "_id": "8pZU8T1Ogj7EvSQz",
           "folder": null,
           "sort": 200000,
           "ownership": {
@@ -6504,7 +6569,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "8pZU8T1Ogj7EvSQz",
+          "_id": "c9uKa4Cec0DGMVHy",
           "folder": null,
           "sort": 300000,
           "ownership": {
@@ -7470,7 +7535,7 @@
           "img": "systems/tormenta20/icons/poderes/combate.webp",
           "system": {
             "description": {
-              "value": "<p>O colosso possui duas balistas, uma em cada ombro. Cada balista é tripulada por soldados que a carregam e a disparam em rodadas alternadas (ata que +39, 6d8 pontos de dano de perfuração, crítico 19, alcance médio). É possível atacar as tripulações para Capítulo Sete 296 O avanço indetenível dos batalhões puristas impedir os disparos. Cada tripulação possui Defesa 26, 50 PV e usa os testes de resistência do colosso.</p>",
+              "value": "<p>O colosso possui duas balistas, uma em cada ombro. Cada balista é tripulada por soldados que a carregam e a disparam em rodadas alternadas (ata que +39, 6d8 pontos de dano de perfuração, crítico 19, alcance médio). É possível atacar as tripulações para Capítulo Sete O avanço indetenível dos batalhões puristas impedir os disparos. Cada tripulação possui Defesa 26, 50 PV e usa os testes de resistência do colosso.</p>",
               "unidentified": ""
             },
             "source": "",
@@ -7522,7 +7587,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "GmqmkvDmj4Amoe5M",
+          "_id": "ET1qvS6lDRVsDPws",
           "folder": null,
           "sort": 200000,
           "ownership": {
@@ -7647,7 +7712,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "ET1qvS6lDRVsDPws",
+          "_id": "C9qzScy9D6ztknpW",
           "folder": null,
           "sort": 300000,
           "ownership": {
@@ -7712,7 +7777,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "C9qzScy9D6ztknpW",
+          "_id": "juAqdaddeTtQfOeA",
           "folder": null,
           "sort": 400000,
           "ownership": {
@@ -7777,7 +7842,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "juAqdaddeTtQfOeA",
+          "_id": "1O8K4ffkrgJHtlZy",
           "folder": null,
           "sort": 500000,
           "ownership": {
@@ -7842,7 +7907,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "1O8K4ffkrgJHtlZy",
+          "_id": "EvrrSENElkGMst7Y",
           "folder": null,
           "sort": 600000,
           "ownership": {
@@ -8094,7 +8159,7 @@
           "origem": "",
           "ataquescac": "[Bando] Espada bastarda +30 (2d12+20, 19).",
           "movimento": "",
-          "ataquesad": "[Bando] Besta pesada +28 (2d12+20, 19). Coesão Enquanto tiver mais da metade de seus PV, o grupo de assalto recebe +5 em testes de resistência. Ódio Puro Veja a página 164."
+          "ataquesad": "[Bando] Besta pesada +28 (2d12+20, 19)."
         },
         "tracos": {
           "tamanho": "gra",
@@ -9192,6 +9257,71 @@
             "exportSource": null
           },
           "_id": "4Jt1jYJnzPQv6Xxl"
+        },
+        {
+          "name": "Coesão",
+          "type": "poder",
+          "img": "systems/tormenta20/icons/poderes/combate.webp",
+          "system": {
+            "description": {
+              "value": "<p>Enquanto tiver mais da metade de seus PV, o grupo de assalto recebe +5 em testes de resistência. Ódio Puro Veja a página 164.</p>",
+              "unidentified": ""
+            },
+            "source": "",
+            "ativacao": {
+              "execucao": "",
+              "custo": 0,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "efeito": "",
+            "alcance": "none",
+            "area": "",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
+              "bonus": 0,
+              "txt": ""
+            },
+            "rolls": [],
+            "tipo": "ability",
+            "subtipo": "",
+            "origin": "",
+            "tags": [],
+            "chatFlavor": "",
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": []
+          },
+          "effects": [],
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          },
+          "_id": "DswyQoXM8cStWWwP",
+          "folder": null,
+          "sort": 600000,
+          "ownership": {
+            "default": 0
+          }
         }
       ],
       "effects": [],

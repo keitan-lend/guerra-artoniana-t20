@@ -133,7 +133,7 @@
           "divindade": "",
           "equipamento": "",
           "resistencias": "",
-          "tesouro": "Metade. lutador do",
+          "tesouro": "Metade.",
           "role": "solo",
           "origem": "",
           "ataquescac": "Espada curta +10 (1d6+3).",
@@ -3011,7 +3011,7 @@
           "img": "systems/tormenta20/icons/poderes/combate.webp",
           "system": {
             "description": {
-              "value": "<p>Quando executa uma manobra de combate com sucesso, o mestre marcial do \"Clã da Lótus\" faz um ataque desarmado contra o alvo dessa manobra. Artista Marcial O mestre marcial recebe +5 em testes de manobra de combate.</p>",
+              "value": "<p>Quando executa uma manobra de combate com sucesso, o mestre marcial do \"Clã da Lótus\" faz um ataque desarmado contra o alvo dessa manobra.</p>",
               "unidentified": ""
             },
             "source": "",
@@ -3066,6 +3066,71 @@
           "_id": "PUBE0ravOfsnpVFM",
           "folder": null,
           "sort": 300000,
+          "ownership": {
+            "default": 0
+          }
+        },
+        {
+          "name": "Artista Marcial",
+          "type": "poder",
+          "img": "systems/tormenta20/icons/poderes/combate.webp",
+          "system": {
+            "description": {
+              "value": "<p>O mestre marcial recebe +5 em testes de manobra de combate.</p>",
+              "unidentified": ""
+            },
+            "source": "",
+            "ativacao": {
+              "execucao": "",
+              "custo": 0,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "efeito": "",
+            "alcance": "none",
+            "area": "",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
+              "bonus": 0,
+              "txt": ""
+            },
+            "rolls": [],
+            "tipo": "ability",
+            "subtipo": "",
+            "origin": "",
+            "tags": [],
+            "chatFlavor": "",
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": []
+          },
+          "effects": [],
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          },
+          "_id": "IDCBbQ7TFYvN7sWK",
+          "folder": null,
+          "sort": 400000,
           "ownership": {
             "default": 0
           }
@@ -3995,7 +4060,7 @@
           "_id": "4Y6CkjbkhO5TorO5"
         },
         {
-          "_id": "JibIZfc7ousBUuog",
+          "_id": "xMUX9Xs0gOcelUtP",
           "name": "Ataque Reflexo",
           "type": "poder",
           "img": "systems/tormenta20/icons/classes/guerreiro.webp",
@@ -4117,7 +4182,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "RPGExaRf1OLDRoQv",
+          "_id": "0zZyMdKtDhag4xLF",
           "folder": null,
           "sort": 300000,
           "ownership": {
@@ -4125,7 +4190,7 @@
           }
         },
         {
-          "_id": "0zZyMdKtDhag4xLF",
+          "_id": "wspfox5VjVNHvWyF",
           "name": "Primor Atlético",
           "type": "magia",
           "img": "systems/tormenta20/icons/magias/primor-atletico.webp",
@@ -4547,7 +4612,7 @@
           }
         },
         {
-          "_id": "ZAFkVY2EwTjaS2oE",
+          "_id": "yBMdZ00w4orqZap1",
           "name": "Resistência a Energia",
           "type": "magia",
           "img": "systems/tormenta20/icons/magias/resistencia-a-energia.webp",
@@ -5538,7 +5603,7 @@
             "rolls": []
           },
           "effects": [],
-          "_id": "8BgfFrYUAO4ycS6g",
+          "_id": "fS6GbUOOXRvf33X6",
           "folder": null,
           "sort": 600000,
           "ownership": {
@@ -5558,7 +5623,7 @@
           }
         },
         {
-          "_id": "PRbs99zjzksMYLre",
+          "_id": "tc7tApftN4ZY1APi",
           "name": "Velocidade",
           "type": "magia",
           "img": "systems/tormenta20/icons/magias/velocidade.webp",
@@ -6133,7 +6198,7 @@
           "divindade": "",
           "equipamento": "",
           "resistencias": "evasão",
-          "tesouro": "Nenhum. A CASA BLASANOv Uma das quatro principais irmandades de criminosos em Valkaria, a Casa Blasanov comanda o comércio de achbuld da capital e também atua no tráfico de armas e itens perigosos, como venenos, objetos amaldiçoados e até monstros! Mesmo que os líderes dessa organização não apareçam na aventura, seus capangas o fazem.",
+          "tesouro": "Nenhum.",
           "role": "solo",
           "origem": "",
           "ataquescac": "Ataque desarmado x3 +19 (2d8+19).",
@@ -7030,7 +7095,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "IztHIErgkMbaPoC8",
+          "_id": "yHqTq9QdNIQjaTZw",
           "folder": null,
           "sort": 300000,
           "ownership": {
@@ -7095,7 +7160,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "yHqTq9QdNIQjaTZw",
+          "_id": "GmqmkvDmj4Amoe5M",
           "folder": null,
           "sort": 400000,
           "ownership": {
@@ -7160,7 +7225,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "GmqmkvDmj4Amoe5M",
+          "_id": "ET1qvS6lDRVsDPws",
           "folder": null,
           "sort": 500000,
           "ownership": {
@@ -8164,7 +8229,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "h9Pt5gf9aikkd1sX",
+          "_id": "5BCOlDjbour6LU0J",
           "folder": null,
           "sort": 200000,
           "ownership": {
@@ -9481,7 +9546,7 @@
           "_id": "aFoMGXS15MlM6h7N"
         },
         {
-          "_id": "juAqdaddeTtQfOeA",
+          "_id": "1O8K4ffkrgJHtlZy",
           "name": "Marca da Presa",
           "type": "poder",
           "img": "systems/tormenta20/icons/poderes/classes/especialistas/marca-presa.webp",
@@ -9685,7 +9750,7 @@
           }
         },
         {
-          "_id": "4OaEwzg9qZ9dWAtV",
+          "_id": "wR6sK5UXUYSyUPM3",
           "name": "Disparo Preciso",
           "type": "poder",
           "img": "systems/tormenta20/icons/poderes/combate.webp",
@@ -9954,7 +10019,9 @@
             "condi": 0
           },
           "sentidos": {
-            "value": [],
+            "value": [
+              "escuro"
+            ],
             "custom": ""
           },
           "conjuracao": "int",
@@ -9988,7 +10055,7 @@
           "tipo": "hum",
           "divindade": "",
           "equipamento": "",
-          "resistencias": "",
+          "resistencias": "imunidade a efeitos mentais",
           "tesouro": "Padrão.",
           "role": "solo",
           "origem": "",
@@ -10964,7 +11031,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "wR6sK5UXUYSyUPM3",
+          "_id": "pz6CkcqRDXjPgKrO",
           "folder": null,
           "sort": 400000,
           "ownership": {
@@ -10972,7 +11039,7 @@
           }
         },
         {
-          "_id": "pz6CkcqRDXjPgKrO",
+          "_id": "NUx9Yk6N7L270ejg",
           "name": "Forma de Macaco",
           "type": "poder",
           "img": "systems/tormenta20/icons/poderes/concedidos-trapaca.webp",
@@ -11238,7 +11305,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "qsJRoEcGlM8t4cTb",
+          "_id": "3TuQzYdyvNgKSNV8",
           "folder": null,
           "sort": 600000,
           "ownership": {
@@ -11246,7 +11313,7 @@
           }
         },
         {
-          "_id": "3TuQzYdyvNgKSNV8",
+          "_id": "EpeP8gJrYaOCtnjl",
           "name": "Arma Espiritual",
           "type": "magia",
           "img": "systems/tormenta20/icons/magias/arma-espiritual.webp",
@@ -11842,7 +11909,7 @@
           }
         },
         {
-          "_id": "6bhPBqi1NFbMmToR",
+          "_id": "NkAMINxp8jwTaNz1",
           "name": "Curar Ferimentos",
           "type": "magia",
           "img": "systems/tormenta20/icons/magias/curar-ferimentos.webp",
@@ -12177,7 +12244,7 @@
           "flags": {},
           "system": {
             "description": {
-              "value": "<p>Uma criatura adjacente cura 3d8+3 PV. Confusão na Grande Valkaria Aventura 5</p>",
+              "value": "<p>Uma criatura adjacente cura 3d8+3 PV. Confusão na Grande Valkaria</p>",
               "unidentified": ""
             },
             "source": "Tormenta20 — Edição Jogo do Ano, p. 189",
@@ -12260,7 +12327,7 @@
           }
         },
         {
-          "_id": "ibukgUGJBVBFdLWq",
+          "_id": "fz9ASXdUgVnGGFpJ",
           "name": "Despedaçar",
           "type": "magia",
           "img": "systems/tormenta20/icons/magias/despedacar.webp",
@@ -14191,7 +14258,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "QEckXdU2gkf2tlb1",
+          "_id": "VTVupToWkHGklohs",
           "folder": null,
           "sort": 600000,
           "ownership": {
@@ -14256,7 +14323,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "VTVupToWkHGklohs",
+          "_id": "EPNhITNb20wSJ75k",
           "folder": null,
           "sort": 700000,
           "ownership": {
@@ -14321,7 +14388,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "EPNhITNb20wSJ75k",
+          "_id": "RDxh10mnZEXBk1BF",
           "folder": null,
           "sort": 800000,
           "ownership": {
@@ -15790,7 +15857,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "vvESSyX70yDv1Pi8",
+          "_id": "lIkLkkywAu0NYv3G",
           "folder": null,
           "sort": 700000,
           "ownership": {
@@ -16949,7 +17016,7 @@
           "img": "systems/tormenta20/icons/poderes/combate.webp",
           "system": {
             "description": {
-              "value": "<p>Uma vez por rodada, quando é atingida por um ataque, Kasumi faz uma rolagem de dano à corpo a corpo e subtrai o resultado dessa rolagem do dano causado pelo ataque. Se reduzir o dano do ataque a 0, ela pode imediatamente fazer um ataque desarmado contra o atacante.</p>",
+              "value": "<p>Uma vez por rodada, quando é atingida por um ataque, Kasumi faz uma rolagem de dano</p>",
               "unidentified": ""
             },
             "source": "",
@@ -17001,7 +17068,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "8dUWptJ0fxptmQje",
+          "_id": "OWssTdMB5COFM8QX",
           "folder": null,
           "sort": 400000,
           "ownership": {
@@ -17066,7 +17133,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "OWssTdMB5COFM8QX",
+          "_id": "fuISeOvueJB8inO7",
           "folder": null,
           "sort": 500000,
           "ownership": {
@@ -17131,7 +17198,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "fuISeOvueJB8inO7",
+          "_id": "aBTtISUdDlZZfrxb",
           "folder": null,
           "sort": 600000,
           "ownership": {
@@ -17196,7 +17263,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "aBTtISUdDlZZfrxb",
+          "_id": "VzUHrLXJlUoZeqMw",
           "folder": null,
           "sort": 700000,
           "ownership": {

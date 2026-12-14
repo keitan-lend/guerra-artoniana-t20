@@ -2900,7 +2900,7 @@
           "tipo": "hum",
           "divindade": "",
           "equipamento": "",
-          "resistencias": "sensibilidade a luz criaturas",
+          "resistencias": "sensibilidade a luz",
           "tesouro": "Padrão.",
           "role": "solo",
           "origem": "",
@@ -6363,7 +6363,7 @@
           "img": "systems/tormenta20/icons/poderes/combate.webp",
           "system": {
             "description": {
-              "value": "<p>Uma vez por rodada, quando é atingido por um ataque corpo a corpo, Espinha pode fazer um ataque com seu florete contra o agressor. Se atingir o inimigo, além de causar dano, o dano sofrido por Espinha é reduzido em um valor igual ao resultado do teste de ataque dele. Interlúdio 139</p>",
+              "value": "<p>Uma vez por rodada, quando é atingido por um ataque corpo a corpo, Espinha pode fazer um ataque com seu florete contra o agressor. Se atingir o inimigo, além de causar dano, o dano sofrido por Espinha é reduzido em um valor igual ao resultado do teste de ataque dele. Interlúdio</p>",
               "unidentified": ""
             },
             "source": "",
@@ -6990,7 +6990,7 @@
           "divindade": "",
           "equipamento": "",
           "resistencias": "sensibilidade a luz",
-          "tesouro": "Padrão. o artefato de cross",
+          "tesouro": "Padrão.",
           "role": "solo",
           "origem": "",
           "ataquescac": "Cajado +29 (2d8+10) e mordida +25 (2d6+5). Afinidade com Tubarões Typhonn pode se comunicar telepaticamente com tubarões em alcance médio.",
@@ -10515,12 +10515,12 @@
           "divindade": "",
           "equipamento": "",
           "resistencias": "imunidade a fascinado e ofuscado; resistência a condições de sentidos +2",
-          "tesouro": "Metade mais sombreiro.",
+          "tesouro": "Metade",
           "role": "solo",
           "origem": "",
           "ataquescac": "Duas adagas +14 (1d4+4, 19).",
           "movimento": "",
-          "ataquesad": "Traque +14 (2d6+4, 19/x3). Ataque Furtivo +1d6. Sombreiro Quando o goblin de sombreiro ataca pela primeira vez em um combate, sua vítima é considerada desprevenida contra esse ataque. Valentão O goblin recebe +2 em testes de ataque e rolagens de dano contra oponentes caídos, desprevenidos, enre dados, flanqueados ou indefesos."
+          "ataquesad": "Traque +14 (2d6+4, 19/x3). Ataque Furtivo +1d6."
         },
         "tracos": {
           "tamanho": "peq",
@@ -11464,6 +11464,136 @@
             "exportSource": null
           },
           "_id": "yTsRfVYS0gPju3jL"
+        },
+        {
+          "name": "Sombreiro",
+          "type": "poder",
+          "img": "systems/tormenta20/icons/poderes/combate.webp",
+          "system": {
+            "description": {
+              "value": "<p>Quando o goblin de sombreiro ataca pela primeira vez em um combate, sua vítima é considerada desprevenida contra esse ataque.</p>",
+              "unidentified": ""
+            },
+            "source": "",
+            "ativacao": {
+              "execucao": "",
+              "custo": 0,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "efeito": "",
+            "alcance": "none",
+            "area": "",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
+              "bonus": 0,
+              "txt": ""
+            },
+            "rolls": [],
+            "tipo": "ability",
+            "subtipo": "",
+            "origin": "",
+            "tags": [],
+            "chatFlavor": "",
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": []
+          },
+          "effects": [],
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          },
+          "_id": "ibukgUGJBVBFdLWq",
+          "folder": null,
+          "sort": 400000,
+          "ownership": {
+            "default": 0
+          }
+        },
+        {
+          "name": "Valentão",
+          "type": "poder",
+          "img": "systems/tormenta20/icons/poderes/combate.webp",
+          "system": {
+            "description": {
+              "value": "<p>O goblin recebe +2 em testes de ataque e rolagens de dano contra oponentes caídos, desprevenidos, enre dados, flanqueados ou indefesos.</p>",
+              "unidentified": ""
+            },
+            "source": "",
+            "ativacao": {
+              "execucao": "",
+              "custo": 0,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "efeito": "",
+            "alcance": "none",
+            "area": "",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
+              "bonus": 0,
+              "txt": ""
+            },
+            "rolls": [],
+            "tipo": "ability",
+            "subtipo": "",
+            "origin": "",
+            "tags": [],
+            "chatFlavor": "",
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": []
+          },
+          "effects": [],
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          },
+          "_id": "fz9ASXdUgVnGGFpJ",
+          "folder": null,
+          "sort": 500000,
+          "ownership": {
+            "default": 0
+          }
         }
       ],
       "effects": [],
@@ -12661,7 +12791,7 @@
           "img": "systems/tormenta20/icons/poderes/combate.webp",
           "system": {
             "description": {
-              "value": "<p>O poncho esvoaçante do líder faz mais do que protegê-lo do clima. Uma vez por cena, o líder pode usá-lo para evitar um ataque recém-sofrido. Sombreiro Quando o líder ataca pela primeira vez em um combate, sua vítima é considerada desprevenida contra este ataque. Valentão O líder recebe +2 em testes de ataque e rolagens de dano contra oponentes caídos, desprevenidos, enredados, flanqueados ou indefesos.</p>",
+              "value": "<p>O poncho esvoaçante do líder faz mais do que protegê-lo do clima. Uma vez por cena, o líder pode usá-lo para evitar um ataque recém-sofrido.</p>",
               "unidentified": ""
             },
             "source": "",
@@ -12713,9 +12843,139 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "JAoB4fGqN9PqAtBA",
+          "_id": "ZYUmhDvNbYPJkq7S",
           "folder": null,
           "sort": 400000,
+          "ownership": {
+            "default": 0
+          }
+        },
+        {
+          "name": "Sombreiro",
+          "type": "poder",
+          "img": "systems/tormenta20/icons/poderes/combate.webp",
+          "system": {
+            "description": {
+              "value": "<p>Quando o líder ataca pela primeira vez em um combate, sua vítima é considerada desprevenida contra este ataque.</p>",
+              "unidentified": ""
+            },
+            "source": "",
+            "ativacao": {
+              "execucao": "",
+              "custo": 0,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "efeito": "",
+            "alcance": "none",
+            "area": "",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
+              "bonus": 0,
+              "txt": ""
+            },
+            "rolls": [],
+            "tipo": "ability",
+            "subtipo": "",
+            "origin": "",
+            "tags": [],
+            "chatFlavor": "",
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": []
+          },
+          "effects": [],
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          },
+          "_id": "6oCo5S4glxdINGaU",
+          "folder": null,
+          "sort": 500000,
+          "ownership": {
+            "default": 0
+          }
+        },
+        {
+          "name": "Valentão",
+          "type": "poder",
+          "img": "systems/tormenta20/icons/poderes/combate.webp",
+          "system": {
+            "description": {
+              "value": "<p>O líder recebe +2 em testes de ataque e rolagens de dano contra oponentes caídos, desprevenidos, enredados, flanqueados ou indefesos.</p>",
+              "unidentified": ""
+            },
+            "source": "",
+            "ativacao": {
+              "execucao": "",
+              "custo": 0,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "efeito": "",
+            "alcance": "none",
+            "area": "",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
+              "bonus": 0,
+              "txt": ""
+            },
+            "rolls": [],
+            "tipo": "ability",
+            "subtipo": "",
+            "origin": "",
+            "tags": [],
+            "chatFlavor": "",
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": []
+          },
+          "effects": [],
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          },
+          "_id": "QEckXdU2gkf2tlb1",
+          "folder": null,
+          "sort": 600000,
           "ownership": {
             "default": 0
           }
@@ -13905,7 +14165,7 @@
           "_id": "Br6DAucpT0Gys3vf"
         },
         {
-          "_id": "HTwwdQKUJtk88xXi",
+          "_id": "DKeXEJb06szrv51L",
           "name": "Disparo Preciso",
           "type": "poder",
           "img": "systems/tormenta20/icons/poderes/combate.webp",
@@ -13970,7 +14230,7 @@
           }
         },
         {
-          "_id": "ZYUmhDvNbYPJkq7S",
+          "_id": "EPNhITNb20wSJ75k",
           "name": "Saque Rápido",
           "type": "poder",
           "img": "systems/tormenta20/icons/poderes/combate.webp",
@@ -14342,7 +14602,7 @@
           "divindade": "",
           "equipamento": "",
           "resistencias": "imunidade a medo",
-          "tesouro": "Metade. Ingram Brassbones",
+          "tesouro": "Metade.",
           "role": "solo",
           "origem": "",
           "ataquescac": "Adaga +16 (1d4+7, 19).",
@@ -15289,7 +15549,7 @@
           "_id": "mfQ1aaKbXi48w9Us"
         },
         {
-          "_id": "NlbkBbybZp646HO9",
+          "_id": "vvESSyX70yDv1Pi8",
           "name": "Disparo Preciso",
           "type": "poder",
           "img": "systems/tormenta20/icons/poderes/combate.webp",
@@ -15354,7 +15614,7 @@
           }
         },
         {
-          "_id": "QEckXdU2gkf2tlb1",
+          "_id": "11xekLiwO1o46Umm",
           "name": "Saque Rápido",
           "type": "poder",
           "img": "systems/tormenta20/icons/poderes/combate.webp",
@@ -15544,7 +15804,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "VTVupToWkHGklohs",
+          "_id": "8dUWptJ0fxptmQje",
           "folder": null,
           "sort": 600000,
           "ownership": {
@@ -15793,7 +16053,7 @@
           "divindade": "",
           "equipamento": "",
           "resistencias": "evasão; redução de dano 5",
-          "tesouro": "Padrão. *A ficha de Ingram Brassbones, no auge de suas forças, está no Guia de NPCs.",
+          "tesouro": "Padrão. *A ficha de Ingram",
           "role": "solo",
           "origem": "",
           "ataquescac": "Adaga x2 +35 (1d4+8, 18).",
@@ -17109,7 +17369,7 @@
           "_id": "CihKynPXoIvG36qD"
         },
         {
-          "_id": "rVXsbLjV9VUAvfXR",
+          "_id": "6taMfe0J50EgndUv",
           "name": "Disparo Preciso",
           "type": "poder",
           "img": "systems/tormenta20/icons/poderes/combate.webp",
@@ -17231,7 +17491,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "RDxh10mnZEXBk1BF",
+          "_id": "fuISeOvueJB8inO7",
           "folder": null,
           "sort": 900000,
           "ownership": {
@@ -17296,7 +17556,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "11xekLiwO1o46Umm",
+          "_id": "aBTtISUdDlZZfrxb",
           "folder": null,
           "sort": 1000000,
           "ownership": {
@@ -17304,7 +17564,7 @@
           }
         },
         {
-          "_id": "8dUWptJ0fxptmQje",
+          "_id": "VzUHrLXJlUoZeqMw",
           "name": "Saque Rápido",
           "type": "poder",
           "img": "systems/tormenta20/icons/poderes/combate.webp",
@@ -17678,7 +17938,7 @@
           "divindade": "",
           "equipamento": "",
           "resistencias": "",
-          "tesouro": "1d4 doses de veneno de aranha gigante (CD 17 para extrair, T$ 45 cada dose).",
+          "tesouro": "1d4 doses de veneno de aranha gigante (CD 17",
           "role": "solo",
           "origem": "",
           "ataquescac": "Mordida +12 (2d6+8 mais veneno).",
@@ -18504,7 +18764,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "6taMfe0J50EgndUv",
+          "_id": "6iXuc3FAUsYLq4BS",
           "folder": null,
           "sort": 200000,
           "ownership": {
@@ -18716,7 +18976,9 @@
             "condi": 0
           },
           "sentidos": {
-            "value": [],
+            "value": [
+              "escuro"
+            ],
             "custom": ""
           },
           "conjuracao": "int",
@@ -18754,7 +19016,7 @@
           "tesouro": "Nenhum.",
           "role": "solo",
           "origem": "",
-          "ataquescac": "[Bando] Espada longa +28 (4d8+30, 19, mais 4d8 trevas). Bando A falange é formada por um grupo de esqueletos. Se um ataque da falange exceder a Defesa do inimigo por 10 ou mais, ele causa o dobro do dano. Se um ataque da falange errar, ele ainda assim causa metade do dano. A falange é imune a manobras de combate e efeitos que afetam apenas uma criatura e não causam dano, mas sofre 50% a mais de dano de efeitos de área, como Bola de Fogo. Um personagem com o poder Trespassar que acerte a falange pode usá-lo para fazer um ataque adicional contra ela (mas apenas uma vez por turno).",
+          "ataquescac": "[Bando] Espada longa +28 (4d8+30, 19, mais 4d8 trevas).",
           "movimento": "Deslocamento 6m",
           "ataquesad": ""
         },
@@ -19457,6 +19719,71 @@
             "exportSource": null
           },
           "_id": "WYNWx4vNnO8Fd7SH"
+        },
+        {
+          "name": "Bando",
+          "type": "poder",
+          "img": "systems/tormenta20/icons/poderes/combate.webp",
+          "system": {
+            "description": {
+              "value": "<p>A falange é formada por um grupo de esqueletos. Se um ataque da falange exceder a Defesa do inimigo por 10 ou mais, ele causa o dobro do dano. Se um ataque da falange errar, ele ainda assim causa metade do dano. A falange é imune a manobras de combate e efeitos que afetam apenas uma criatura e não causam dano, mas sofre 50% a mais de dano de efeitos de área, como Bola de Fogo. Um personagem com o poder Trespassar que acerte a falange pode usá-lo para fazer um ataque adicional contra ela (mas apenas uma vez por turno).</p>",
+              "unidentified": ""
+            },
+            "source": "",
+            "ativacao": {
+              "execucao": "",
+              "custo": 0,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "efeito": "",
+            "alcance": "none",
+            "area": "",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
+              "bonus": 0,
+              "txt": ""
+            },
+            "rolls": [],
+            "tipo": "ability",
+            "subtipo": "",
+            "origin": "",
+            "tags": [],
+            "chatFlavor": "",
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": []
+          },
+          "effects": [],
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          },
+          "_id": "dgJiEzSpSrNeIb13",
+          "folder": null,
+          "sort": 200000,
+          "ownership": {
+            "default": 0
+          }
         }
       ],
       "effects": [],
@@ -20465,7 +20792,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "7eAzAa9SK2TTw4oW",
+          "_id": "HWLqPxUXuJ8aUgR7",
           "folder": null,
           "sort": 200000,
           "ownership": {

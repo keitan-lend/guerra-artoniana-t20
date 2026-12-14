@@ -12,7 +12,13 @@
  "creatures": [
   [
    "Bossk/Vassk",
-   null
+   null,
+   {
+    "drop_between": [
+     "^“Ah, a alegria",
+     "^Duas Mentes"
+    ]
+   }
   ],
   [
    "Jadão",

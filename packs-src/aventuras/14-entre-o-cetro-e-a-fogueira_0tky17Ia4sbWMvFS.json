@@ -5693,7 +5693,7 @@
           "tesouro": "Dobro.",
           "role": "solo",
           "origem": "",
-          "ataquescac": "Florete x2 +33 (4d6+35, 17, mais veneno). Entre o Cetro e a Fogueira 243",
+          "ataquescac": "Florete x2 +33 (4d6+35, 17, mais veneno). Entre o Cetro e a Fogueira",
           "movimento": "",
           "ataquesad": "Duas pistolas +37 (4d8+25, 15/x3)."
         },
@@ -7424,7 +7424,7 @@
           "tesouro": "Padrão.",
           "role": "solo",
           "origem": "",
-          "ataquescac": "Duas garras +36 (4d6+26). Ataque Furtivo +5d6. Imobilidade Uma gárgula pode permanecer completamente imóvel. Se ela estiver assim, um personagem deve passar num teste de Percepção (CD 35) para perceber que ela é uma criatura e não uma estátua.",
+          "ataquescac": "Duas garras +36 (4d6+26). Ataque Furtivo +5d6.",
           "movimento": "",
           "ataquesad": ""
         },
@@ -8131,6 +8131,71 @@
           "_id": "IkkI2sv0GfFGjSkS"
         },
         {
+          "name": "Imobilidade",
+          "type": "poder",
+          "img": "systems/tormenta20/icons/poderes/combate.webp",
+          "system": {
+            "description": {
+              "value": "<p>Uma gárgula pode permanecer completamente imóvel. Se ela estiver assim, um personagem deve passar num teste de Percepção (CD 35) para perceber que ela é uma criatura e não uma estátua.</p>",
+              "unidentified": ""
+            },
+            "source": "",
+            "ativacao": {
+              "execucao": "",
+              "custo": 0,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "efeito": "",
+            "alcance": "none",
+            "area": "",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
+              "bonus": 0,
+              "txt": ""
+            },
+            "rolls": [],
+            "tipo": "ability",
+            "subtipo": "",
+            "origin": "",
+            "tags": [],
+            "chatFlavor": "",
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": []
+          },
+          "effects": [],
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          },
+          "_id": "5BCOlDjbour6LU0J",
+          "folder": null,
+          "sort": 200000,
+          "ownership": {
+            "default": 0
+          }
+        },
+        {
           "name": "Mil Olhos",
           "type": "poder",
           "img": "systems/tormenta20/icons/poderes/combate.webp",
@@ -8188,9 +8253,9 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "5BCOlDjbour6LU0J",
+          "_id": "z2ElK2bWH6JkFpcf",
           "folder": null,
-          "sort": 200000,
+          "sort": 300000,
           "ownership": {
             "default": 0
           }
@@ -8253,9 +8318,9 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "z2ElK2bWH6JkFpcf",
+          "_id": "4OaEwzg9qZ9dWAtV",
           "folder": null,
-          "sort": 300000,
+          "sort": 400000,
           "ownership": {
             "default": 0
           }
@@ -8505,7 +8570,7 @@
           "origem": "",
           "ataquescac": "",
           "movimento": "",
-          "ataquesad": "Arco longo x2 +27 (2d8+18, x3, mais veneno). Inescrupulosa A arqueira da Mantícora recebe +2 em testes de ataque e +2d6 em rolagens de dano contra criaturas flanqueadas, sob efeito de alguma condição ou que sigam algum código de conduta. Veneno Peçonha concentrada (perde 2d12 pontos de vida du rante 3 rodadas, Fort CD 26 reduz a duração para 1 rodada)."
+          "ataquesad": "Arco longo x2 +27 (2d8+18, x3, mais veneno)."
         },
         "tracos": {
           "tamanho": "med",
@@ -9373,6 +9438,71 @@
             "exportSource": null
           },
           "_id": "ldScQyUQ21Fm0C3W"
+        },
+        {
+          "name": "Inescrupulosa",
+          "type": "poder",
+          "img": "systems/tormenta20/icons/poderes/combate.webp",
+          "system": {
+            "description": {
+              "value": "<p>A arqueira da Mantícora recebe +2 em testes de ataque e +2d6 em rolagens de dano contra criaturas flanqueadas, sob efeito de alguma condição ou que sigam algum código de conduta. Veneno Peçonha concentrada (perde 2d12 pontos de vida du rante 3 rodadas, Fort CD 26 reduz a duração para 1 rodada).</p>",
+              "unidentified": ""
+            },
+            "source": "",
+            "ativacao": {
+              "execucao": "",
+              "custo": 0,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "efeito": "",
+            "alcance": "none",
+            "area": "",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
+              "bonus": 0,
+              "txt": ""
+            },
+            "rolls": [],
+            "tipo": "ability",
+            "subtipo": "",
+            "origin": "",
+            "tags": [],
+            "chatFlavor": "",
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": []
+          },
+          "effects": [],
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          },
+          "_id": "DswyQoXM8cStWWwP",
+          "folder": null,
+          "sort": 400000,
+          "ownership": {
+            "default": 0
+          }
         }
       ],
       "effects": [],
@@ -9617,7 +9747,7 @@
           "tesouro": "Padrão.",
           "role": "solo",
           "origem": "",
-          "ataquescac": "Espada longa x2 +27 (2d8+22, 19). Inescrupuloso O mercenário da Mantícora recebe +2 em testes de ataque e +2d6 em rolagens de dano contra criaturas flanqueadas, sob efeito de alguma condição ou que sigam algum código de conduta.",
+          "ataquescac": "Espada longa x2 +27 (2d8+22, 19).",
           "movimento": "",
           "ataquesad": ""
         },
@@ -10466,6 +10596,71 @@
             "exportSource": null
           },
           "_id": "2RYm3TyTMkVCfOWM"
+        },
+        {
+          "name": "Inescrupuloso",
+          "type": "poder",
+          "img": "systems/tormenta20/icons/poderes/combate.webp",
+          "system": {
+            "description": {
+              "value": "<p>O mercenário da Mantícora recebe +2 em testes de ataque e +2d6 em rolagens de dano contra criaturas flanqueadas, sob efeito de alguma condição ou que sigam algum código de conduta.</p>",
+              "unidentified": ""
+            },
+            "source": "",
+            "ativacao": {
+              "execucao": "",
+              "custo": 0,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "efeito": "",
+            "alcance": "none",
+            "area": "",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
+              "bonus": 0,
+              "txt": ""
+            },
+            "rolls": [],
+            "tipo": "ability",
+            "subtipo": "",
+            "origin": "",
+            "tags": [],
+            "chatFlavor": "",
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": []
+          },
+          "effects": [],
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          },
+          "_id": "NUx9Yk6N7L270ejg",
+          "folder": null,
+          "sort": 400000,
+          "ownership": {
+            "default": 0
+          }
         }
       ],
       "effects": [],
@@ -11578,7 +11773,7 @@
           "img": "systems/tormenta20/icons/poderes/ameacas/bote.webp",
           "system": {
             "description": {
-              "value": "<p>A mantícora de estimação faz uma investida e ataca com sua mordida e suas duas garras. Os três ataques recebem o bônus de +2 da investida, mas devem ser feitos contra o mesmo alvo. Crueldade Se acertar seus dois ataques de garra no mesmo turno, a mantícora pode fazer outros dois ataques com garras, com uma penalidade de -5 em cada ataque adicional.</p>",
+              "value": "<p>A mantícora de estimação faz uma investida e ataca com sua mordida e suas duas garras. Os três ataques recebem o bônus de +2 da investida, mas devem ser feitos contra o mesmo alvo.</p>",
               "unidentified": ""
             },
             "source": "",
@@ -11700,9 +11895,74 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "DswyQoXM8cStWWwP",
+          "_id": "3TuQzYdyvNgKSNV8",
           "folder": null,
           "sort": 300000,
+          "ownership": {
+            "default": 0
+          }
+        },
+        {
+          "name": "Crueldade",
+          "type": "poder",
+          "img": "systems/tormenta20/icons/poderes/combate.webp",
+          "system": {
+            "description": {
+              "value": "<p>Se acertar seus dois ataques de garra no mesmo turno, a mantícora pode fazer outros dois ataques com garras, com uma penalidade de -5 em cada ataque adicional.</p>",
+              "unidentified": ""
+            },
+            "source": "",
+            "ativacao": {
+              "execucao": "",
+              "custo": 0,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "efeito": "",
+            "alcance": "none",
+            "area": "",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
+              "bonus": 0,
+              "txt": ""
+            },
+            "rolls": [],
+            "tipo": "ability",
+            "subtipo": "",
+            "origin": "",
+            "tags": [],
+            "chatFlavor": "",
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": []
+          },
+          "effects": [],
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          },
+          "_id": "EpeP8gJrYaOCtnjl",
+          "folder": null,
+          "sort": 400000,
           "ownership": {
             "default": 0
           }
@@ -11780,9 +12040,9 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "188f3dLF1X3O0LvY",
+          "_id": "BvyxujARk5jEg0bh",
           "folder": null,
-          "sort": 400000,
+          "sort": 500000,
           "ownership": {
             "default": 0
           }
@@ -12030,7 +12290,7 @@
           "tesouro": "Padrão.",
           "role": "solo",
           "origem": "",
-          "ataquescac": "Espada longa +30 (3d6+22, 19). Inescrupuloso O agente do Graath veterano recebe +2 em testes de ataque e +4d6 em rolagens de dano contra criaturas flanqueadas, sob efeito de alguma condição ou que sigam algum código de conduta (como Código de Honra ou Código do Herói).",
+          "ataquescac": "Espada longa +30 (3d6+22, 19).",
           "movimento": "",
           "ataquesad": ""
         },
@@ -12725,7 +12985,72 @@
           "_id": "podsVaiXZKwYKwSO"
         },
         {
-          "_id": "qsJRoEcGlM8t4cTb",
+          "name": "Inescrupuloso",
+          "type": "poder",
+          "img": "systems/tormenta20/icons/poderes/combate.webp",
+          "system": {
+            "description": {
+              "value": "<p>O agente do Graath veterano recebe +2 em testes de ataque e +4d6 em rolagens de dano contra criaturas flanqueadas, sob efeito de alguma condição ou que sigam algum código de conduta (como Código de Honra ou Código do Herói).</p>",
+              "unidentified": ""
+            },
+            "source": "",
+            "ativacao": {
+              "execucao": "",
+              "custo": 0,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "efeito": "",
+            "alcance": "none",
+            "area": "",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
+              "bonus": 0,
+              "txt": ""
+            },
+            "rolls": [],
+            "tipo": "ability",
+            "subtipo": "",
+            "origin": "",
+            "tags": [],
+            "chatFlavor": "",
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": []
+          },
+          "effects": [],
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          },
+          "_id": "NbHSNIAJbKw5Y1af",
+          "folder": null,
+          "sort": 200000,
+          "ownership": {
+            "default": 0
+          }
+        },
+        {
+          "_id": "MXEQ7QungmpOE2jt",
           "name": "Adaga Mental",
           "type": "magia",
           "img": "systems/tormenta20/icons/magias/adaga-mental.webp",
@@ -12974,7 +13299,7 @@
             }
           ],
           "folder": null,
-          "sort": 200000,
+          "sort": 300000,
           "flags": {},
           "system": {
             "description": {
@@ -13064,7 +13389,7 @@
           }
         },
         {
-          "_id": "vGr365YFFlVMj71T",
+          "_id": "r8qcyRoakocT8ZMv",
           "name": "Relâmpago",
           "type": "magia",
           "img": "systems/tormenta20/icons/magias/relampago.webp",
@@ -13208,7 +13533,7 @@
             }
           ],
           "folder": null,
-          "sort": 300000,
+          "sort": 400000,
           "flags": {},
           "system": {
             "description": {
@@ -13306,9 +13631,9 @@
             "rolls": []
           },
           "effects": [],
-          "_id": "NbHSNIAJbKw5Y1af",
+          "_id": "JAoB4fGqN9PqAtBA",
           "folder": null,
-          "sort": 400000,
+          "sort": 500000,
           "ownership": {
             "default": 0
           },
@@ -14554,7 +14879,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "MXEQ7QungmpOE2jt",
+          "_id": "oKs6SZRcphu5nQlA",
           "folder": null,
           "sort": 400000,
           "ownership": {
@@ -14619,7 +14944,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "BS3CjM0tm96lGV84",
+          "_id": "ZYUmhDvNbYPJkq7S",
           "folder": null,
           "sort": 500000,
           "ownership": {

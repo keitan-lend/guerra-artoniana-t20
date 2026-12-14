@@ -1050,7 +1050,7 @@
           "img": "systems/tormenta20/icons/poderes/ameacas/varrer.webp",
           "system": {
             "description": {
-              "value": "<p>Uma vez por rodada, quando o ARQUEMIS-A faz um ataque corpo a corpo e reduz os pontos de vida do alvo para 0 ou menos, pode realizar um ataque adicional contra outra criatura dentro do seu alcance. criaturas</p>",
+              "value": "<p>Uma vez por rodada, quando o ARQUEMIS-A faz um ataque corpo a corpo e reduz os pontos de vida do alvo para 0 ou menos, pode realizar um ataque adicional contra outra criatura dentro do seu alcance.</p>",
               "unidentified": ""
             },
             "source": "",
@@ -1352,7 +1352,7 @@
           "tesouro": "Padrão.",
           "role": "solo",
           "origem": "",
-          "ataquescac": "Adaga +31 (1d4+2, 19). Conjurador Magibélico Khand Bierhoff III pode lançar magias vestindo armaduras pesadas sem precisar de testes de Misticismo. Além disso, sempre que faz um teste de Misticismo, ele rola dois dados e usa o melhor resultado.",
+          "ataquescac": "Adaga +31 (1d4+2, 19).",
           "movimento": "",
           "ataquesad": ""
         },
@@ -2207,7 +2207,72 @@
           "_id": "x94wehQRZj6kChcX"
         },
         {
+          "name": "Conjurador Magibélico",
+          "type": "poder",
+          "img": "systems/tormenta20/icons/poderes/combate.webp",
+          "system": {
+            "description": {
+              "value": "<p>Khand Bierhoff III pode lançar magias vestindo armaduras pesadas sem precisar de testes de Misticismo. Além disso, sempre que faz um teste de Misticismo, ele rola dois dados e usa o melhor resultado.</p>",
+              "unidentified": ""
+            },
+            "source": "",
+            "ativacao": {
+              "execucao": "",
+              "custo": 0,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "efeito": "",
+            "alcance": "none",
+            "area": "",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
+              "bonus": 0,
+              "txt": ""
+            },
+            "rolls": [],
+            "tipo": "ability",
+            "subtipo": "",
+            "origin": "",
+            "tags": [],
+            "chatFlavor": "",
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": []
+          },
+          "effects": [],
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          },
           "_id": "IDCBbQ7TFYvN7sWK",
+          "folder": null,
+          "sort": 400000,
+          "ownership": {
+            "default": 0
+          }
+        },
+        {
+          "_id": "RPGExaRf1OLDRoQv",
           "name": "Magia Acelerada",
           "type": "poder",
           "img": "systems/tormenta20/icons/poderes/magia.webp",
@@ -2283,7 +2348,7 @@
             }
           ],
           "folder": null,
-          "sort": 400000,
+          "sort": 500000,
           "flags": {},
           "system": {
             "description": {
@@ -2353,9 +2418,9 @@
             "rolls": []
           },
           "effects": [],
-          "_id": "RPGExaRf1OLDRoQv",
+          "_id": "0zZyMdKtDhag4xLF",
           "folder": null,
-          "sort": 500000,
+          "sort": 600000,
           "ownership": {
             "default": 0
           },
@@ -2373,7 +2438,7 @@
           }
         },
         {
-          "_id": "xMUX9Xs0gOcelUtP",
+          "_id": "sE7frWEDU1BPlLi9",
           "name": "Campo de Força",
           "type": "magia",
           "img": "systems/tormenta20/icons/magias/campo-de-forca.webp",
@@ -2804,7 +2869,7 @@
             }
           ],
           "folder": null,
-          "sort": 600000,
+          "sort": 700000,
           "flags": {},
           "system": {
             "description": {
@@ -2891,7 +2956,7 @@
           }
         },
         {
-          "_id": "ZAFkVY2EwTjaS2oE",
+          "_id": "yBMdZ00w4orqZap1",
           "name": "Desintegrar",
           "type": "magia",
           "img": "systems/tormenta20/icons/magias/desintegrar.webp",
@@ -2963,7 +3028,7 @@
             }
           ],
           "folder": null,
-          "sort": 700000,
+          "sort": 800000,
           "flags": {},
           "system": {
             "description": {
@@ -3064,7 +3129,7 @@
           }
         },
         {
-          "_id": "yBMdZ00w4orqZap1",
+          "_id": "HhzWL99LJkkUKpd4",
           "name": "Muralha Elemental",
           "type": "magia",
           "img": "systems/tormenta20/icons/magias/muralha-elemental.webp",
@@ -3250,7 +3315,7 @@
             }
           ],
           "folder": null,
-          "sort": 800000,
+          "sort": 900000,
           "flags": {},
           "system": {
             "description": {
@@ -3322,7 +3387,7 @@
           }
         },
         {
-          "_id": "GMr6RMwFHl7Pz8WJ",
+          "_id": "jOtrN29Th283a09P",
           "name": "Relâmpago",
           "type": "magia",
           "img": "systems/tormenta20/icons/magias/relampago.webp",
@@ -3466,11 +3531,11 @@
             }
           ],
           "folder": null,
-          "sort": 900000,
+          "sort": 1000000,
           "flags": {},
           "system": {
             "description": {
-              "value": "<p>Khand lança um relâmpago em cada criatura escolhida em alcance médio, causando 10d8 pontos de dano de eletricidade (Ref reduz à metade). A Batalha de Zakharin 221 Açoite Flamejante Arcana 1 (convocação) Execução: padrão; Alcance: pessoal; Efeito: açoite de chamas criado em sua mão (veja texto); Duração: sustentada; Resistência: Reflexos reduz parcial. Um açoite de fogo surge em uma de suas mãos com a qual possa empunhar uma arma (essa mão fica ocupada pela duração da magia). Você pode usar uma ação padrão para causar 2d6 pontos de dano de fogo com o açoite em uma criatura em alcance curto e deixá-la em chamas e enredada enquanto estiver em chamas dessa forma. Passar na resistência reduz o dano à metade e evita as chamas. +2 PM: muda a execução para movimento. +2 PM: muda o dano para 4d6. Requer 2° círculo. +5 PM: muda o dano para 6d6. Requer 3° círculo.</p>",
+              "value": "<p>Khand lança um relâmpago em cada criatura escolhida em alcance médio, causando 10d8 pontos de dano de eletricidade (Ref reduz à metade). A Batalha de Zakharin Açoite Flamejante Arcana 1 (convocação) Execução: padrão; Alcance: pessoal; Efeito: açoite de chamas criado em sua mão (veja texto); Duração: sustentada; Resistência: Reflexos reduz parcial. Um açoite de fogo surge em uma de suas mãos com a qual possa empunhar uma arma (essa mão fica ocupada pela duração da magia). Você pode usar uma ação padrão para causar 2d6 pontos de dano de fogo com o açoite em uma criatura em alcance curto e deixá-la em chamas e enredada enquanto estiver em chamas dessa forma. Passar na resistência reduz o dano à metade e evita as chamas. +2 PM: muda a execução para movimento. +2 PM: muda o dano para 4d6. Requer 2° círculo. +5 PM: muda o dano para 6d6. Requer 3° círculo.</p>",
               "unidentified": ""
             },
             "source": "Tormenta20 — Edição Jogo do Ano, p. 203",
@@ -3553,7 +3618,7 @@
           }
         },
         {
-          "_id": "utLUlXZkI6d8A9Sw",
+          "_id": "euaJyTwdSiY0zvAY",
           "name": "Sopro das Uivantes",
           "type": "magia",
           "img": "systems/tormenta20/icons/magias/sopro-das-uivantes.webp",
@@ -3682,7 +3747,7 @@
             }
           ],
           "folder": null,
-          "sort": 1000000,
+          "sort": 1100000,
           "flags": {},
           "system": {
             "description": {
@@ -3769,7 +3834,7 @@
           }
         },
         {
-          "_id": "MK2p8OYSJ7hXq4w2",
+          "_id": "8BgfFrYUAO4ycS6g",
           "name": "Velocidade",
           "type": "magia",
           "img": "systems/tormenta20/icons/magias/velocidade.webp",
@@ -4033,7 +4098,7 @@
             }
           ],
           "folder": null,
-          "sort": 1100000,
+          "sort": 1200000,
           "flags": {},
           "system": {
             "description": {
@@ -5553,7 +5618,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "PPablbhcvZU5lzWQ",
+          "_id": "afNmz184ZTRMOGjE",
           "folder": null,
           "sort": 600000,
           "ownership": {
@@ -5618,7 +5683,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "afNmz184ZTRMOGjE",
+          "_id": "8pZU8T1Ogj7EvSQz",
           "folder": null,
           "sort": 700000,
           "ownership": {
@@ -5683,7 +5748,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "8pZU8T1Ogj7EvSQz",
+          "_id": "c9uKa4Cec0DGMVHy",
           "folder": null,
           "sort": 800000,
           "ownership": {
@@ -5748,7 +5813,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "c9uKa4Cec0DGMVHy",
+          "_id": "nMJTyBvuOKzulSxr",
           "folder": null,
           "sort": 900000,
           "ownership": {
@@ -7232,7 +7297,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "ET1qvS6lDRVsDPws",
+          "_id": "C9qzScy9D6ztknpW",
           "folder": null,
           "sort": 600000,
           "ownership": {
@@ -8394,7 +8459,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "5BCOlDjbour6LU0J",
+          "_id": "z2ElK2bWH6JkFpcf",
           "folder": null,
           "sort": 400000,
           "ownership": {
@@ -8402,7 +8467,7 @@
           }
         },
         {
-          "_id": "z2ElK2bWH6JkFpcf",
+          "_id": "4OaEwzg9qZ9dWAtV",
           "name": "Explosão de Chamas",
           "type": "magia",
           "img": "systems/tormenta20/icons/magias/explosao-de-chamas.webp",
@@ -8719,7 +8784,7 @@
           }
         },
         {
-          "_id": "wR6sK5UXUYSyUPM3",
+          "_id": "pz6CkcqRDXjPgKrO",
           "name": "Névoa",
           "type": "magia",
           "img": "systems/tormenta20/icons/magias/nevoa.webp",
@@ -9255,7 +9320,7 @@
           }
         },
         {
-          "_id": "kJA0zXIjUyKocR80",
+          "_id": "vGr365YFFlVMj71T",
           "name": "Salto Dimensional",
           "type": "magia",
           "img": "systems/tormenta20/icons/magias/salto-dimensional.webp",
@@ -9664,7 +9729,7 @@
           }
         },
         {
-          "_id": "DDzbPdKX9rWl5hPQ",
+          "_id": "6bhPBqi1NFbMmToR",
           "name": "Sopro das Uivantes",
           "type": "magia",
           "img": "systems/tormenta20/icons/magias/sopro-das-uivantes.webp",
@@ -9880,7 +9945,7 @@
           }
         },
         {
-          "_id": "BS3CjM0tm96lGV84",
+          "_id": "Xukw2rN8kn0OLOB3",
           "name": "Toque Chocante",
           "type": "magia",
           "img": "systems/tormenta20/icons/magias/toque-chocante.webp",
@@ -10399,7 +10464,7 @@
         },
         "detalhes": {
           "biography": {
-            "value": "<p>Magias Devastadoras As magias do arcano que causam dano têm cada um de seus dados de dano aumentados em um passo (já contabilizado) e ignoram até 10 pontos de redução de dano. à Ódio Puro Veja a página 164.</p><p>Magias Como um mago de 9º nível (CD 33).</p>",
+            "value": "<p>Magias Devastadoras As magias do arcano que causam dano têm cada um de seus dados de dano aumentados em um passo (já contabilizado) e ignoram até 10 pontos de redução de dano. Ódio Puro Veja a página 164.</p><p>Magias Como um mago de 9º nível (CD 33).</p>",
             "public": ""
           },
           "raca": "Purista",
@@ -11322,7 +11387,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "ibukgUGJBVBFdLWq",
+          "_id": "fz9ASXdUgVnGGFpJ",
           "folder": null,
           "sort": 400000,
           "ownership": {
@@ -11330,7 +11395,7 @@
           }
         },
         {
-          "_id": "fz9ASXdUgVnGGFpJ",
+          "_id": "HTwwdQKUJtk88xXi",
           "name": "Magia Acelerada",
           "type": "poder",
           "img": "systems/tormenta20/icons/poderes/magia.webp",
@@ -11476,7 +11541,7 @@
             "rolls": []
           },
           "effects": [],
-          "_id": "HTwwdQKUJtk88xXi",
+          "_id": "GgmPX8YlsBuMwqRT",
           "folder": null,
           "sort": 600000,
           "ownership": {
@@ -11496,7 +11561,7 @@
           }
         },
         {
-          "_id": "ZYUmhDvNbYPJkq7S",
+          "_id": "6oCo5S4glxdINGaU",
           "name": "Campo de Força",
           "type": "magia",
           "img": "systems/tormenta20/icons/magias/campo-de-forca.webp",
@@ -12014,7 +12079,7 @@
           }
         },
         {
-          "_id": "DKeXEJb06szrv51L",
+          "_id": "rVXsbLjV9VUAvfXR",
           "name": "Muralha Elemental",
           "type": "magia",
           "img": "systems/tormenta20/icons/magias/muralha-elemental.webp",
@@ -12272,7 +12337,7 @@
           }
         },
         {
-          "_id": "vvESSyX70yDv1Pi8",
+          "_id": "lIkLkkywAu0NYv3G",
           "name": "Relâmpago",
           "type": "magia",
           "img": "systems/tormenta20/icons/magias/relampago.webp",
@@ -12420,7 +12485,7 @@
           "flags": {},
           "system": {
             "description": {
-              "value": "<p>O arcano lança um relâm-pago em cada criatura escolhida em alcance médio, à causando 8d8 pontos de dano de eletricidade (Ref reduz à metade).</p>",
+              "value": "<p>O arcano lança um relâm-pago em cada criatura escolhida em alcance médio, causando 8d8 pontos de dano de eletricidade (Ref reduz à metade).</p>",
               "unidentified": ""
             },
             "source": "Tormenta20 — Edição Jogo do Ano, p. 203",
@@ -12503,7 +12568,7 @@
           }
         },
         {
-          "_id": "8dUWptJ0fxptmQje",
+          "_id": "OWssTdMB5COFM8QX",
           "name": "Sopro das Uivantes",
           "type": "magia",
           "img": "systems/tormenta20/icons/magias/sopro-das-uivantes.webp",
@@ -12719,7 +12784,7 @@
           }
         },
         {
-          "_id": "6taMfe0J50EgndUv",
+          "_id": "S1QF7xvmhYrViUfq",
           "name": "Velocidade",
           "type": "magia",
           "img": "systems/tormenta20/icons/magias/velocidade.webp",
@@ -13299,7 +13364,7 @@
           "origem": "",
           "ataquescac": "[Bando] Espada bastarda +30 (2d12+20, 19).",
           "movimento": "",
-          "ataquesad": "[Bando] Besta pesada +28 (2d12+20, 19). Coesão Enquanto tiver mais da metade de seus PV, o grupo de assalto recebe +5 em testes de resistência. Ódio Puro Veja a página 164."
+          "ataquesad": "[Bando] Besta pesada +28 (2d12+20, 19)."
         },
         "tracos": {
           "tamanho": "gra",
@@ -14397,6 +14462,71 @@
             "exportSource": null
           },
           "_id": "chNUsnGED9MUX4dv"
+        },
+        {
+          "name": "Coesão",
+          "type": "poder",
+          "img": "systems/tormenta20/icons/poderes/combate.webp",
+          "system": {
+            "description": {
+              "value": "<p>Enquanto tiver mais da metade de seus PV, o grupo de assalto recebe +5 em testes de resistência. Ódio Puro Veja a página 164.</p>",
+              "unidentified": ""
+            },
+            "source": "",
+            "ativacao": {
+              "execucao": "",
+              "custo": 0,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "efeito": "",
+            "alcance": "none",
+            "area": "",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
+              "bonus": 0,
+              "txt": ""
+            },
+            "rolls": [],
+            "tipo": "ability",
+            "subtipo": "",
+            "origin": "",
+            "tags": [],
+            "chatFlavor": "",
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": []
+          },
+          "effects": [],
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          },
+          "_id": "6iXuc3FAUsYLq4BS",
+          "folder": null,
+          "sort": 600000,
+          "ownership": {
+            "default": 0
+          }
         }
       ],
       "effects": [],
@@ -15556,7 +15686,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "qcn5mCyntWqzeJKm",
+          "_id": "dgJiEzSpSrNeIb13",
           "folder": null,
           "sort": 300000,
           "ownership": {
@@ -17040,7 +17170,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "iiLooDMJujLgaIv5",
+          "_id": "HWLqPxUXuJ8aUgR7",
           "folder": null,
           "sort": 600000,
           "ownership": {
@@ -17105,7 +17235,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "WeU6f6wH8isgnqTs",
+          "_id": "POkh5LTkhU61WAS4",
           "folder": null,
           "sort": 700000,
           "ownership": {
@@ -18336,7 +18466,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "HWLqPxUXuJ8aUgR7",
+          "_id": "cImKJlo4ibNtYZVc",
           "folder": null,
           "sort": 300000,
           "ownership": {

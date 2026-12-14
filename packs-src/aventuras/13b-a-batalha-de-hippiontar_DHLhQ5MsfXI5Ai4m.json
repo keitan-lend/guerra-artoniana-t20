@@ -2934,7 +2934,7 @@
           "img": "systems/tormenta20/icons/poderes/combate.webp",
           "system": {
             "description": {
-              "value": "<p>Uma vez por cena, o golem de Nor grande recebe 50 PV temporários. Se uma criatura acertar um ataque corpo a corpo contra o golem enquanto ele tem estes PV temporários, fica enredada (Fort CD 24 evita). Aventura 13b 204 riaturas</p>",
+              "value": "<p>Uma vez por cena, o golem de Nor grande recebe 50 PV temporários. Se uma criatura acertar um ataque corpo a corpo contra o golem enquanto ele tem estes PV temporários, fica enredada (Fort CD 24 evita).</p>",
               "unidentified": ""
             },
             "source": "",
@@ -3303,7 +3303,7 @@
           "tesouro": "Padrão.",
           "role": "solo",
           "origem": "",
-          "ataquescac": "Tacape +29 (1d12+18), pancada +27 (1d8+18) e mordida +27 (1d6+18). Mutações Este orc mutante superior possui as seguintes mutações: • Braço Direito Extra (Livre). Se o orc acerta um ataque de pancada, pode usar a manobra agarrar (teste +29). • Braço Esquerdo Extra (Livre). Se o orc acerta o ataque de tacape e o ataque de mordida em uma mesma criatura na mesma rodada, ele rasga a vítima com seu terceiro braço degenerado, causando 1d8+12 pontos de dano de corte. • Braços Longos. O alcance natural do orc é 3m.",
+          "ataquescac": "Tacape +29 (1d12+18), pancada +27 (1d8+18) e mordida +27 (1d6+18).",
           "movimento": "",
           "ataquesad": ""
         },
@@ -4300,6 +4300,71 @@
             "exportSource": null
           },
           "_id": "PNlyDGdJcUNdStkF"
+        },
+        {
+          "name": "Mutações",
+          "type": "poder",
+          "img": "systems/tormenta20/icons/poderes/combate.webp",
+          "system": {
+            "description": {
+              "value": "<p>Este orc mutante superior possui as seguintes mutações: • Braço Direito Extra (Livre). Se o orc acerta um ataque de pancada, pode usar a manobra agarrar (teste +29). • Braço Esquerdo Extra (Livre). Se o orc acerta o ataque de tacape e o ataque de mordida em uma mesma criatura na mesma rodada, ele rasga a vítima com seu terceiro braço degenerado, causando 1d8+12 pontos de dano de corte. • Braços Longos. O alcance natural do orc é 3m.</p>",
+              "unidentified": ""
+            },
+            "source": "",
+            "ativacao": {
+              "execucao": "",
+              "custo": 0,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "efeito": "",
+            "alcance": "none",
+            "area": "",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
+              "bonus": 0,
+              "txt": ""
+            },
+            "rolls": [],
+            "tipo": "ability",
+            "subtipo": "",
+            "origin": "",
+            "tags": [],
+            "chatFlavor": "",
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": []
+          },
+          "effects": [],
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          },
+          "_id": "RPGExaRf1OLDRoQv",
+          "folder": null,
+          "sort": 400000,
+          "ownership": {
+            "default": 0
+          }
         }
       ],
       "effects": [],
@@ -5431,7 +5496,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "xMUX9Xs0gOcelUtP",
+          "_id": "sE7frWEDU1BPlLi9",
           "folder": null,
           "sort": 200000,
           "ownership": {
@@ -5496,7 +5561,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "wspfox5VjVNHvWyF",
+          "_id": "lAxMIq6hXg0ziVvV",
           "folder": null,
           "sort": 300000,
           "ownership": {
@@ -5636,7 +5701,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "lAxMIq6hXg0ziVvV",
+          "_id": "ZAFkVY2EwTjaS2oE",
           "folder": null,
           "sort": 400000,
           "ownership": {
@@ -5701,7 +5766,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "ZAFkVY2EwTjaS2oE",
+          "_id": "yBMdZ00w4orqZap1",
           "folder": null,
           "sort": 500000,
           "ownership": {
@@ -6717,7 +6782,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "YWMHUFqMuWkZKjxT",
+          "_id": "w97wAvFpDPbR0dCr",
           "folder": null,
           "sort": 200000,
           "ownership": {
@@ -6730,7 +6795,7 @@
           "img": "systems/tormenta20/icons/poderes/combate.webp",
           "system": {
             "description": {
-              "value": "<p>Uma vez por rodada, quando a Equidna acerta um ataque corpo a corpo, todas as criaturas capazes à de vê-la ficam fascinadas (Von CD 33 evita).</p>",
+              "value": "<p>Uma vez por rodada, quando a Equidna acerta um ataque corpo a corpo, todas as criaturas capazes de vê-la ficam fascinadas (Von CD 33 evita).</p>",
               "unidentified": ""
             },
             "source": "",
@@ -6782,7 +6847,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "w97wAvFpDPbR0dCr",
+          "_id": "e6nUQbgdmAALT9d8",
           "folder": null,
           "sort": 300000,
           "ownership": {
@@ -6847,7 +6912,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "e6nUQbgdmAALT9d8",
+          "_id": "utLUlXZkI6d8A9Sw",
           "folder": null,
           "sort": 400000,
           "ownership": {
@@ -7099,7 +7164,7 @@
           "origem": "",
           "ataquescac": "Pancada +37 (6d6+10).",
           "movimento": "",
-          "ataquesad": "Dois canhões +37 (4d8+10 impacto, 19/x3, alcance longo). Aventura 13b 206"
+          "ataquesad": "Dois canhões +37 (4d8+10 impacto, 19/x3, alcance longo)."
         },
         "tracos": {
           "tamanho": "col",
@@ -8014,7 +8079,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "1yvRPPZtO5W3FVQ3",
+          "_id": "MK2p8OYSJ7hXq4w2",
           "folder": null,
           "sort": 300000,
           "ownership": {
@@ -8079,7 +8144,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "MK2p8OYSJ7hXq4w2",
+          "_id": "8BgfFrYUAO4ycS6g",
           "folder": null,
           "sort": 400000,
           "ownership": {
@@ -8144,7 +8209,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "8BgfFrYUAO4ycS6g",
+          "_id": "fS6GbUOOXRvf33X6",
           "folder": null,
           "sort": 500000,
           "ownership": {
@@ -9670,7 +9735,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "tc7tApftN4ZY1APi",
+          "_id": "9bKAUC3icdgmBANY",
           "folder": null,
           "sort": 600000,
           "ownership": {
@@ -9735,7 +9800,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "9bKAUC3icdgmBANY",
+          "_id": "IztHIErgkMbaPoC8",
           "folder": null,
           "sort": 700000,
           "ownership": {
@@ -9743,7 +9808,7 @@
           }
         },
         {
-          "_id": "IztHIErgkMbaPoC8",
+          "_id": "yHqTq9QdNIQjaTZw",
           "name": "Voz dos Monstros",
           "type": "poder",
           "img": "systems/tormenta20/icons/poderes/concedidos-monstros.webp",
@@ -9808,7 +9873,7 @@
           }
         },
         {
-          "_id": "8pZU8T1Ogj7EvSQz",
+          "_id": "c9uKa4Cec0DGMVHy",
           "name": "Amedrontar",
           "type": "magia",
           "img": "systems/tormenta20/icons/magias/amedrontar.webp",
@@ -10113,7 +10178,7 @@
           }
         },
         {
-          "_id": "ET1qvS6lDRVsDPws",
+          "_id": "C9qzScy9D6ztknpW",
           "name": "Pele de Pedra",
           "type": "magia",
           "img": "systems/tormenta20/icons/magias/pele-de-pedra.webp",
@@ -10663,7 +10728,7 @@
           }
         },
         {
-          "_id": "EvrrSENElkGMst7Y",
+          "_id": "DswyQoXM8cStWWwP",
           "name": "Perdição",
           "type": "magia",
           "img": "systems/tormenta20/icons/magias/perdicao.webp",
@@ -10884,7 +10949,7 @@
           }
         },
         {
-          "_id": "pz6CkcqRDXjPgKrO",
+          "_id": "NUx9Yk6N7L270ejg",
           "name": "Poeira da Podridão",
           "type": "magia",
           "img": "systems/tormenta20/icons/magias/poeira-da-podridao.webp",
@@ -11043,7 +11108,7 @@
           }
         },
         {
-          "_id": "NUx9Yk6N7L270ejg",
+          "_id": "mjrbgB83YlRbqtDn",
           "name": "Terremoto",
           "type": "magia",
           "img": "systems/tormenta20/icons/magias/terremoto.webp",
@@ -11238,7 +11303,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "qsJRoEcGlM8t4cTb",
+          "_id": "3TuQzYdyvNgKSNV8",
           "folder": null,
           "sort": 1400000,
           "ownership": {
@@ -12492,7 +12557,7 @@
           "_id": "R2GnYRXSj1SkaB4G"
         },
         {
-          "_id": "kJA0zXIjUyKocR80",
+          "_id": "vGr365YFFlVMj71T",
           "name": "Urro Divino",
           "type": "poder",
           "img": "systems/tormenta20/icons/poderes/concedidos-monstros.webp",
@@ -12628,7 +12693,7 @@
           }
         },
         {
-          "_id": "vGr365YFFlVMj71T",
+          "_id": "h98STqYB6EMZ3bTF",
           "name": "Curar Ferimentos",
           "type": "magia",
           "img": "systems/tormenta20/icons/magias/curar-ferimentos.webp",
@@ -13046,7 +13111,7 @@
           }
         },
         {
-          "_id": "6bhPBqi1NFbMmToR",
+          "_id": "NkAMINxp8jwTaNz1",
           "name": "Comando",
           "type": "magia",
           "img": "systems/tormenta20/icons/magias/comando.webp",
@@ -13302,7 +13367,7 @@
           }
         },
         {
-          "_id": "r8qcyRoakocT8ZMv",
+          "_id": "ibukgUGJBVBFdLWq",
           "name": "Enxame de Pestes",
           "type": "magia",
           "img": "systems/tormenta20/icons/magias/enxame-de-pestes.webp",
@@ -13662,7 +13727,7 @@
           }
         },
         {
-          "_id": "oKs6SZRcphu5nQlA",
+          "_id": "ZYUmhDvNbYPJkq7S",
           "name": "Miasma Mefítico",
           "type": "magia",
           "img": "systems/tormenta20/icons/magias/miasma-mefitico.webp",
@@ -13964,7 +14029,7 @@
           }
         },
         {
-          "_id": "6oCo5S4glxdINGaU",
+          "_id": "QEckXdU2gkf2tlb1",
           "name": "Pele de Pedra",
           "type": "magia",
           "img": "systems/tormenta20/icons/magias/pele-de-pedra.webp",
@@ -14514,7 +14579,7 @@
           }
         },
         {
-          "_id": "RDxh10mnZEXBk1BF",
+          "_id": "11xekLiwO1o46Umm",
           "name": "Perdição",
           "type": "magia",
           "img": "systems/tormenta20/icons/magias/perdicao.webp",
@@ -14735,7 +14800,7 @@
           }
         },
         {
-          "_id": "lIkLkkywAu0NYv3G",
+          "_id": "ZhHN1YsuUUsKzeDw",
           "name": "Profanar",
           "type": "magia",
           "img": "systems/tormenta20/icons/magias/profanar.webp",
@@ -16454,7 +16519,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "aBTtISUdDlZZfrxb",
+          "_id": "VzUHrLXJlUoZeqMw",
           "folder": null,
           "sort": 500000,
           "ownership": {
@@ -16594,7 +16659,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "VzUHrLXJlUoZeqMw",
+          "_id": "qcn5mCyntWqzeJKm",
           "folder": null,
           "sort": 600000,
           "ownership": {
@@ -16744,7 +16809,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "qcn5mCyntWqzeJKm",
+          "_id": "aPEkekAUeWSKw17R",
           "folder": null,
           "sort": 700000,
           "ownership": {
@@ -16809,7 +16874,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "aPEkekAUeWSKw17R",
+          "_id": "dgJiEzSpSrNeIb13",
           "folder": null,
           "sort": 800000,
           "ownership": {
@@ -18040,7 +18105,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "WeU6f6wH8isgnqTs",
+          "_id": "HWLqPxUXuJ8aUgR7",
           "folder": null,
           "sort": 300000,
           "ownership": {
@@ -18292,7 +18357,7 @@
           "tesouro": "Padrão.",
           "role": "solo",
           "origem": "",
-          "ataquescac": "Duas garras +12 (1d6+6). Imobilidade Uma gárgula pode permanecer completa mente imóvel. Se ela estiver assim, um personagem deve passar num teste de Percepção (CD 35) para perceber que ela é uma criatura e não uma estátua.",
+          "ataquescac": "Duas garras +12 (1d6+6).",
           "movimento": "",
           "ataquesad": ""
         },
@@ -19001,6 +19066,71 @@
             "exportSource": null
           },
           "_id": "ceHIUT4qUI7V5VDf"
+        },
+        {
+          "name": "Imobilidade",
+          "type": "poder",
+          "img": "systems/tormenta20/icons/poderes/combate.webp",
+          "system": {
+            "description": {
+              "value": "<p>Uma gárgula pode permanecer completa-mente imóvel. Se ela estiver assim, um personagem deve passar num teste de Percepção (CD 35) para perceber que ela é uma criatura e não uma estátua.</p>",
+              "unidentified": ""
+            },
+            "source": "",
+            "ativacao": {
+              "execucao": "",
+              "custo": 0,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "efeito": "",
+            "alcance": "none",
+            "area": "",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
+              "bonus": 0,
+              "txt": ""
+            },
+            "rolls": [],
+            "tipo": "ability",
+            "subtipo": "",
+            "origin": "",
+            "tags": [],
+            "chatFlavor": "",
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": []
+          },
+          "effects": [],
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          },
+          "_id": "xxNSzyIW9ovULbUr",
+          "folder": null,
+          "sort": 200000,
+          "ownership": {
+            "default": 0
+          }
         }
       ],
       "effects": [],
@@ -20484,7 +20614,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "POkh5LTkhU61WAS4",
+          "_id": "c5j4lGfOqSVSRjpk",
           "folder": null,
           "sort": 500000,
           "ownership": {
@@ -20609,7 +20739,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "cImKJlo4ibNtYZVc",
+          "_id": "ROjBkSizBmnbMGb6",
           "folder": null,
           "sort": 600000,
           "ownership": {
@@ -21849,7 +21979,7 @@
           "_id": "ZVQyx2IeXqwxckA0"
         },
         {
-          "_id": "TXPPKtupJQ5UG5qP",
+          "_id": "huEHLvZWadd2Q9vr",
           "name": "Armamento da Natureza",
           "type": "magia",
           "img": "systems/tormenta20/icons/magias/armamento-da-natureza.webp",
@@ -22279,7 +22409,7 @@
           }
         },
         {
-          "_id": "CmNmlJeDjtPsJlob",
+          "_id": "ZFpGRmE3lsrk1ETN",
           "name": "Controlar Plantas",
           "type": "magia",
           "img": "systems/tormenta20/icons/magias/controlar-plantas.webp",
@@ -22686,7 +22816,7 @@
           }
         },
         {
-          "_id": "iAFYobwdqyIAw9gq",
+          "_id": "a8urC5OwNyxDZp2W",
           "name": "Curar Ferimentos",
           "type": "magia",
           "img": "systems/tormenta20/icons/magias/curar-ferimentos.webp",
@@ -23221,7 +23351,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "tj56RaCsKVB53bVW",
+          "_id": "zoyZJkbMpcklvtil",
           "folder": null,
           "sort": 700000,
           "ownership": {
@@ -23286,7 +23416,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "vIlVXBo56xL1BtyY",
+          "_id": "zXGxRZ1jfFKFWBYe",
           "folder": null,
           "sort": 800000,
           "ownership": {
@@ -24527,7 +24657,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "zoyZJkbMpcklvtil",
+          "_id": "YxqXQ4SOjLIbrARG",
           "folder": null,
           "sort": 300000,
           "ownership": {

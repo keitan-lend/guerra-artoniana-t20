@@ -3360,7 +3360,7 @@
           "img": "systems/tormenta20/icons/poderes/combate.webp",
           "system": {
             "description": {
-              "value": "<p>A horda faz dois ataques de mordida contra cada inimigo ao seu redor. Para cada ataque, ela faz um único teste contra a Defesa de cada inimigo em seu alcance natural e faz uma única rolagem de dano que é aplicada a cada inimigo atingido. Fraqueza Zumbi A horda sofre o dobro de dano de acertos críticos ou de ataques feitos contra seus cérebros (Defesa 65).</p>",
+              "value": "<p>A horda faz dois ataques de mordida contra cada inimigo ao seu redor. Para cada ataque, ela faz um único teste contra a Defesa de cada inimigo em seu alcance natural e faz uma única rolagem de dano que é aplicada a cada inimigo atingido.</p>",
               "unidentified": ""
             },
             "source": "",
@@ -3415,6 +3415,71 @@
           "_id": "lAxMIq6hXg0ziVvV",
           "folder": null,
           "sort": 300000,
+          "ownership": {
+            "default": 0
+          }
+        },
+        {
+          "name": "Fraqueza Zumbi",
+          "type": "poder",
+          "img": "systems/tormenta20/icons/poderes/ameacas/fraqueza-zumbi.webp",
+          "system": {
+            "description": {
+              "value": "<p>A horda sofre o dobro de dano de acertos críticos ou de ataques feitos contra seus cérebros (Defesa 65).</p>",
+              "unidentified": ""
+            },
+            "source": "",
+            "ativacao": {
+              "execucao": "",
+              "custo": 0,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "efeito": "",
+            "alcance": "none",
+            "area": "",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
+              "bonus": 0,
+              "txt": ""
+            },
+            "rolls": [],
+            "tipo": "ability",
+            "subtipo": "",
+            "origin": "",
+            "tags": [],
+            "chatFlavor": "",
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": []
+          },
+          "effects": [],
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          },
+          "_id": "ZAFkVY2EwTjaS2oE",
+          "folder": null,
+          "sort": 400000,
           "ownership": {
             "default": 0
           }
@@ -4581,7 +4646,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "OiQt29LBV4wmiGSS",
+          "_id": "yBMdZ00w4orqZap1",
           "folder": null,
           "sort": 300000,
           "ownership": {
@@ -4721,7 +4786,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "YWMHUFqMuWkZKjxT",
+          "_id": "HhzWL99LJkkUKpd4",
           "folder": null,
           "sort": 400000,
           "ownership": {
@@ -4786,7 +4851,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "w97wAvFpDPbR0dCr",
+          "_id": "GMr6RMwFHl7Pz8WJ",
           "folder": null,
           "sort": 500000,
           "ownership": {
@@ -4799,7 +4864,7 @@
           "img": "systems/tormenta20/icons/poderes/ameacas/varrer.webp",
           "system": {
             "description": {
-              "value": "<p>Uma vez por rodada, quando o necrodraco faz um ataque corpo a corpo e reduz os pontos de vida do alvo a 0 ou menos, pode realizar um ataque adicional contra outra criatura dentro do seu alcance. Fraqueza Zumbi O necrodraco sofre o dobro de dano de acertos críticos ou de ataques feitos contra seu cérebro (Defesa 57).</p>",
+              "value": "<p>Uma vez por rodada, quando o necrodraco faz um ataque corpo a corpo e reduz os pontos de vida do alvo a 0 ou menos, pode realizar um ataque adicional contra outra criatura dentro do seu alcance.</p>",
               "unidentified": ""
             },
             "source": "",
@@ -4851,9 +4916,74 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "e6nUQbgdmAALT9d8",
+          "_id": "jOtrN29Th283a09P",
           "folder": null,
           "sort": 600000,
+          "ownership": {
+            "default": 0
+          }
+        },
+        {
+          "name": "Fraqueza Zumbi",
+          "type": "poder",
+          "img": "systems/tormenta20/icons/poderes/ameacas/fraqueza-zumbi.webp",
+          "system": {
+            "description": {
+              "value": "<p>O necrodraco sofre o dobro de dano de acertos críticos ou de ataques feitos contra seu cérebro (Defesa 57).</p>",
+              "unidentified": ""
+            },
+            "source": "",
+            "ativacao": {
+              "execucao": "",
+              "custo": 0,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "efeito": "",
+            "alcance": "none",
+            "area": "",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
+              "bonus": 0,
+              "txt": ""
+            },
+            "rolls": [],
+            "tipo": "ability",
+            "subtipo": "",
+            "origin": "",
+            "tags": [],
+            "chatFlavor": "",
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": []
+          },
+          "effects": [],
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          },
+          "_id": "utLUlXZkI6d8A9Sw",
+          "folder": null,
+          "sort": 700000,
           "ownership": {
             "default": 0
           }
@@ -6462,7 +6592,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "utLUlXZkI6d8A9Sw",
+          "_id": "euaJyTwdSiY0zvAY",
           "folder": null,
           "sort": 800000,
           "ownership": {
@@ -6527,7 +6657,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "euaJyTwdSiY0zvAY",
+          "_id": "YScLMLvN33X7ELOO",
           "folder": null,
           "sort": 900000,
           "ownership": {
@@ -6592,7 +6722,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "YScLMLvN33X7ELOO",
+          "_id": "PRbs99zjzksMYLre",
           "folder": null,
           "sort": 1000000,
           "ownership": {
@@ -6600,7 +6730,7 @@
           }
         },
         {
-          "_id": "PRbs99zjzksMYLre",
+          "_id": "tc7tApftN4ZY1APi",
           "name": "Orgulho",
           "type": "poder",
           "img": "systems/tormenta20/icons/poderes/classes/especialistas/orgulho.webp",
@@ -6751,7 +6881,7 @@
           }
         },
         {
-          "_id": "tc7tApftN4ZY1APi",
+          "_id": "9bKAUC3icdgmBANY",
           "name": "Presença Aristocrática",
           "type": "poder",
           "img": "systems/tormenta20/icons/classes/nobre.webp",
@@ -6873,7 +7003,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "PPablbhcvZU5lzWQ",
+          "_id": "afNmz184ZTRMOGjE",
           "folder": null,
           "sort": 1300000,
           "ownership": {
@@ -6938,7 +7068,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "afNmz184ZTRMOGjE",
+          "_id": "8pZU8T1Ogj7EvSQz",
           "folder": null,
           "sort": 1400000,
           "ownership": {
@@ -7150,7 +7280,9 @@
             "condi": 0
           },
           "sentidos": {
-            "value": [],
+            "value": [
+              "escuro"
+            ],
             "custom": ""
           },
           "conjuracao": "int",
@@ -7188,7 +7320,7 @@
           "tesouro": "Nenhum.",
           "role": "solo",
           "origem": "",
-          "ataquescac": "[Bando] Espada longa +28 (4d8+30, 19, mais 4d8 trevas). Bando A falange é formada por um grupo de esqueletos. Se um ataque da falange exceder a Defesa do inimigo por 10 ou mais, ele causa o dobro do dano. Se um ataque da falange errar, ele ainda assim causa metade do dano. A falange é imune a manobras de combate e efeitos que afetam apenas uma criatura e não causam dano, mas sofre 50% a mais de dano de efeitos de área, como Bola de Fogo. Um personagem com o poder Trespassar que acerte a falange pode usá-lo para fazer um ataque adicional contra ela (mas apenas uma vez por turno).",
+          "ataquescac": "[Bando] Espada longa +28 (4d8+30, 19, mais 4d8 trevas).",
           "movimento": "Deslocamento 6m",
           "ataquesad": ""
         },
@@ -7891,6 +8023,71 @@
             "exportSource": null
           },
           "_id": "Ri8eXLBhzRbJlS7g"
+        },
+        {
+          "name": "Bando",
+          "type": "poder",
+          "img": "systems/tormenta20/icons/poderes/combate.webp",
+          "system": {
+            "description": {
+              "value": "<p>A falange é formada por um grupo de esqueletos. Se um ataque da falange exceder a Defesa do inimigo por 10 ou mais, ele causa o dobro do dano. Se um ataque da falange errar, ele ainda assim causa metade do dano. A falange é imune a manobras de combate e efeitos que afetam apenas uma criatura e não causam dano, mas sofre 50% a mais de dano de efeitos de área, como Bola de Fogo. Um personagem com o poder Trespassar que acerte a falange pode usá-lo para fazer um ataque adicional contra ela (mas apenas uma vez por turno).</p>",
+              "unidentified": ""
+            },
+            "source": "",
+            "ativacao": {
+              "execucao": "",
+              "custo": 0,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "efeito": "",
+            "alcance": "none",
+            "area": "",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
+              "bonus": 0,
+              "txt": ""
+            },
+            "rolls": [],
+            "tipo": "ability",
+            "subtipo": "",
+            "origin": "",
+            "tags": [],
+            "chatFlavor": "",
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": []
+          },
+          "effects": [],
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          },
+          "_id": "GmqmkvDmj4Amoe5M",
+          "folder": null,
+          "sort": 200000,
+          "ownership": {
+            "default": 0
+          }
         }
       ],
       "effects": [],
@@ -9001,7 +9198,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "c9uKa4Cec0DGMVHy",
+          "_id": "h9Pt5gf9aikkd1sX",
           "folder": null,
           "sort": 300000,
           "ownership": {
@@ -9009,7 +9206,7 @@
           }
         },
         {
-          "_id": "GmqmkvDmj4Amoe5M",
+          "_id": "C9qzScy9D6ztknpW",
           "name": "Amedrontar*",
           "type": "magia",
           "img": "systems/tormenta20/icons/magias/amedrontar.webp",
@@ -9314,7 +9511,7 @@
           }
         },
         {
-          "_id": "5BCOlDjbour6LU0J",
+          "_id": "4OaEwzg9qZ9dWAtV",
           "name": "Armadura Arcana",
           "type": "magia",
           "img": "systems/tormenta20/icons/magias/armadura-arcana.webp",
@@ -9665,7 +9862,7 @@
           }
         },
         {
-          "_id": "EvrrSENElkGMst7Y",
+          "_id": "188f3dLF1X3O0LvY",
           "name": "Crânio Voador*",
           "type": "magia",
           "img": "systems/tormenta20/icons/magias/cranio-voador.webp",
@@ -9881,7 +10078,7 @@
           }
         },
         {
-          "_id": "pz6CkcqRDXjPgKrO",
+          "_id": "mjrbgB83YlRbqtDn",
           "name": "Toque Vampírico*",
           "type": "magia",
           "img": "systems/tormenta20/icons/magias/toque-vampirico.webp",
@@ -11458,7 +11655,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "kJA0zXIjUyKocR80",
+          "_id": "h98STqYB6EMZ3bTF",
           "folder": null,
           "sort": 400000,
           "ownership": {
@@ -11471,7 +11668,7 @@
           "img": "systems/tormenta20/icons/poderes/combate.webp",
           "system": {
             "description": {
-              "value": "<p>O vampiro drena sangue de uma criatura viva que esteja agarrando; ele causa 6d6 pontos de dano de perfuração e recupera a mesma quantidade de PV. Uma criatura morta pelo vampiro à desta forma se erguerá como um vampiro na próxima noite e deverá vencer um teste de Vontade oposto contra o vampiro ou ficará sob o controle dele até que ele a liberte ou seja destruído.</p>",
+              "value": "<p>O vampiro drena sangue de uma criatura viva que esteja agarrando; ele causa 6d6 pontos de dano de perfuração e recupera a mesma quantidade de PV. Uma criatura morta pelo vampiro desta forma se erguerá como um vampiro na próxima noite e deverá vencer um teste de Vontade oposto contra o vampiro ou ficará sob o controle dele até que ele a liberte ou seja destruído.</p>",
               "unidentified": ""
             },
             "source": "",
@@ -11523,7 +11720,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "vGr365YFFlVMj71T",
+          "_id": "DDzbPdKX9rWl5hPQ",
           "folder": null,
           "sort": 500000,
           "ownership": {
@@ -11588,7 +11785,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "h98STqYB6EMZ3bTF",
+          "_id": "6bhPBqi1NFbMmToR",
           "folder": null,
           "sort": 600000,
           "ownership": {
@@ -11596,7 +11793,7 @@
           }
         },
         {
-          "_id": "DDzbPdKX9rWl5hPQ",
+          "_id": "NkAMINxp8jwTaNz1",
           "name": "Presença Majestosa",
           "type": "poder",
           "img": "systems/tormenta20/icons/classes/nobre.webp",
@@ -11782,7 +11979,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "6bhPBqi1NFbMmToR",
+          "_id": "r8qcyRoakocT8ZMv",
           "folder": null,
           "sort": 800000,
           "ownership": {

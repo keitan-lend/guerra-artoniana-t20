@@ -2839,7 +2839,7 @@
       "_id": "769Dgor9lXJcuafl",
       "name": "Soldado Purista",
       "type": "npc",
-      "img": "icons/svg/mystery-man.svg",
+      "img": "modules/guerra-artoniana-t20/assets/aventura-03/tokens/soldado-de-yudennach.webp",
       "system": {
         "atributos": {
           "for": {
@@ -4341,7 +4341,7 @@
           "priority": 0
         },
         "texture": {
-          "src": "icons/svg/mystery-man.svg",
+          "src": "modules/guerra-artoniana-t20/assets/aventura-03/tokens/soldado-de-yudennach.webp",
           "tint": "#ffffff",
           "scaleX": 1.2,
           "scaleY": 1.2,

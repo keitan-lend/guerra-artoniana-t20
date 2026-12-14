@@ -828,7 +828,7 @@
           "img": "systems/tormenta20/icons/poderes/combate.webp",
           "system": {
             "description": {
-              "value": "<p>Amrynn lança uma magia, pa-gando seu custo normal. Só pode usar esta habilidade uma vez por rodada. Atemporal Quando faz um teste de Misticismo ou de resistência contra magias, Amrynn pode rolar dois dados e usar o melhor resultado.</p>",
+              "value": "<p>Amrynn lança uma magia, pa-gando seu custo normal. Só pode usar esta habilidade uma vez por rodada.</p>",
               "unidentified": ""
             },
             "source": "",
@@ -888,7 +888,72 @@
           }
         },
         {
+          "name": "Atemporal",
+          "type": "poder",
+          "img": "systems/tormenta20/icons/poderes/combate.webp",
+          "system": {
+            "description": {
+              "value": "<p>Quando faz um teste de Misticismo ou de resistência contra magias, Amrynn pode rolar dois dados e usar o melhor resultado.</p>",
+              "unidentified": ""
+            },
+            "source": "",
+            "ativacao": {
+              "execucao": "",
+              "custo": 0,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "efeito": "",
+            "alcance": "none",
+            "area": "",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
+              "bonus": 0,
+              "txt": ""
+            },
+            "rolls": [],
+            "tipo": "ability",
+            "subtipo": "",
+            "origin": "",
+            "tags": [],
+            "chatFlavor": "",
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": []
+          },
+          "effects": [],
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          },
           "_id": "u8yHC92S78jxQkEk",
+          "folder": null,
+          "sort": 300000,
+          "ownership": {
+            "default": 0
+          }
+        },
+        {
+          "_id": "X5ab9XCyP7TEzj3U",
           "name": "Campo de Força",
           "type": "magia",
           "img": "systems/tormenta20/icons/magias/campo-de-forca.webp",
@@ -1319,7 +1384,7 @@
             }
           ],
           "folder": null,
-          "sort": 300000,
+          "sort": 400000,
           "flags": {},
           "system": {
             "description": {
@@ -1417,9 +1482,9 @@
             "rolls": []
           },
           "effects": [],
-          "_id": "JibIZfc7ousBUuog",
+          "_id": "xMUX9Xs0gOcelUtP",
           "folder": null,
-          "sort": 400000,
+          "sort": 500000,
           "ownership": {
             "default": 0
           },
@@ -1437,7 +1502,7 @@
           }
         },
         {
-          "_id": "RPGExaRf1OLDRoQv",
+          "_id": "0zZyMdKtDhag4xLF",
           "name": "Erupção Glacial",
           "type": "magia",
           "img": "systems/tormenta20/icons/magias/erupcao-glacial.webp",
@@ -1595,7 +1660,7 @@
             }
           ],
           "folder": null,
-          "sort": 500000,
+          "sort": 600000,
           "flags": {},
           "system": {
             "description": {
@@ -1687,7 +1752,7 @@
           }
         },
         {
-          "_id": "sE7frWEDU1BPlLi9",
+          "_id": "pxLPxSMMVW9X6vIp",
           "name": "Flecha Ácida",
           "type": "magia",
           "img": "systems/tormenta20/icons/magias/flecha-acida.webp",
@@ -1999,11 +2064,11 @@
             }
           ],
           "folder": null,
-          "sort": 600000,
+          "sort": 700000,
           "flags": {},
           "system": {
             "description": {
-              "value": "<p>Amrynn dispara um projétil em uma criatura ou objeto em alcance médio. O alvo sofre 9d6+8 pontos de dano de ácido e fica coberto por muco corrosivo que causa 7d6 pontos de dano de ácido no início de cada um dos seus dois próximos turnos. Além disso, se o alvo estiver usando armadura criaturas ou escudo, o muco corrói o item, reduzindo seu bônus na Defesa em 2 pontos permanentemente (Ref reduz à metade e evita o muco).</p>",
+              "value": "<p>Amrynn dispara um projétil em uma criatura ou objeto em alcance médio. O alvo sofre 9d6+8 pontos de dano de ácido e fica coberto por muco corrosivo que causa 7d6 pontos de dano de ácido no início de cada um dos seus dois próximos turnos. Além disso, se o alvo estiver usando armadura ou escudo, o muco corrói o item, reduzindo seu bônus na Defesa em 2 pontos permanentemente (Ref reduz à metade e evita o muco).</p>",
               "unidentified": ""
             },
             "source": "Tormenta20 — Edição Jogo do Ano, p. 193",
@@ -2097,9 +2162,9 @@
             "rolls": []
           },
           "effects": [],
-          "_id": "OiQt29LBV4wmiGSS",
+          "_id": "YWMHUFqMuWkZKjxT",
           "folder": null,
-          "sort": 700000,
+          "sort": 800000,
           "ownership": {
             "default": 0
           },
@@ -2117,7 +2182,7 @@
           }
         },
         {
-          "_id": "yBMdZ00w4orqZap1",
+          "_id": "HhzWL99LJkkUKpd4",
           "name": "Mão Poderosa",
           "type": "magia",
           "img": "systems/tormenta20/icons/magias/mao-poderosa.webp",
@@ -2317,7 +2382,7 @@
             }
           ],
           "folder": null,
-          "sort": 800000,
+          "sort": 900000,
           "flags": {},
           "system": {
             "description": {
@@ -2404,7 +2469,7 @@
           }
         },
         {
-          "_id": "GMr6RMwFHl7Pz8WJ",
+          "_id": "jOtrN29Th283a09P",
           "name": "Relâmpago",
           "type": "magia",
           "img": "systems/tormenta20/icons/magias/relampago.webp",
@@ -2548,7 +2613,7 @@
             }
           ],
           "folder": null,
-          "sort": 900000,
+          "sort": 1000000,
           "flags": {},
           "system": {
             "description": {
@@ -4577,7 +4642,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "1yvRPPZtO5W3FVQ3",
+          "_id": "MK2p8OYSJ7hXq4w2",
           "folder": null,
           "sort": 1200000,
           "ownership": {
@@ -4642,7 +4707,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "MK2p8OYSJ7hXq4w2",
+          "_id": "8BgfFrYUAO4ycS6g",
           "folder": null,
           "sort": 1300000,
           "ownership": {
@@ -4707,7 +4772,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "8BgfFrYUAO4ycS6g",
+          "_id": "fS6GbUOOXRvf33X6",
           "folder": null,
           "sort": 1400000,
           "ownership": {
@@ -4715,7 +4780,7 @@
           }
         },
         {
-          "_id": "fS6GbUOOXRvf33X6",
+          "_id": "PPablbhcvZU5lzWQ",
           "name": "Marca da Presa",
           "type": "poder",
           "img": "systems/tormenta20/icons/poderes/classes/especialistas/marca-presa.webp",
@@ -4976,7 +5041,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "9bKAUC3icdgmBANY",
+          "_id": "IztHIErgkMbaPoC8",
           "folder": null,
           "sort": 1600000,
           "ownership": {
@@ -4984,7 +5049,7 @@
           }
         },
         {
-          "_id": "IztHIErgkMbaPoC8",
+          "_id": "yHqTq9QdNIQjaTZw",
           "name": "Saque Rápido",
           "type": "poder",
           "img": "systems/tormenta20/icons/poderes/combate.webp",
@@ -5174,7 +5239,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "yHqTq9QdNIQjaTZw",
+          "_id": "GmqmkvDmj4Amoe5M",
           "folder": null,
           "sort": 1800000,
           "ownership": {
@@ -6566,7 +6631,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "nMJTyBvuOKzulSxr",
+          "_id": "h9Pt5gf9aikkd1sX",
           "folder": null,
           "sort": 500000,
           "ownership": {
@@ -6579,7 +6644,7 @@
           "img": "systems/tormenta20/icons/poderes/combate.webp",
           "system": {
             "description": {
-              "value": "<p>O soldado recebe +10 em testes de manobras. Além disso, uma vez por rodada, quando acerta um ataque desarmado, o soldado pode fazer uma manobra de combate (teste +57) contra a criatura atingida como uma ação livre. Ódio Puro Veja a página 164. Super Soldado Quando o soldado é reduzido a 570 PV ou menos, entra em um frenesi de combate. Seus ataques mudam para ataque desarmado x4 +57 (3d12+30, 17/ x3), sua Defesa se torna 60, seu deslocamento aumenta para 18m e ele passa a poder executar uma ação padrão adicional por turno. Entretanto, ele se torna vulnerável a todos os tipos de dano e sofre -5 em Vontade.</p>",
+              "value": "<p>O soldado recebe +10 em testes de manobras. Além disso, uma vez por rodada, quando acerta um ataque desarmado, o soldado pode fazer uma manobra de combate (teste +57) contra a criatura atingida como uma ação livre. Ódio Puro Veja a página 164.</p>",
               "unidentified": ""
             },
             "source": "",
@@ -6631,9 +6696,74 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "h9Pt5gf9aikkd1sX",
+          "_id": "5BCOlDjbour6LU0J",
           "folder": null,
           "sort": 600000,
+          "ownership": {
+            "default": 0
+          }
+        },
+        {
+          "name": "Super Soldado",
+          "type": "poder",
+          "img": "systems/tormenta20/icons/poderes/combate.webp",
+          "system": {
+            "description": {
+              "value": "<p>Quando o soldado é reduzido a 570 PV ou menos, entra em um frenesi de combate. Seus ataques mudam para ataque desarmado x4 +57 (3d12+30, 17/ x3), sua Defesa se torna 60, seu deslocamento aumenta para 18m e ele passa a poder executar uma ação padrão adicional por turno. Entretanto, ele se torna vulnerável a todos os tipos de dano e sofre -5 em Vontade.</p>",
+              "unidentified": ""
+            },
+            "source": "",
+            "ativacao": {
+              "execucao": "",
+              "custo": 0,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "efeito": "",
+            "alcance": "none",
+            "area": "",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
+              "bonus": 0,
+              "txt": ""
+            },
+            "rolls": [],
+            "tipo": "ability",
+            "subtipo": "",
+            "origin": "",
+            "tags": [],
+            "chatFlavor": "",
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": []
+          },
+          "effects": [],
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          },
+          "_id": "z2ElK2bWH6JkFpcf",
+          "folder": null,
+          "sort": 700000,
           "ownership": {
             "default": 0
           }
@@ -7864,7 +7994,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "juAqdaddeTtQfOeA",
+          "_id": "EvrrSENElkGMst7Y",
           "folder": null,
           "sort": 400000,
           "ownership": {
@@ -7997,7 +8127,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "1O8K4ffkrgJHtlZy",
+          "_id": "DswyQoXM8cStWWwP",
           "folder": null,
           "sort": 500000,
           "ownership": {
@@ -9245,7 +9375,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "wR6sK5UXUYSyUPM3",
+          "_id": "NUx9Yk6N7L270ejg",
           "folder": null,
           "sort": 500000,
           "ownership": {
@@ -9310,7 +9440,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "pz6CkcqRDXjPgKrO",
+          "_id": "mjrbgB83YlRbqtDn",
           "folder": null,
           "sort": 600000,
           "ownership": {

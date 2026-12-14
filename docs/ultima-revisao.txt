@@ -1,0 +1,28 @@
+23 aventuras; 191 atores; 93 cenas
+PROBLEMA ('03', 'Goblin servo', 'PV zero com itens', '')
+PROBLEMA ('03', 'Bandido preso', 'PV zero com itens', '')
+PROBLEMA ('03', 'Recruta purista', 'PV zero com itens', '')
+PROBLEMA ('03', 'Soldado purista', 'PV zero com itens', '')
+PROBLEMA ('03', 'Soldado alabardeiro', 'PV zero com itens', '')
+PROBLEMA ('03', 'Sargento-mor', 'PV zero com itens', '')
+PROBLEMA ('-', ('folders', 'fzLCfWFm5kpwEjJ0'), 'id duplicado', 23)
+PROBLEMA ('-', ('folders', 'OkYDJW80uJ5oBFVV'), 'id duplicado', 23)
+PROBLEMA ('-', ('folders', 'CrQayKHx3TBurroL'), 'id duplicado', 23)
+
+== números (PV, ND, ataques) ==
+divergências de números: 0
+
+== encontros do livro sem ator correspondente ==
+01 | cena 4 OBarãonaTorre Se o grupo seguir a | Defei- tuosos menores | SEM ATOR
+10 | 10 | sua companhia de  sahuagins predadores | SEM ATOR
+13a | cena 8 A Visão Essa cena pode se desenro | Lorde General Klinsmann (p | SEM ATOR
+13c | cena 9 Fábrica da Morte Vencer os purist | Arquimago da Ordem Magibélica (p | SEM ATOR
+17 | cena 6 Confrontando Amrynn arquinavegant | Amrynn (p | SEM ATOR
+17 | cena 7 InfinitaGuerra Se alguém for fala | Amrynn (p | SEM ATOR
+19a | cena 8 ATribodeShivara Após o combate, o | Tirano da Cidadela (p | SEM ATOR
+19b | cena 8 SalãodeJantar O corredor termina  | Shivara I | SEM ATOR
+19b | cena 8 SalãodeJantar O corredor termina  | a Rainha-Imperatriz das Trevas (p | SEM ATOR
+20 | cena 10 Paraacabar comumaguerra | Von Krauser com Shorder (p | SEM ATOR
+encontros sem ator na própria aventura: 10
+
+== cenas do livro com encontro (Criaturas/Criatura/Perigo) sem cena criada ==

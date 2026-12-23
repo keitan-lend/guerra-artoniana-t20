@@ -4,6 +4,13 @@
 
 Módulo para o sistema [Tormenta20](https://gitlab.com/vizael/Tormenta20/) no [Foundry Virtual Tabletop](https://foundryvtt.com/) com o material de apoio da campanha **Guerra Artoniana**, publicada pela Jambô no livro *Jornada Heroica: Guerra Artoniana*: atores (NPCs e criaturas), tokens, cenas e handouts, organizados por aventura.
 
+> [!IMPORTANT]
+> **Projeto de fã, sem fins lucrativos e sem vínculo com a editora.**
+> Tormenta 20 é propriedade da [Jambô Editora](https://jamboeditora.com.br/).
+> Este módulo não substitui o livro.
+>
+> **Caso solicitado pela editora esse módulo será tirado do ar imediatamente!**
+
 ## Versão
 Versão atual: **0.6.1** (veja o `CHANGELOG.md`).
 

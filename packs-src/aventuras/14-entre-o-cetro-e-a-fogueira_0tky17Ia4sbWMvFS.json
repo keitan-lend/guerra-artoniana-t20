@@ -50,7 +50,7 @@
           }
         },
         "attributes": {
-          "cd": 20,
+          "cd": 17,
           "pv": {
             "value": 23,
             "min": -500,
@@ -264,7 +264,11 @@
             }
           },
           "ic": {
-            "value": [],
+            "value": [
+              "cansaco",
+              "metabolismo",
+              "veneno"
+            ],
             "custom": ""
           },
           "idiomas": {
@@ -492,7 +496,7 @@
           },
           "luta": {
             "atributo": "for",
-            "outros": 7,
+            "outros": 9,
             "treinado": true,
             "st": false,
             "pda": false,
@@ -554,8 +558,7 @@
             "pda": false,
             "size": false,
             "custom": false,
-            "label": "",
-            "value": 2
+            "label": ""
           },
           "refl": {
             "value": 2,
@@ -742,7 +745,7 @@
                     ""
                   ],
                   [
-                    null,
+                    "0",
                     "",
                     ""
                   ]
@@ -1091,7 +1094,7 @@
           "img": "systems/tormenta20/icons/poderes/ameacas/sopro-gas.webp",
           "system": {
             "description": {
-              "value": "<p>O soldado sopra uma nuvem de vapor escaldante em um cone de 6m. Criaturas na área sofrem 4d6 pontos de dano de fogo (Ref CD 17 reduz à metade).</p>",
+              "value": "<p>O soldado sopra uma nuvem de vapor escaldante em um cone de 6m. Criaturas na área sofrem 4d6 pontos de dano de fogo (Ref CD 17 reduz à metade). Recarga (movimento).</p>",
               "unidentified": ""
             },
             "source": "",
@@ -1115,10 +1118,10 @@
             "alcance": "none",
             "area": "cubo 3m de lado",
             "resistencia": {
-              "pericia": "",
+              "pericia": "refl",
               "atributo": "",
               "bonus": 0,
-              "txt": "Reflexos Metade"
+              "txt": "Ref CD 17 reduz à metade"
             },
             "rolls": [
               {
@@ -1206,7 +1209,11 @@
               }
             }
           ],
-          "flags": {},
+          "flags": {
+            "tormenta20-correcoes": {
+              "cd": 17
+            }
+          },
           "_stats": {
             "coreVersion": "14.370",
             "systemId": "tormenta20",
@@ -1221,71 +1228,6 @@
           "_id": "owFRdwWIbNpAKZo8",
           "folder": null,
           "sort": 400000,
-          "ownership": {
-            "default": 0
-          }
-        },
-        {
-          "name": "Recarga",
-          "type": "poder",
-          "img": "systems/tormenta20/icons/poderes/combate.webp",
-          "system": {
-            "description": {
-              "value": "<p>.</p>",
-              "unidentified": ""
-            },
-            "source": "",
-            "ativacao": {
-              "execucao": "move",
-              "custo": 0,
-              "qtd": "",
-              "condicao": "",
-              "special": ""
-            },
-            "duracao": {
-              "value": 0,
-              "units": "inst",
-              "special": ""
-            },
-            "range": {
-              "value": null,
-              "units": ""
-            },
-            "efeito": "",
-            "alcance": "none",
-            "area": "",
-            "resistencia": {
-              "pericia": "",
-              "atributo": "",
-              "bonus": 0,
-              "txt": ""
-            },
-            "rolls": [],
-            "tipo": "ability",
-            "subtipo": "",
-            "origin": "",
-            "tags": [],
-            "chatFlavor": "",
-            "chatGif": "",
-            "rolltags": [],
-            "automationtags": []
-          },
-          "effects": [],
-          "flags": {},
-          "_stats": {
-            "coreVersion": "14.370",
-            "systemId": "tormenta20",
-            "systemVersion": "1.6.7",
-            "createdTime": null,
-            "modifiedTime": null,
-            "lastModifiedBy": null,
-            "compendiumSource": null,
-            "duplicateSource": null,
-            "exportSource": null
-          },
-          "_id": "u8yHC92S78jxQkEk",
-          "folder": null,
-          "sort": 500000,
           "ownership": {
             "default": 0
           }
@@ -1420,9 +1362,9 @@
         "sight": {
           "angle": 360,
           "enabled": true,
-          "range": 30,
+          "range": 9,
           "brightness": 1,
-          "visionMode": "basic",
+          "visionMode": "darkvision",
           "color": null,
           "attenuation": 0.1,
           "saturation": 0,
@@ -1948,7 +1890,7 @@
           },
           "luta": {
             "atributo": "for",
-            "outros": 7,
+            "outros": 22,
             "treinado": true,
             "st": false,
             "pda": false,
@@ -2197,7 +2139,7 @@
                     ""
                   ],
                   [
-                    null,
+                    "0",
                     "",
                     ""
                   ]
@@ -2433,7 +2375,7 @@
         "sight": {
           "angle": 360,
           "enabled": true,
-          "range": 30,
+          "range": 0,
           "brightness": 1,
           "visionMode": "basic",
           "color": null,
@@ -2959,7 +2901,7 @@
           },
           "luta": {
             "atributo": "for",
-            "outros": 7,
+            "outros": 21,
             "treinado": true,
             "st": false,
             "pda": false,
@@ -3204,7 +3146,7 @@
                     ""
                   ],
                   [
-                    null,
+                    "0",
                     "",
                     ""
                   ]
@@ -5515,9 +5457,9 @@
         "sight": {
           "angle": 360,
           "enabled": true,
-          "range": 30,
+          "range": 9,
           "brightness": 1,
-          "visionMode": "basic",
+          "visionMode": "darkvision",
           "color": null,
           "attenuation": 0.1,
           "saturation": 0,
@@ -5607,7 +5549,7 @@
           }
         },
         "attributes": {
-          "cd": 20,
+          "cd": 31,
           "pv": {
             "value": 390,
             "min": -500,
@@ -6037,7 +5979,7 @@
           },
           "luta": {
             "atributo": "for",
-            "outros": 7,
+            "outros": 21,
             "treinado": true,
             "st": false,
             "pda": false,
@@ -6095,8 +6037,7 @@
             "pda": false,
             "size": false,
             "custom": false,
-            "label": "",
-            "value": 18
+            "label": ""
           },
           "refl": {
             "value": 18,
@@ -6283,7 +6224,7 @@
                     ""
                   ],
                   [
-                    null,
+                    "0",
                     "",
                     ""
                   ]
@@ -7122,7 +7063,11 @@
           ],
           "folder": null,
           "sort": 1000000,
-          "flags": {},
+          "flags": {
+            "tormenta20-correcoes": {
+              "cd": 31
+            }
+          },
           "system": {
             "description": {
               "value": "<p>Espinha pode sacar ou guardar itens como uma ação livre e recarregar suas duas pistolas como uma ação de movimento. Veneno Perde 4d12 pontos de vida por rodada, durante três rodadas (Fort CD 31 reduz para uma rodada).</p>",
@@ -7149,10 +7094,10 @@
             "alcance": "none",
             "area": "",
             "resistencia": {
-              "pericia": "",
-              "atributo": "sab",
+              "pericia": "fort",
+              "atributo": "",
               "bonus": 0,
-              "txt": ""
+              "txt": "Fort CD 31 reduz para uma rodada"
             },
             "rolls": [],
             "tipo": "geral",
@@ -7244,7 +7189,7 @@
         "sight": {
           "angle": 360,
           "enabled": true,
-          "range": 30,
+          "range": 0,
           "brightness": 1,
           "visionMode": "basic",
           "color": null,
@@ -7551,7 +7496,10 @@
           },
           "ic": {
             "value": [
-              "petrificado"
+              "petrificado",
+              "cansaco",
+              "metabolismo",
+              "veneno"
             ],
             "custom": ""
           },
@@ -7780,7 +7728,7 @@
           },
           "luta": {
             "atributo": "for",
-            "outros": 7,
+            "outros": 20,
             "treinado": true,
             "st": false,
             "pda": false,
@@ -8025,7 +7973,7 @@
                     ""
                   ],
                   [
-                    null,
+                    "0",
                     "",
                     ""
                   ]
@@ -8053,7 +8001,7 @@
                 "adaptavel": ""
               }
             ],
-            "criticoM": 19,
+            "criticoM": 20,
             "criticoX": 2,
             "alcance": "short",
             "tipoUso": "sim",
@@ -8390,9 +8338,9 @@
         "sight": {
           "angle": 360,
           "enabled": true,
-          "range": 30,
+          "range": 9,
           "brightness": 1,
-          "visionMode": "basic",
+          "visionMode": "darkvision",
           "color": null,
           "attenuation": 0.1,
           "saturation": 0,
@@ -8482,7 +8430,7 @@
           }
         },
         "attributes": {
-          "cd": 20,
+          "cd": 26,
           "pv": {
             "value": 60,
             "min": -500,
@@ -8976,8 +8924,7 @@
             "pda": false,
             "size": false,
             "custom": false,
-            "label": "",
-            "value": 11
+            "label": ""
           },
           "refl": {
             "value": 11,
@@ -9469,10 +9416,10 @@
             "alcance": "none",
             "area": "",
             "resistencia": {
-              "pericia": "",
+              "pericia": "fort",
               "atributo": "",
               "bonus": 0,
-              "txt": ""
+              "txt": "Fort CD 26 reduz a duração para 1 rodada"
             },
             "rolls": [],
             "tipo": "ability",
@@ -9485,7 +9432,11 @@
             "automationtags": []
           },
           "effects": [],
-          "flags": {},
+          "flags": {
+            "tormenta20-correcoes": {
+              "cd": 26
+            }
+          },
           "_stats": {
             "coreVersion": "14.370",
             "systemId": "tormenta20",
@@ -9569,7 +9520,7 @@
         "sight": {
           "angle": 360,
           "enabled": true,
-          "range": 30,
+          "range": 0,
           "brightness": 1,
           "visionMode": "basic",
           "color": null,
@@ -10093,7 +10044,7 @@
           },
           "luta": {
             "atributo": "for",
-            "outros": 7,
+            "outros": 16,
             "treinado": true,
             "st": false,
             "pda": false,
@@ -10342,7 +10293,7 @@
                     ""
                   ],
                   [
-                    null,
+                    "0",
                     "",
                     ""
                   ]
@@ -10727,7 +10678,7 @@
         "sight": {
           "angle": 360,
           "enabled": true,
-          "range": 30,
+          "range": 0,
           "brightness": 1,
           "visionMode": "basic",
           "color": null,
@@ -10819,7 +10770,7 @@
           }
         },
         "attributes": {
-          "cd": 20,
+          "cd": 35,
           "pv": {
             "value": 585,
             "min": -500,
@@ -11262,7 +11213,7 @@
           },
           "luta": {
             "atributo": "for",
-            "outros": 7,
+            "outros": 18,
             "treinado": true,
             "st": false,
             "pda": false,
@@ -11511,7 +11462,7 @@
                     ""
                   ],
                   [
-                    null,
+                    "0",
                     "",
                     ""
                   ]
@@ -11539,7 +11490,7 @@
                 "adaptavel": ""
               }
             ],
-            "criticoM": 19,
+            "criticoM": 20,
             "criticoX": 2,
             "alcance": "short",
             "tipoUso": "sim",
@@ -11662,7 +11613,7 @@
                     ""
                   ],
                   [
-                    null,
+                    "0",
                     "",
                     ""
                   ]
@@ -11690,7 +11641,7 @@
                 "adaptavel": ""
               }
             ],
-            "criticoM": 19,
+            "criticoM": 20,
             "criticoX": 2,
             "alcance": "short",
             "tipoUso": "sim",
@@ -11997,10 +11948,10 @@
             "alcance": "none",
             "area": "",
             "resistencia": {
-              "pericia": "",
+              "pericia": "refl",
               "atributo": "",
               "bonus": 0,
-              "txt": "Reflexos Metade"
+              "txt": "Ref CD 35 reduz à metade"
             },
             "rolls": [
               {
@@ -12028,7 +11979,11 @@
             "automationtags": []
           },
           "effects": [],
-          "flags": {},
+          "flags": {
+            "tormenta20-correcoes": {
+              "cd": 35
+            }
+          },
           "_stats": {
             "coreVersion": "14.370",
             "systemId": "tormenta20",
@@ -12112,9 +12067,9 @@
         "sight": {
           "angle": 360,
           "enabled": true,
-          "range": 30,
+          "range": 9,
           "brightness": 1,
-          "visionMode": "basic",
+          "visionMode": "darkvision",
           "color": null,
           "attenuation": 0.1,
           "saturation": 0,
@@ -12638,7 +12593,7 @@
           },
           "luta": {
             "atributo": "for",
-            "outros": 7,
+            "outros": 18,
             "treinado": true,
             "st": false,
             "pda": false,
@@ -12883,7 +12838,7 @@
                     ""
                   ],
                   [
-                    null,
+                    "0",
                     "",
                     ""
                   ]
@@ -13715,7 +13670,7 @@
         "sight": {
           "angle": 360,
           "enabled": true,
-          "range": 30,
+          "range": 0,
           "brightness": 1,
           "visionMode": "basic",
           "color": null,
@@ -13807,7 +13762,7 @@
           }
         },
         "attributes": {
-          "cd": 20,
+          "cd": 33,
           "pv": {
             "value": 550,
             "min": -500,
@@ -14229,7 +14184,7 @@
           },
           "luta": {
             "atributo": "for",
-            "outros": 7,
+            "outros": 20,
             "treinado": true,
             "st": false,
             "pda": false,
@@ -14478,7 +14433,7 @@
                     ""
                   ],
                   [
-                    null,
+                    "0",
                     "",
                     ""
                   ]
@@ -14916,10 +14871,10 @@
             "alcance": "none",
             "area": "",
             "resistencia": {
-              "pericia": "",
+              "pericia": "fort",
               "atributo": "",
               "bonus": 0,
-              "txt": ""
+              "txt": "Fort CD 33 reduz a duração para 1 rodada"
             },
             "rolls": [],
             "tipo": "ability",
@@ -14932,7 +14887,11 @@
             "automationtags": []
           },
           "effects": [],
-          "flags": {},
+          "flags": {
+            "tormenta20-correcoes": {
+              "cd": 33
+            }
+          },
           "_stats": {
             "coreVersion": "14.370",
             "systemId": "tormenta20",
@@ -15016,7 +14975,7 @@
         "sight": {
           "angle": 360,
           "enabled": true,
-          "range": 30,
+          "range": 0,
           "brightness": 1,
           "visionMode": "basic",
           "color": null,

@@ -482,7 +482,7 @@
           },
           "luta": {
             "atributo": "for",
-            "outros": 7,
+            "outros": 10,
             "treinado": true,
             "st": false,
             "pda": false,
@@ -544,8 +544,7 @@
             "pda": false,
             "size": false,
             "custom": false,
-            "label": "",
-            "value": 4
+            "label": ""
           },
           "refl": {
             "value": 4,
@@ -732,7 +731,7 @@
                     ""
                   ],
                   [
-                    null,
+                    "0",
                     "",
                     ""
                   ]
@@ -1358,7 +1357,7 @@
         "sight": {
           "angle": 360,
           "enabled": true,
-          "range": 30,
+          "range": 0,
           "brightness": 1,
           "visionMode": "basic",
           "color": null,
@@ -1528,7 +1527,7 @@
             "value": "",
             "public": ""
           },
-          "raca": "Purista",
+          "raca": "Humano purista",
           "tipo": "hum",
           "divindade": "",
           "equipamento": "",
@@ -1890,7 +1889,7 @@
           },
           "luta": {
             "atributo": "for",
-            "outros": 7,
+            "outros": 14,
             "treinado": true,
             "st": false,
             "pda": false,
@@ -1952,8 +1951,7 @@
             "pda": false,
             "size": false,
             "custom": false,
-            "label": "",
-            "value": 5
+            "label": ""
           },
           "refl": {
             "value": 5,
@@ -2140,7 +2138,7 @@
                     ""
                   ],
                   [
-                    null,
+                    "0",
                     "",
                     ""
                   ]
@@ -2767,7 +2765,7 @@
         "sight": {
           "angle": 360,
           "enabled": true,
-          "range": 30,
+          "range": 0,
           "brightness": 1,
           "visionMode": "basic",
           "color": null,
@@ -3283,7 +3281,7 @@
           },
           "luta": {
             "atributo": "for",
-            "outros": 7,
+            "outros": 8,
             "treinado": true,
             "st": false,
             "pda": false,
@@ -3528,7 +3526,7 @@
                     ""
                   ],
                   [
-                    null,
+                    "0",
                     "",
                     ""
                   ]
@@ -3556,7 +3554,7 @@
                 "adaptavel": ""
               }
             ],
-            "criticoM": 19,
+            "criticoM": 20,
             "criticoX": 2,
             "alcance": "-",
             "tipoUso": "sim",
@@ -4115,7 +4113,7 @@
         "sight": {
           "angle": 360,
           "enabled": true,
-          "range": 30,
+          "range": 0,
           "brightness": 1,
           "visionMode": "basic",
           "color": null,
@@ -4285,7 +4283,7 @@
             "value": "",
             "public": ""
           },
-          "raca": "Purista",
+          "raca": "Humano purista",
           "tipo": "hum",
           "divindade": "",
           "equipamento": "",
@@ -4631,7 +4629,7 @@
           },
           "luta": {
             "atributo": "for",
-            "outros": 7,
+            "outros": 13,
             "treinado": true,
             "st": false,
             "pda": false,
@@ -4880,7 +4878,7 @@
                     ""
                   ],
                   [
-                    null,
+                    "0",
                     "",
                     ""
                   ]
@@ -5028,7 +5026,7 @@
                     ""
                   ],
                   [
-                    null,
+                    "0",
                     "",
                     ""
                   ]
@@ -5056,7 +5054,7 @@
                 "versatil": ""
               }
             ],
-            "criticoM": 19,
+            "criticoM": 20,
             "criticoX": 2,
             "alcance": "",
             "tipoUso": "sim",
@@ -5614,7 +5612,7 @@
         "sight": {
           "angle": 360,
           "enabled": true,
-          "range": 30,
+          "range": 0,
           "brightness": 1,
           "visionMode": "basic",
           "color": null,
@@ -5706,7 +5704,7 @@
           }
         },
         "attributes": {
-          "cd": 20,
+          "cd": 28,
           "pv": {
             "value": 370,
             "min": -500,
@@ -5784,7 +5782,7 @@
             "value": "",
             "public": ""
           },
-          "raca": "Purista",
+          "raca": "Humano purista",
           "tipo": "hum",
           "divindade": "",
           "equipamento": "",
@@ -6140,7 +6138,7 @@
           },
           "luta": {
             "atributo": "for",
-            "outros": 7,
+            "outros": 17,
             "treinado": true,
             "st": false,
             "pda": false,
@@ -6389,7 +6387,7 @@
                     ""
                   ],
                   [
-                    null,
+                    "0",
                     "",
                     ""
                   ]
@@ -6537,7 +6535,7 @@
                     ""
                   ],
                   [
-                    null,
+                    "0",
                     "",
                     ""
                   ]
@@ -6565,7 +6563,7 @@
                 "adaptavel": ""
               }
             ],
-            "criticoM": 19,
+            "criticoM": 20,
             "criticoX": 4,
             "alcance": "short",
             "tipoUso": "sim",
@@ -7085,10 +7083,10 @@
             "alcance": "none",
             "area": "",
             "resistencia": {
-              "pericia": "",
+              "pericia": "vont",
               "atributo": "",
               "bonus": 0,
-              "txt": ""
+              "txt": "Von CD 28 evita e a criatura não pode mais ser afetada por esta habilidade por um dia"
             },
             "rolls": [],
             "tipo": "ability",
@@ -7101,7 +7099,11 @@
             "automationtags": []
           },
           "effects": [],
-          "flags": {},
+          "flags": {
+            "tormenta20-correcoes": {
+              "cd": 28
+            }
+          },
           "_stats": {
             "coreVersion": "14.370",
             "systemId": "tormenta20",
@@ -7185,7 +7187,7 @@
         "sight": {
           "angle": 360,
           "enabled": true,
-          "range": 30,
+          "range": 0,
           "brightness": 1,
           "visionMode": "basic",
           "color": null,
@@ -7277,7 +7279,7 @@
           }
         },
         "attributes": {
-          "cd": 20,
+          "cd": 31,
           "pv": {
             "value": 380,
             "min": -500,
@@ -7695,7 +7697,7 @@
           },
           "luta": {
             "atributo": "for",
-            "outros": 7,
+            "outros": 21,
             "treinado": true,
             "st": false,
             "pda": false,
@@ -7940,7 +7942,7 @@
                     ""
                   ],
                   [
-                    null,
+                    "0",
                     "",
                     ""
                   ]
@@ -8088,7 +8090,7 @@
                     ""
                   ],
                   [
-                    null,
+                    "0",
                     "",
                     ""
                   ]
@@ -8552,10 +8554,10 @@
             "alcance": "none",
             "area": "",
             "resistencia": {
-              "pericia": "",
+              "pericia": "vont",
               "atributo": "",
               "bonus": 0,
-              "txt": ""
+              "txt": "Von CD 31 evita; uma criatura só pode ficar pasma por esta habilidade uma vez por dia"
             },
             "rolls": [],
             "tipo": "ability",
@@ -8568,7 +8570,11 @@
             "automationtags": []
           },
           "effects": [],
-          "flags": {},
+          "flags": {
+            "tormenta20-correcoes": {
+              "cd": 31
+            }
+          },
           "_stats": {
             "coreVersion": "14.370",
             "systemId": "tormenta20",
@@ -8652,7 +8658,7 @@
         "sight": {
           "angle": 360,
           "enabled": true,
-          "range": 30,
+          "range": 0,
           "brightness": 1,
           "visionMode": "basic",
           "color": null,
@@ -9182,7 +9188,7 @@
           },
           "luta": {
             "atributo": "for",
-            "outros": 7,
+            "outros": 6,
             "treinado": true,
             "st": false,
             "pda": false,
@@ -9423,7 +9429,7 @@
                     ""
                   ],
                   [
-                    null,
+                    "0",
                     "",
                     ""
                   ]
@@ -10987,7 +10993,7 @@
         "sight": {
           "angle": 360,
           "enabled": true,
-          "range": 30,
+          "range": 0,
           "brightness": 1,
           "visionMode": "basic",
           "color": null,
@@ -11511,7 +11517,7 @@
           },
           "luta": {
             "atributo": "for",
-            "outros": 7,
+            "outros": 10,
             "treinado": true,
             "st": false,
             "pda": false,
@@ -11756,7 +11762,7 @@
                     ""
                   ],
                   [
-                    null,
+                    "0",
                     "",
                     ""
                   ]
@@ -12353,7 +12359,7 @@
         "sight": {
           "angle": 360,
           "enabled": true,
-          "range": 30,
+          "range": 0,
           "brightness": 1,
           "visionMode": "basic",
           "color": null,
@@ -12879,7 +12885,7 @@
           },
           "luta": {
             "atributo": "for",
-            "outros": 7,
+            "outros": 15,
             "treinado": true,
             "st": false,
             "pda": false,
@@ -13269,7 +13275,7 @@
                     ""
                   ],
                   [
-                    null,
+                    "0",
                     "",
                     ""
                   ]
@@ -13659,7 +13665,7 @@
         "sight": {
           "angle": 360,
           "enabled": true,
-          "range": 30,
+          "range": 0,
           "brightness": 1,
           "visionMode": "basic",
           "color": null,
@@ -14191,7 +14197,7 @@
           },
           "luta": {
             "atributo": "for",
-            "outros": 7,
+            "outros": 4,
             "treinado": true,
             "st": false,
             "pda": false,
@@ -14253,8 +14259,7 @@
             "pda": false,
             "size": false,
             "custom": false,
-            "label": "",
-            "value": 3
+            "label": ""
           },
           "refl": {
             "value": 3,
@@ -14441,7 +14446,7 @@
                     ""
                   ],
                   [
-                    null,
+                    "0",
                     "",
                     ""
                   ]
@@ -15224,7 +15229,7 @@
         "sight": {
           "angle": 360,
           "enabled": true,
-          "range": 30,
+          "range": 0,
           "brightness": 1,
           "visionMode": "basic",
           "color": null,
@@ -15316,7 +15321,7 @@
           }
         },
         "attributes": {
-          "cd": 20,
+          "cd": 38,
           "pv": {
             "value": 675,
             "min": -500,
@@ -15530,7 +15535,11 @@
             }
           },
           "ic": {
-            "value": [],
+            "value": [
+              "cansaco",
+              "metabolismo",
+              "veneno"
+            ],
             "custom": ""
           },
           "idiomas": {
@@ -15758,7 +15767,7 @@
           },
           "luta": {
             "atributo": "for",
-            "outros": 7,
+            "outros": 13,
             "treinado": true,
             "st": false,
             "pda": false,
@@ -16007,7 +16016,7 @@
                     ""
                   ],
                   [
-                    null,
+                    "0",
                     "",
                     ""
                   ]
@@ -16207,10 +16216,10 @@
             "alcance": "short",
             "area": "",
             "resistencia": {
-              "pericia": "",
+              "pericia": "fort",
               "atributo": "",
               "bonus": 0,
-              "txt": "Fortitude evita"
+              "txt": "Fort CD 38 evita"
             },
             "rolls": [],
             "tipo": "ability",
@@ -16283,7 +16292,11 @@
               }
             }
           ],
-          "flags": {},
+          "flags": {
+            "tormenta20-correcoes": {
+              "cd": 38
+            }
+          },
           "_stats": {
             "coreVersion": "14.370",
             "systemId": "tormenta20",
@@ -16332,10 +16345,10 @@
             "alcance": "none",
             "area": "",
             "resistencia": {
-              "pericia": "",
+              "pericia": "refl",
               "atributo": "",
               "bonus": 0,
-              "txt": ""
+              "txt": "Ref CD 38 reduz à metade"
             },
             "rolls": [],
             "tipo": "ability",
@@ -16348,7 +16361,11 @@
             "automationtags": []
           },
           "effects": [],
-          "flags": {},
+          "flags": {
+            "tormenta20-correcoes": {
+              "cd": 38
+            }
+          },
           "_stats": {
             "coreVersion": "14.370",
             "systemId": "tormenta20",
@@ -16397,10 +16414,10 @@
             "alcance": "none",
             "area": "",
             "resistencia": {
-              "pericia": "",
+              "pericia": "refl",
               "atributo": "",
               "bonus": 0,
-              "txt": ""
+              "txt": "Ref CD 38 reduz à metade"
             },
             "rolls": [],
             "tipo": "ability",
@@ -16413,7 +16430,11 @@
             "automationtags": []
           },
           "effects": [],
-          "flags": {},
+          "flags": {
+            "tormenta20-correcoes": {
+              "cd": 38
+            }
+          },
           "_stats": {
             "coreVersion": "14.370",
             "systemId": "tormenta20",
@@ -16509,8 +16530,8 @@
         "flags": {},
         "name": "Colosso Supremo",
         "displayName": 0,
-        "width": 4,
-        "height": 4,
+        "width": 6,
+        "height": 6,
         "lockRotation": false,
         "rotation": 0,
         "actorLink": false,
@@ -16562,9 +16583,9 @@
         "sight": {
           "angle": 360,
           "enabled": true,
-          "range": 30,
+          "range": 9,
           "brightness": 1,
-          "visionMode": "basic",
+          "visionMode": "darkvision",
           "color": null,
           "attenuation": 0.1,
           "saturation": 0,
@@ -17093,7 +17114,7 @@
           },
           "luta": {
             "atributo": "for",
-            "outros": 7,
+            "outros": 15,
             "treinado": true,
             "st": false,
             "pda": false,
@@ -17342,7 +17363,7 @@
                     ""
                   ],
                   [
-                    null,
+                    "0",
                     "",
                     ""
                   ]
@@ -17370,7 +17391,7 @@
                 "adaptavel": ""
               }
             ],
-            "criticoM": 19,
+            "criticoM": 20,
             "criticoX": 2,
             "alcance": "short",
             "tipoUso": "sim",
@@ -17577,9 +17598,9 @@
         "sight": {
           "angle": 360,
           "enabled": true,
-          "range": 30,
+          "range": 9,
           "brightness": 1,
-          "visionMode": "basic",
+          "visionMode": "darkvision",
           "color": null,
           "attenuation": 0.1,
           "saturation": 0,
@@ -17747,7 +17768,7 @@
             "value": "",
             "public": ""
           },
-          "raca": "Purista",
+          "raca": "Humano purista",
           "tipo": "hum",
           "divindade": "",
           "equipamento": "",
@@ -18105,7 +18126,7 @@
           },
           "luta": {
             "atributo": "for",
-            "outros": 7,
+            "outros": 9,
             "treinado": true,
             "st": false,
             "pda": false,
@@ -18354,7 +18375,7 @@
                     ""
                   ],
                   [
-                    null,
+                    "0",
                     "",
                     ""
                   ]
@@ -18886,7 +18907,7 @@
         "sight": {
           "angle": 360,
           "enabled": true,
-          "range": 30,
+          "range": 0,
           "brightness": 1,
           "visionMode": "basic",
           "color": null,
@@ -18978,7 +18999,7 @@
           }
         },
         "attributes": {
-          "cd": 20,
+          "cd": 40,
           "pv": {
             "value": 455,
             "min": -500,
@@ -19056,7 +19077,7 @@
             "value": "",
             "public": ""
           },
-          "raca": "Purista",
+          "raca": "Humano purista",
           "tipo": "hum",
           "divindade": "",
           "equipamento": "",
@@ -19390,7 +19411,7 @@
           },
           "luta": {
             "atributo": "for",
-            "outros": 7,
+            "outros": 22,
             "treinado": true,
             "st": false,
             "pda": false,
@@ -19635,7 +19656,7 @@
                     ""
                   ],
                   [
-                    null,
+                    "0",
                     "",
                     ""
                   ]
@@ -19844,10 +19865,10 @@
             "alcance": "none",
             "area": "",
             "resistencia": {
-              "pericia": "",
+              "pericia": "vont",
               "atributo": "",
               "bonus": 0,
-              "txt": ""
+              "txt": "Von CD 40 reduz à metade e evita a condição"
             },
             "rolls": [],
             "tipo": "ability",
@@ -19860,7 +19881,11 @@
             "automationtags": []
           },
           "effects": [],
-          "flags": {},
+          "flags": {
+            "tormenta20-correcoes": {
+              "cd": 40
+            }
+          },
           "_stats": {
             "coreVersion": "14.370",
             "systemId": "tormenta20",
@@ -20074,7 +20099,7 @@
         "sight": {
           "angle": 360,
           "enabled": true,
-          "range": 30,
+          "range": 0,
           "brightness": 1,
           "visionMode": "basic",
           "color": null,
@@ -20245,7 +20270,7 @@
             "public": ""
           },
           "raca": "",
-          "tipo": "mon",
+          "tipo": "hum",
           "divindade": "",
           "equipamento": "",
           "resistencias": "",
@@ -20257,7 +20282,7 @@
           "ataquesad": ""
         },
         "tracos": {
-          "tamanho": "gra",
+          "tamanho": "med",
           "resistencias": {
             "perda": {
               "value": 0,
@@ -20524,7 +20549,7 @@
           },
           "fort": {
             "atributo": "con",
-            "outros": 2,
+            "outros": 0,
             "treinado": false,
             "st": false,
             "pda": false,
@@ -20555,7 +20580,7 @@
           "inic": {
             "atributo": "des",
             "outros": 0,
-            "treinado": true,
+            "treinado": false,
             "st": false,
             "pda": false,
             "size": false,
@@ -20614,8 +20639,8 @@
           },
           "luta": {
             "atributo": "for",
-            "outros": 7,
-            "treinado": true,
+            "outros": 0,
+            "treinado": false,
             "st": false,
             "pda": false,
             "size": false,
@@ -20654,8 +20679,8 @@
           },
           "perc": {
             "atributo": "sab",
-            "outros": 2,
-            "treinado": true,
+            "outros": 0,
+            "treinado": false,
             "st": false,
             "pda": false,
             "size": false,
@@ -20684,7 +20709,7 @@
           },
           "refl": {
             "atributo": "des",
-            "outros": 13,
+            "outros": 0,
             "treinado": false,
             "st": false,
             "pda": false,
@@ -20714,7 +20739,7 @@
           },
           "vont": {
             "atributo": "sab",
-            "outros": 2,
+            "outros": 0,
             "treinado": false,
             "st": false,
             "pda": false,
@@ -20840,8 +20865,8 @@
         "flags": {},
         "name": "Agente do Graath",
         "displayName": 0,
-        "width": 2,
-        "height": 2,
+        "width": 1,
+        "height": 1,
         "lockRotation": false,
         "rotation": 0,
         "actorLink": false,
@@ -20893,7 +20918,7 @@
         "sight": {
           "angle": 360,
           "enabled": true,
-          "range": 30,
+          "range": 0,
           "brightness": 1,
           "visionMode": "basic",
           "color": null,
@@ -21064,7 +21089,7 @@
             "public": ""
           },
           "raca": "",
-          "tipo": "mon",
+          "tipo": "hum",
           "divindade": "",
           "equipamento": "",
           "resistencias": "",
@@ -21076,7 +21101,7 @@
           "ataquesad": ""
         },
         "tracos": {
-          "tamanho": "gra",
+          "tamanho": "med",
           "resistencias": {
             "perda": {
               "value": 0,
@@ -21343,7 +21368,7 @@
           },
           "fort": {
             "atributo": "con",
-            "outros": 2,
+            "outros": 0,
             "treinado": false,
             "st": false,
             "pda": false,
@@ -21374,7 +21399,7 @@
           "inic": {
             "atributo": "des",
             "outros": 0,
-            "treinado": true,
+            "treinado": false,
             "st": false,
             "pda": false,
             "size": false,
@@ -21433,8 +21458,8 @@
           },
           "luta": {
             "atributo": "for",
-            "outros": 7,
-            "treinado": true,
+            "outros": 0,
+            "treinado": false,
             "st": false,
             "pda": false,
             "size": false,
@@ -21473,8 +21498,8 @@
           },
           "perc": {
             "atributo": "sab",
-            "outros": 2,
-            "treinado": true,
+            "outros": 0,
+            "treinado": false,
             "st": false,
             "pda": false,
             "size": false,
@@ -21503,7 +21528,7 @@
           },
           "refl": {
             "atributo": "des",
-            "outros": 13,
+            "outros": 0,
             "treinado": false,
             "st": false,
             "pda": false,
@@ -21533,7 +21558,7 @@
           },
           "vont": {
             "atributo": "sab",
-            "outros": 2,
+            "outros": 0,
             "treinado": false,
             "st": false,
             "pda": false,
@@ -21659,8 +21684,8 @@
         "flags": {},
         "name": "Rei Khilliar Janz",
         "displayName": 0,
-        "width": 2,
-        "height": 2,
+        "width": 1,
+        "height": 1,
         "lockRotation": false,
         "rotation": 0,
         "actorLink": false,
@@ -21712,7 +21737,7 @@
         "sight": {
           "angle": 360,
           "enabled": true,
-          "range": 30,
+          "range": 0,
           "brightness": 1,
           "visionMode": "basic",
           "color": null,

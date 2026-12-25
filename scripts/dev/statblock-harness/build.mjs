@@ -177,7 +177,7 @@ export async function buildActor(block,opts={}){
     const ts=items.filter(i=>i.type==='tesouro'); if(ts.length>3) for(const t of ts.slice(3)) items.splice(items.indexOf(t),1); }
   const tk=opts.token;
   const imgPath=(tk===null||tk===''||tk===undefined&&false)?'icons/svg/mystery-man.svg':(tk&&tk.includes('/'))?`modules/guerra-artoniana-t20/assets/${tk}.webp`:`modules/guerra-artoniana-t20/assets/aventura-${String(opts.adv).padStart(2,'0')}/tokens/${tk||slugN(block.name)}.webp`;
-  const size=s.tracos.tamanho; const dim={min:0.5,peq:0.8,med:1,gra:2,eno:3,col:4}[size]||1;
+  const size=s.tracos.tamanho; const dim={min:0.5,peq:0.8,med:1,gra:2,eno:3,col:6}[size]||1;
   const tok=clone(TOKEN); tok.name=block.name; tok.texture={...(tok.texture||{}),src:imgPath}; tok.width=dim; tok.height=dim; tok.actorLink=false; tok.disposition=-1;
   const actor={_id:rid(),name:block.name,type:'npc',img:imgPath,system:s,items:items.map((i,k)=>({...i,sort:(k+1)*100000})),effects:[],folder:opts.folder||null,sort:0,flags:{},ownership:{default:0},prototypeToken:tok,_stats:{coreVersion:'14.370',systemId:'tormenta20',systemVersion:'1.6.7'}};
   return {actor,log,notes};

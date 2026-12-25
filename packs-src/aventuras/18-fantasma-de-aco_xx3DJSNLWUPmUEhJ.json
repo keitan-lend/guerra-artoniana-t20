@@ -50,7 +50,7 @@
           }
         },
         "attributes": {
-          "cd": 20,
+          "cd": 44,
           "pv": {
             "value": 1000,
             "min": -500,
@@ -130,7 +130,7 @@
             "value": "",
             "public": ""
           },
-          "raca": "Aço",
+          "raca": "Fantasma de aço",
           "tipo": "mon",
           "divindade": "",
           "equipamento": "",
@@ -484,7 +484,7 @@
           },
           "luta": {
             "atributo": "for",
-            "outros": 7,
+            "outros": 23,
             "treinado": true,
             "st": false,
             "pda": false,
@@ -733,7 +733,7 @@
                     ""
                   ],
                   [
-                    null,
+                    "0",
                     "",
                     ""
                   ]
@@ -1209,10 +1209,10 @@
             "alcance": "none",
             "area": "",
             "resistencia": {
-              "pericia": "",
+              "pericia": "refl",
               "atributo": "",
               "bonus": 0,
-              "txt": ""
+              "txt": "Ref CD 44 reduz à metade e evita as chamas"
             },
             "rolls": [],
             "tipo": "ability",
@@ -1225,7 +1225,11 @@
             "automationtags": []
           },
           "effects": [],
-          "flags": {},
+          "flags": {
+            "tormenta20-correcoes": {
+              "cd": 44
+            }
+          },
           "_stats": {
             "coreVersion": "14.370",
             "systemId": "tormenta20",
@@ -1504,9 +1508,9 @@
         "sight": {
           "angle": 360,
           "enabled": true,
-          "range": 30,
+          "range": 9,
           "brightness": 1,
-          "visionMode": "basic",
+          "visionMode": "darkvision",
           "color": null,
           "attenuation": 0.1,
           "saturation": 0,
@@ -1675,7 +1679,7 @@
             "public": ""
           },
           "raca": "",
-          "tipo": "mon",
+          "tipo": "hum",
           "divindade": "",
           "equipamento": "",
           "resistencias": "",
@@ -1687,7 +1691,7 @@
           "ataquesad": ""
         },
         "tracos": {
-          "tamanho": "gra",
+          "tamanho": "med",
           "resistencias": {
             "perda": {
               "value": 0,
@@ -1954,7 +1958,7 @@
           },
           "fort": {
             "atributo": "con",
-            "outros": 2,
+            "outros": 0,
             "treinado": false,
             "st": false,
             "pda": false,
@@ -1985,7 +1989,7 @@
           "inic": {
             "atributo": "des",
             "outros": 0,
-            "treinado": true,
+            "treinado": false,
             "st": false,
             "pda": false,
             "size": false,
@@ -2044,8 +2048,8 @@
           },
           "luta": {
             "atributo": "for",
-            "outros": 7,
-            "treinado": true,
+            "outros": 0,
+            "treinado": false,
             "st": false,
             "pda": false,
             "size": false,
@@ -2084,8 +2088,8 @@
           },
           "perc": {
             "atributo": "sab",
-            "outros": 2,
-            "treinado": true,
+            "outros": 0,
+            "treinado": false,
             "st": false,
             "pda": false,
             "size": false,
@@ -2114,7 +2118,7 @@
           },
           "refl": {
             "atributo": "des",
-            "outros": 13,
+            "outros": 0,
             "treinado": false,
             "st": false,
             "pda": false,
@@ -2144,7 +2148,7 @@
           },
           "vont": {
             "atributo": "sab",
-            "outros": 2,
+            "outros": 0,
             "treinado": false,
             "st": false,
             "pda": false,
@@ -2270,8 +2274,8 @@
         "flags": {},
         "name": "Drannor Divinauta",
         "displayName": 0,
-        "width": 2,
-        "height": 2,
+        "width": 1,
+        "height": 1,
         "lockRotation": false,
         "rotation": 0,
         "actorLink": false,
@@ -2323,7 +2327,7 @@
         "sight": {
           "angle": 360,
           "enabled": true,
-          "range": 30,
+          "range": 0,
           "brightness": 1,
           "visionMode": "basic",
           "color": null,

@@ -476,7 +476,7 @@
           },
           "luta": {
             "atributo": "for",
-            "outros": 7,
+            "outros": 26,
             "treinado": true,
             "st": false,
             "pda": false,
@@ -717,7 +717,7 @@
                     ""
                   ],
                   [
-                    null,
+                    "0",
                     "",
                     ""
                   ]
@@ -2764,7 +2764,7 @@
         "sight": {
           "angle": 360,
           "enabled": true,
-          "range": 30,
+          "range": 0,
           "brightness": 1,
           "visionMode": "basic",
           "color": null,
@@ -2936,7 +2936,7 @@
             "value": "",
             "public": ""
           },
-          "raca": "Média",
+          "raca": "Hobgoblin",
           "tipo": "hum",
           "divindade": "",
           "equipamento": "",
@@ -2949,7 +2949,7 @@
           "ataquesad": "Adaga x2 +44 (2d4+15)."
         },
         "tracos": {
-          "tamanho": "gra",
+          "tamanho": "med",
           "resistencias": {
             "perda": {
               "value": 0,
@@ -3282,7 +3282,7 @@
           },
           "luta": {
             "atributo": "for",
-            "outros": 7,
+            "outros": 26,
             "treinado": true,
             "st": false,
             "pda": false,
@@ -3338,8 +3338,8 @@
           },
           "pont": {
             "atributo": "des",
-            "outros": 0,
-            "treinado": false,
+            "outros": 22,
+            "treinado": true,
             "st": false,
             "pda": false,
             "size": false,
@@ -3482,72 +3482,6 @@
       },
       "items": [
         {
-          "name": "Humanoide",
-          "type": "poder",
-          "img": "systems/tormenta20/icons/poderes/classes/conjuradores/alta-arcana.webp",
-          "effects": [],
-          "folder": null,
-          "sort": 100000,
-          "flags": {},
-          "system": {
-            "description": {
-              "value": "Média",
-              "unidentified": ""
-            },
-            "source": "Tormenta20 — Edição Jogo do Ano, p. 39",
-            "ativacao": {
-              "custo": 0,
-              "qtd": "",
-              "condicao": "",
-              "special": ""
-            },
-            "duracao": {
-              "value": 0,
-              "units": "inst",
-              "special": ""
-            },
-            "range": {
-              "value": null,
-              "units": ""
-            },
-            "efeito": "",
-            "alcance": "none",
-            "area": "",
-            "resistencia": {
-              "pericia": "",
-              "atributo": "sab",
-              "bonus": 0,
-              "txt": ""
-            },
-            "rolls": [],
-            "tipo": "ability",
-            "subtipo": "Arcanista",
-            "chatFlavor": "",
-            "tags": [
-              "Arcanista"
-            ],
-            "origin": "",
-            "chatGif": "",
-            "rolltags": [],
-            "automationtags": []
-          },
-          "ownership": {
-            "default": 0
-          },
-          "_stats": {
-            "coreVersion": "14.370",
-            "systemId": "tormenta20",
-            "systemVersion": "1.6.7",
-            "createdTime": null,
-            "modifiedTime": null,
-            "lastModifiedBy": null,
-            "compendiumSource": null,
-            "duplicateSource": null,
-            "exportSource": null
-          },
-          "_id": "CRpaz4nlRk7zLEEd"
-        },
-        {
           "name": "corpo a corpo, pode fazer",
           "type": "poder",
           "img": "systems/tormenta20/icons/poderes/classes/conjuradores/alta-arcana.webp",
@@ -3660,7 +3594,7 @@
                     ""
                   ],
                   [
-                    null,
+                    "0",
                     "",
                     ""
                   ]
@@ -3811,7 +3745,7 @@
                     ""
                   ],
                   [
-                    null,
+                    "0",
                     "",
                     ""
                   ]
@@ -3913,7 +3847,7 @@
           "_id": "K71uPCZxvc7HCNOZ"
         },
         {
-          "name": "Adaga",
+          "name": "Adaga x2",
           "type": "arma",
           "img": "systems/tormenta20/icons/itens/equipamentos/adaga.webp",
           "effects": [],
@@ -3953,12 +3887,12 @@
                     ""
                   ],
                   [
-                    "luta",
+                    "pont",
                     "",
                     ""
                   ],
                   [
-                    null,
+                    "0",
                     "",
                     ""
                   ]
@@ -3986,7 +3920,7 @@
                 "adaptavel": ""
               }
             ],
-            "criticoM": 19,
+            "criticoM": 20,
             "criticoX": 2,
             "alcance": "short",
             "tipoUso": "sim",
@@ -5258,8 +5192,8 @@
         "flags": {},
         "name": "Maryx Corta-Sangue",
         "displayName": 0,
-        "width": 2,
-        "height": 2,
+        "width": 1,
+        "height": 1,
         "lockRotation": false,
         "rotation": 0,
         "actorLink": false,
@@ -5311,9 +5245,9 @@
         "sight": {
           "angle": 360,
           "enabled": true,
-          "range": 30,
+          "range": 9,
           "brightness": 1,
-          "visionMode": "basic",
+          "visionMode": "darkvision",
           "color": null,
           "attenuation": 0.1,
           "saturation": 0,
@@ -5483,7 +5417,7 @@
             "value": "",
             "public": ""
           },
-          "raca": "Purista",
+          "raca": "Humano purista",
           "tipo": "hum",
           "divindade": "",
           "equipamento": "",
@@ -5840,7 +5774,7 @@
           },
           "luta": {
             "atributo": "for",
-            "outros": 7,
+            "outros": 26,
             "treinado": true,
             "st": false,
             "pda": false,
@@ -6089,7 +6023,7 @@
                     ""
                   ],
                   [
-                    null,
+                    "0",
                     "",
                     ""
                   ]
@@ -6833,9 +6767,9 @@
         "sight": {
           "angle": 360,
           "enabled": true,
-          "range": 30,
+          "range": 9,
           "brightness": 1,
-          "visionMode": "basic",
+          "visionMode": "darkvision",
           "color": null,
           "attenuation": 0.1,
           "saturation": 0,
@@ -7357,7 +7291,7 @@
           },
           "luta": {
             "atributo": "for",
-            "outros": 7,
+            "outros": 10,
             "treinado": true,
             "st": false,
             "pda": false,
@@ -7602,7 +7536,7 @@
                     ""
                   ],
                   [
-                    null,
+                    "0",
                     "",
                     ""
                   ]
@@ -8199,7 +8133,7 @@
         "sight": {
           "angle": 360,
           "enabled": true,
-          "range": 30,
+          "range": 0,
           "brightness": 1,
           "visionMode": "basic",
           "color": null,
@@ -8369,7 +8303,7 @@
             "value": "",
             "public": ""
           },
-          "raca": "Purista",
+          "raca": "Humano purista",
           "tipo": "hum",
           "divindade": "",
           "equipamento": "",
@@ -8731,7 +8665,7 @@
           },
           "luta": {
             "atributo": "for",
-            "outros": 7,
+            "outros": 16,
             "treinado": true,
             "st": false,
             "pda": false,
@@ -8980,7 +8914,7 @@
                     ""
                   ],
                   [
-                    null,
+                    "0",
                     "",
                     ""
                   ]
@@ -9512,7 +9446,7 @@
         "sight": {
           "angle": 360,
           "enabled": true,
-          "range": 30,
+          "range": 0,
           "brightness": 1,
           "visionMode": "basic",
           "color": null,
@@ -9683,7 +9617,7 @@
             "public": ""
           },
           "raca": "",
-          "tipo": "mon",
+          "tipo": "hum",
           "divindade": "",
           "equipamento": "",
           "resistencias": "",
@@ -9695,7 +9629,7 @@
           "ataquesad": ""
         },
         "tracos": {
-          "tamanho": "gra",
+          "tamanho": "med",
           "resistencias": {
             "perda": {
               "value": 0,
@@ -9962,7 +9896,7 @@
           },
           "fort": {
             "atributo": "con",
-            "outros": 2,
+            "outros": 0,
             "treinado": false,
             "st": false,
             "pda": false,
@@ -9993,7 +9927,7 @@
           "inic": {
             "atributo": "des",
             "outros": 0,
-            "treinado": true,
+            "treinado": false,
             "st": false,
             "pda": false,
             "size": false,
@@ -10052,8 +9986,8 @@
           },
           "luta": {
             "atributo": "for",
-            "outros": 7,
-            "treinado": true,
+            "outros": 0,
+            "treinado": false,
             "st": false,
             "pda": false,
             "size": false,
@@ -10092,8 +10026,8 @@
           },
           "perc": {
             "atributo": "sab",
-            "outros": 2,
-            "treinado": true,
+            "outros": 0,
+            "treinado": false,
             "st": false,
             "pda": false,
             "size": false,
@@ -10122,7 +10056,7 @@
           },
           "refl": {
             "atributo": "des",
-            "outros": 13,
+            "outros": 0,
             "treinado": false,
             "st": false,
             "pda": false,
@@ -10152,7 +10086,7 @@
           },
           "vont": {
             "atributo": "sab",
-            "outros": 2,
+            "outros": 0,
             "treinado": false,
             "st": false,
             "pda": false,
@@ -10278,8 +10212,8 @@
         "flags": {},
         "name": "Aeripharian",
         "displayName": 0,
-        "width": 2,
-        "height": 2,
+        "width": 1,
+        "height": 1,
         "lockRotation": false,
         "rotation": 0,
         "actorLink": false,
@@ -10331,7 +10265,7 @@
         "sight": {
           "angle": 360,
           "enabled": true,
-          "range": 30,
+          "range": 0,
           "brightness": 1,
           "visionMode": "basic",
           "color": null,

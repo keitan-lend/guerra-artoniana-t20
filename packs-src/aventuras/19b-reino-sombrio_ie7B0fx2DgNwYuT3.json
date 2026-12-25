@@ -50,7 +50,7 @@
           }
         },
         "attributes": {
-          "cd": 20,
+          "cd": 38,
           "pv": {
             "value": 690,
             "min": -500,
@@ -130,8 +130,8 @@
             "value": "",
             "public": ""
           },
-          "raca": "Morto-vivo",
-          "tipo": "mon",
+          "raca": "",
+          "tipo": "mor",
           "divindade": "",
           "equipamento": "",
           "resistencias": "fortificação 25%, incorpóreo; redução de dano 20/luz; vulnerabilidade a fogo",
@@ -248,7 +248,7 @@
               "value": 0,
               "base": 0,
               "bonus": [],
-              "imunidade": false,
+              "imunidade": true,
               "vulnerabilidade": false,
               "excecao": 0,
               "danoPorDado": false
@@ -264,7 +264,12 @@
             }
           },
           "ic": {
-            "value": [],
+            "value": [
+              "cansaco",
+              "metabolismo",
+              "trevas",
+              "veneno"
+            ],
             "custom": ""
           },
           "idiomas": {
@@ -488,7 +493,7 @@
           },
           "luta": {
             "atributo": "for",
-            "outros": 7,
+            "outros": 19,
             "treinado": true,
             "st": false,
             "pda": false,
@@ -733,7 +738,7 @@
                     ""
                   ],
                   [
-                    null,
+                    "0",
                     "",
                     ""
                   ]
@@ -765,7 +770,7 @@
                 "adaptavel": ""
               }
             ],
-            "criticoM": 19,
+            "criticoM": 20,
             "criticoX": 2,
             "alcance": "short",
             "tipoUso": "sim",
@@ -937,10 +942,10 @@
             "alcance": "none",
             "area": "",
             "resistencia": {
-              "pericia": "",
+              "pericia": "refl",
               "atributo": "",
               "bonus": 0,
-              "txt": ""
+              "txt": "Ref CD 38 reduz à metade e evita a condição"
             },
             "rolls": [],
             "tipo": "ability",
@@ -953,7 +958,11 @@
             "automationtags": []
           },
           "effects": [],
-          "flags": {},
+          "flags": {
+            "tormenta20-correcoes": {
+              "cd": 38
+            }
+          },
           "_stats": {
             "coreVersion": "14.370",
             "systemId": "tormenta20",
@@ -978,7 +987,7 @@
           "img": "systems/tormenta20/icons/poderes/combate.webp",
           "system": {
             "description": {
-              "value": "<p>O entessombra percorre até o dobro do seu deslocamento. Ele pode passar pelo espaço ocupado de quaisquer inimigos menores que ele, mas não pode passar duas vezes pelo mesmo espaço. Criaturas atravessadas desta forma sofrem 4d8+10 pontos de dano de frio, mais 4d8+10 pontos de dano de trevas, e ficam abaladas (Ref CD 38 reduz à metade e evita a condição).</p>",
+              "value": "<p>O entessombra percorre até o dobro do seu deslocamento. Ele pode passar pelo espaço ocupado de quaisquer inimigos menores que ele, mas não pode passar duas vezes pelo mesmo espaço. Criaturas atravessadas desta forma sofrem 4d8+10 pontos de dano de frio, mais 4d8+10 pontos de dano de trevas, e ficam abaladas (Ref CD 38 reduz à metade e evita a condição). Recarga (movimento).</p>",
               "unidentified": ""
             },
             "source": "",
@@ -1002,10 +1011,10 @@
             "alcance": "none",
             "area": "",
             "resistencia": {
-              "pericia": "",
+              "pericia": "refl",
               "atributo": "",
               "bonus": 0,
-              "txt": ""
+              "txt": "Ref CD 38 reduz à metade e evita a condição"
             },
             "rolls": [],
             "tipo": "ability",
@@ -1018,7 +1027,11 @@
             "automationtags": []
           },
           "effects": [],
-          "flags": {},
+          "flags": {
+            "tormenta20-correcoes": {
+              "cd": 38
+            }
+          },
           "_stats": {
             "coreVersion": "14.370",
             "systemId": "tormenta20",
@@ -1033,71 +1046,6 @@
           "_id": "X5ab9XCyP7TEzj3U",
           "folder": null,
           "sort": 400000,
-          "ownership": {
-            "default": 0
-          }
-        },
-        {
-          "name": "Recarga",
-          "type": "poder",
-          "img": "systems/tormenta20/icons/poderes/combate.webp",
-          "system": {
-            "description": {
-              "value": "<p>.</p>",
-              "unidentified": ""
-            },
-            "source": "",
-            "ativacao": {
-              "execucao": "move",
-              "custo": 0,
-              "qtd": "",
-              "condicao": "",
-              "special": ""
-            },
-            "duracao": {
-              "value": 0,
-              "units": "inst",
-              "special": ""
-            },
-            "range": {
-              "value": null,
-              "units": ""
-            },
-            "efeito": "",
-            "alcance": "none",
-            "area": "",
-            "resistencia": {
-              "pericia": "",
-              "atributo": "",
-              "bonus": 0,
-              "txt": ""
-            },
-            "rolls": [],
-            "tipo": "ability",
-            "subtipo": "",
-            "origin": "",
-            "tags": [],
-            "chatFlavor": "",
-            "chatGif": "",
-            "rolltags": [],
-            "automationtags": []
-          },
-          "effects": [],
-          "flags": {},
-          "_stats": {
-            "coreVersion": "14.370",
-            "systemId": "tormenta20",
-            "systemVersion": "1.6.7",
-            "createdTime": null,
-            "modifiedTime": null,
-            "lastModifiedBy": null,
-            "compendiumSource": null,
-            "duplicateSource": null,
-            "exportSource": null
-          },
-          "_id": "PUBE0ravOfsnpVFM",
-          "folder": null,
-          "sort": 500000,
           "ownership": {
             "default": 0
           }
@@ -1232,9 +1180,9 @@
         "sight": {
           "angle": 360,
           "enabled": true,
-          "range": 30,
+          "range": 9,
           "brightness": 1,
-          "visionMode": "basic",
+          "visionMode": "darkvision",
           "color": null,
           "attenuation": 0.1,
           "saturation": 0,
@@ -1405,7 +1353,7 @@
             "public": ""
           },
           "raca": "Bando",
-          "tipo": "mon",
+          "tipo": "mor",
           "divindade": "",
           "equipamento": "",
           "resistencias": "redução de corte, frio e perfuração 5; redução de dano 5",
@@ -1522,7 +1470,7 @@
               "value": 0,
               "base": 0,
               "bonus": [],
-              "imunidade": false,
+              "imunidade": true,
               "vulnerabilidade": false,
               "excecao": 0,
               "danoPorDado": false
@@ -1538,7 +1486,12 @@
             }
           },
           "ic": {
-            "value": [],
+            "value": [
+              "cansaco",
+              "metabolismo",
+              "trevas",
+              "veneno"
+            ],
             "custom": ""
           },
           "idiomas": {
@@ -1766,7 +1719,7 @@
           },
           "luta": {
             "atributo": "for",
-            "outros": 7,
+            "outros": 22,
             "treinado": true,
             "st": false,
             "pda": false,
@@ -2015,7 +1968,7 @@
                     ""
                   ],
                   [
-                    null,
+                    "0",
                     "",
                     ""
                   ]
@@ -2401,9 +2354,9 @@
         "sight": {
           "angle": 360,
           "enabled": true,
-          "range": 30,
+          "range": 9,
           "brightness": 1,
-          "visionMode": "basic",
+          "visionMode": "darkvision",
           "color": null,
           "attenuation": 0.1,
           "saturation": 0,
@@ -2573,8 +2526,8 @@
             "value": "",
             "public": ""
           },
-          "raca": "Morto-vivo",
-          "tipo": "mon",
+          "raca": "",
+          "tipo": "mor",
           "divindade": "",
           "equipamento": "",
           "resistencias": "",
@@ -2691,7 +2644,7 @@
               "value": 0,
               "base": 0,
               "bonus": [],
-              "imunidade": false,
+              "imunidade": true,
               "vulnerabilidade": false,
               "excecao": 0,
               "danoPorDado": false
@@ -2707,7 +2660,12 @@
             }
           },
           "ic": {
-            "value": [],
+            "value": [
+              "cansaco",
+              "metabolismo",
+              "trevas",
+              "veneno"
+            ],
             "custom": ""
           },
           "idiomas": {
@@ -2935,7 +2893,7 @@
           },
           "luta": {
             "atributo": "for",
-            "outros": 7,
+            "outros": 34,
             "treinado": true,
             "st": false,
             "pda": false,
@@ -3184,7 +3142,7 @@
                     ""
                   ],
                   [
-                    null,
+                    "0",
                     "",
                     ""
                   ]
@@ -3212,7 +3170,7 @@
                 "adaptavel": ""
               }
             ],
-            "criticoM": 19,
+            "criticoM": 20,
             "criticoX": 2,
             "alcance": "short",
             "tipoUso": "sim",
@@ -3496,8 +3454,8 @@
         "flags": {},
         "name": "Horda Zumbi",
         "displayName": 0,
-        "width": 4,
-        "height": 4,
+        "width": 6,
+        "height": 6,
         "lockRotation": false,
         "rotation": 0,
         "actorLink": false,
@@ -3549,9 +3507,9 @@
         "sight": {
           "angle": 360,
           "enabled": true,
-          "range": 30,
+          "range": 9,
           "brightness": 1,
-          "visionMode": "basic",
+          "visionMode": "darkvision",
           "color": null,
           "attenuation": 0.1,
           "saturation": 0,
@@ -3641,7 +3599,7 @@
           }
         },
         "attributes": {
-          "cd": 20,
+          "cd": 38,
           "pv": {
             "value": 720,
             "min": -500,
@@ -3722,8 +3680,8 @@
             "value": "",
             "public": ""
           },
-          "raca": "Morto-vivo",
-          "tipo": "mon",
+          "raca": "",
+          "tipo": "mor",
           "divindade": "",
           "equipamento": "",
           "resistencias": "imunidade a atordoado, metamorfose e paralisia; redução de dano 15/luz",
@@ -3840,7 +3798,7 @@
               "value": 0,
               "base": 0,
               "bonus": [],
-              "imunidade": false,
+              "imunidade": true,
               "vulnerabilidade": false,
               "excecao": 0,
               "danoPorDado": false
@@ -3858,7 +3816,11 @@
           "ic": {
             "value": [
               "atordoado",
-              "metamorfose"
+              "metamorfose",
+              "cansaco",
+              "metabolismo",
+              "trevas",
+              "veneno"
             ],
             "custom": ""
           },
@@ -4083,7 +4045,7 @@
           },
           "luta": {
             "atributo": "for",
-            "outros": 7,
+            "outros": 13,
             "treinado": true,
             "st": false,
             "pda": false,
@@ -4332,7 +4294,7 @@
                     ""
                   ],
                   [
-                    null,
+                    "0",
                     "",
                     ""
                   ]
@@ -4483,7 +4445,7 @@
                     ""
                   ],
                   [
-                    null,
+                    "0",
                     "",
                     ""
                   ]
@@ -4659,7 +4621,7 @@
           "img": "systems/tormenta20/icons/poderes/ameacas/sopro-gas.webp",
           "system": {
             "description": {
-              "value": "<p>Cada criatura em um cone de 15m sofre 15d12 pontos de dano de trevas e fica debilitada e esmorecida (Ref CD 38 reduz à metade e diminui para fraca e frustrada).</p>",
+              "value": "<p>Cada criatura em um cone de 15m sofre 15d12 pontos de dano de trevas e fica debilitada e esmorecida (Ref CD 38 reduz à metade e diminui para fraca e frustrada). Recarga (movimento).</p>",
               "unidentified": ""
             },
             "source": "",
@@ -4683,10 +4645,10 @@
             "alcance": "none",
             "area": "cubo 3m de lado",
             "resistencia": {
-              "pericia": "",
+              "pericia": "refl",
               "atributo": "",
               "bonus": 0,
-              "txt": "Reflexos Metade"
+              "txt": "Ref CD 38 reduz à metade e diminui para fraca e frustrada"
             },
             "rolls": [
               {
@@ -4774,7 +4736,11 @@
               }
             }
           ],
-          "flags": {},
+          "flags": {
+            "tormenta20-correcoes": {
+              "cd": 38
+            }
+          },
           "_stats": {
             "coreVersion": "14.370",
             "systemId": "tormenta20",
@@ -4789,71 +4755,6 @@
           "_id": "HhzWL99LJkkUKpd4",
           "folder": null,
           "sort": 400000,
-          "ownership": {
-            "default": 0
-          }
-        },
-        {
-          "name": "Recarga",
-          "type": "poder",
-          "img": "systems/tormenta20/icons/poderes/combate.webp",
-          "system": {
-            "description": {
-              "value": "<p>.</p>",
-              "unidentified": ""
-            },
-            "source": "",
-            "ativacao": {
-              "execucao": "move",
-              "custo": 0,
-              "qtd": "",
-              "condicao": "",
-              "special": ""
-            },
-            "duracao": {
-              "value": 0,
-              "units": "inst",
-              "special": ""
-            },
-            "range": {
-              "value": null,
-              "units": ""
-            },
-            "efeito": "",
-            "alcance": "none",
-            "area": "",
-            "resistencia": {
-              "pericia": "",
-              "atributo": "",
-              "bonus": 0,
-              "txt": ""
-            },
-            "rolls": [],
-            "tipo": "ability",
-            "subtipo": "",
-            "origin": "",
-            "tags": [],
-            "chatFlavor": "",
-            "chatGif": "",
-            "rolltags": [],
-            "automationtags": []
-          },
-          "effects": [],
-          "flags": {},
-          "_stats": {
-            "coreVersion": "14.370",
-            "systemId": "tormenta20",
-            "systemVersion": "1.6.7",
-            "createdTime": null,
-            "modifiedTime": null,
-            "lastModifiedBy": null,
-            "compendiumSource": null,
-            "duplicateSource": null,
-            "exportSource": null
-          },
-          "_id": "GMr6RMwFHl7Pz8WJ",
-          "folder": null,
-          "sort": 500000,
           "ownership": {
             "default": 0
           }
@@ -5053,15 +4954,20 @@
         "sight": {
           "angle": 360,
           "enabled": true,
-          "range": 30,
+          "range": 9,
           "brightness": 1,
-          "visionMode": "basic",
+          "visionMode": "darkvision",
           "color": null,
           "attenuation": 0.1,
           "saturation": 0,
           "contrast": 0
         },
-        "detectionModes": {},
+        "detectionModes": {
+          "senseAll": {
+            "enabled": true,
+            "range": 9
+          }
+        },
         "appendNumber": false,
         "prependAdjective": false,
         "occludable": {
@@ -5223,8 +5129,8 @@
             "value": "",
             "public": ""
           },
-          "raca": "Média",
-          "tipo": "mon",
+          "raca": "Vampira",
+          "tipo": "mor",
           "divindade": "",
           "equipamento": "",
           "resistencias": "cura acelerada 50, imu-nidade a encantamento, RD 20/luz; resistência a magia +5",
@@ -5236,7 +5142,7 @@
           "ataquesad": ""
         },
         "tracos": {
-          "tamanho": "gra",
+          "tamanho": "med",
           "resistencias": {
             "perda": {
               "value": 0,
@@ -5341,7 +5247,7 @@
               "value": 0,
               "base": 0,
               "bonus": [],
-              "imunidade": false,
+              "imunidade": true,
               "vulnerabilidade": false,
               "excecao": 0,
               "danoPorDado": false
@@ -5357,7 +5263,12 @@
             }
           },
           "ic": {
-            "value": [],
+            "value": [
+              "cansaco",
+              "metabolismo",
+              "trevas",
+              "veneno"
+            ],
             "custom": ""
           },
           "idiomas": {
@@ -5561,7 +5472,7 @@
           },
           "luta": {
             "atributo": "for",
-            "outros": 7,
+            "outros": 35,
             "treinado": true,
             "st": false,
             "pda": false,
@@ -5761,72 +5672,6 @@
       },
       "items": [
         {
-          "name": "Morto-vivo",
-          "type": "poder",
-          "img": "systems/tormenta20/icons/poderes/classes/conjuradores/alta-arcana.webp",
-          "effects": [],
-          "folder": null,
-          "sort": 100000,
-          "flags": {},
-          "system": {
-            "description": {
-              "value": "Média",
-              "unidentified": ""
-            },
-            "source": "Tormenta20 — Edição Jogo do Ano, p. 39",
-            "ativacao": {
-              "custo": 0,
-              "qtd": "",
-              "condicao": "",
-              "special": ""
-            },
-            "duracao": {
-              "value": 0,
-              "units": "inst",
-              "special": ""
-            },
-            "range": {
-              "value": null,
-              "units": ""
-            },
-            "efeito": "",
-            "alcance": "none",
-            "area": "",
-            "resistencia": {
-              "pericia": "",
-              "atributo": "sab",
-              "bonus": 0,
-              "txt": ""
-            },
-            "rolls": [],
-            "tipo": "ability",
-            "subtipo": "Arcanista",
-            "chatFlavor": "",
-            "tags": [
-              "Arcanista"
-            ],
-            "origin": "",
-            "chatGif": "",
-            "rolltags": [],
-            "automationtags": []
-          },
-          "ownership": {
-            "default": 0
-          },
-          "_stats": {
-            "coreVersion": "14.370",
-            "systemId": "tormenta20",
-            "systemVersion": "1.6.7",
-            "createdTime": null,
-            "modifiedTime": null,
-            "lastModifiedBy": null,
-            "compendiumSource": null,
-            "duplicateSource": null,
-            "exportSource": null
-          },
-          "_id": "rcS13WSbuduGQea5"
-        },
-        {
           "name": "Lâmina de sangue x2",
           "type": "arma",
           "img": "systems/tormenta20/icons/itens/equipamentos/adaga.webp",
@@ -5872,7 +5717,7 @@
                     ""
                   ],
                   [
-                    null,
+                    "0",
                     "",
                     ""
                   ]
@@ -6023,7 +5868,7 @@
                     ""
                   ],
                   [
-                    null,
+                    "-2",
                     "",
                     ""
                   ]
@@ -6051,7 +5896,7 @@
                 "adaptavel": ""
               }
             ],
-            "criticoM": 19,
+            "criticoM": 20,
             "criticoX": 2,
             "alcance": "short",
             "tipoUso": "sim",
@@ -6129,7 +5974,7 @@
           "_id": "nmJiogs5eXtw1Z8A"
         },
         {
-          "name": "Garra +55 (4d6+40, 19) e",
+          "name": "Garra",
           "type": "arma",
           "img": "systems/tormenta20/icons/itens/equipamentos/adaga.webp",
           "effects": [],
@@ -6174,7 +6019,7 @@
                     ""
                   ],
                   [
-                    null,
+                    "-2",
                     "",
                     ""
                   ]
@@ -6188,7 +6033,7 @@
                 "type": "dano",
                 "parts": [
                   [
-                    "4d8+40",
+                    "4d6+40",
                     "perfuracao",
                     "weapon"
                   ],
@@ -7087,8 +6932,8 @@
         "flags": {},
         "name": "Shivara das Trevas",
         "displayName": 0,
-        "width": 2,
-        "height": 2,
+        "width": 1,
+        "height": 1,
         "lockRotation": false,
         "rotation": 0,
         "actorLink": false,
@@ -7140,7 +6985,7 @@
         "sight": {
           "angle": 360,
           "enabled": true,
-          "range": 30,
+          "range": 0,
           "brightness": 1,
           "visionMode": "basic",
           "color": null,
@@ -7313,7 +7158,7 @@
             "public": ""
           },
           "raca": "Bando",
-          "tipo": "mon",
+          "tipo": "mor",
           "divindade": "",
           "equipamento": "",
           "resistencias": "redução de corte, frio e perfuração 5",
@@ -7430,7 +7275,7 @@
               "value": 0,
               "base": 0,
               "bonus": [],
-              "imunidade": false,
+              "imunidade": true,
               "vulnerabilidade": false,
               "excecao": 0,
               "danoPorDado": false
@@ -7446,7 +7291,12 @@
             }
           },
           "ic": {
-            "value": [],
+            "value": [
+              "cansaco",
+              "metabolismo",
+              "trevas",
+              "veneno"
+            ],
             "custom": ""
           },
           "idiomas": {
@@ -7674,7 +7524,7 @@
           },
           "luta": {
             "atributo": "for",
-            "outros": 7,
+            "outros": 14,
             "treinado": true,
             "st": false,
             "pda": false,
@@ -7923,7 +7773,7 @@
                     ""
                   ],
                   [
-                    null,
+                    "0",
                     "",
                     ""
                   ]
@@ -8154,9 +8004,9 @@
         "sight": {
           "angle": 360,
           "enabled": true,
-          "range": 30,
+          "range": 9,
           "brightness": 1,
-          "visionMode": "basic",
+          "visionMode": "darkvision",
           "color": null,
           "attenuation": 0.1,
           "saturation": 0,
@@ -8682,7 +8532,7 @@
           },
           "luta": {
             "atributo": "for",
-            "outros": 7,
+            "outros": 15,
             "treinado": true,
             "st": false,
             "pda": false,
@@ -8927,7 +8777,7 @@
                     ""
                   ],
                   [
-                    null,
+                    "0",
                     "",
                     ""
                   ]
@@ -10499,7 +10349,7 @@
         "sight": {
           "angle": 360,
           "enabled": true,
-          "range": 30,
+          "range": 0,
           "brightness": 1,
           "visionMode": "basic",
           "color": null,
@@ -10591,7 +10441,7 @@
           }
         },
         "attributes": {
-          "cd": 20,
+          "cd": 29,
           "pv": {
             "value": 550,
             "min": -500,
@@ -10669,8 +10519,8 @@
             "value": "",
             "public": ""
           },
-          "raca": "Morto-vivo",
-          "tipo": "mon",
+          "raca": "",
+          "tipo": "mor",
           "divindade": "",
           "equipamento": "",
           "resistencias": "cura acelerada 10; redução de dano 10/luz.",
@@ -10787,7 +10637,7 @@
               "value": 0,
               "base": 0,
               "bonus": [],
-              "imunidade": false,
+              "imunidade": true,
               "vulnerabilidade": false,
               "excecao": 0,
               "danoPorDado": false
@@ -10803,7 +10653,12 @@
             }
           },
           "ic": {
-            "value": [],
+            "value": [
+              "cansaco",
+              "metabolismo",
+              "trevas",
+              "veneno"
+            ],
             "custom": ""
           },
           "idiomas": {
@@ -11019,7 +10874,7 @@
           },
           "luta": {
             "atributo": "for",
-            "outros": 7,
+            "outros": 20,
             "treinado": true,
             "st": false,
             "pda": false,
@@ -11264,7 +11119,7 @@
                     ""
                   ],
                   [
-                    null,
+                    "0",
                     "",
                     ""
                   ]
@@ -11411,7 +11266,7 @@
                     ""
                   ],
                   [
-                    null,
+                    "0",
                     "",
                     ""
                   ]
@@ -11443,7 +11298,7 @@
                 "adaptavel": ""
               }
             ],
-            "criticoM": 19,
+            "criticoM": 20,
             "criticoX": 2,
             "alcance": "short",
             "tipoUso": "sim",
@@ -11627,10 +11482,10 @@
             "alcance": "none",
             "area": "",
             "resistencia": {
-              "pericia": "",
+              "pericia": "vont",
               "atributo": "",
               "bonus": 0,
-              "txt": ""
+              "txt": "Von CD 29 evita"
             },
             "rolls": [],
             "tipo": "ability",
@@ -11643,7 +11498,11 @@
             "automationtags": []
           },
           "effects": [],
-          "flags": {},
+          "flags": {
+            "tormenta20-correcoes": {
+              "cd": 29
+            }
+          },
           "_stats": {
             "coreVersion": "14.370",
             "systemId": "tormenta20",
@@ -12051,7 +11910,7 @@
         "sight": {
           "angle": 360,
           "enabled": true,
-          "range": 30,
+          "range": 0,
           "brightness": 1,
           "visionMode": "basic",
           "color": null,

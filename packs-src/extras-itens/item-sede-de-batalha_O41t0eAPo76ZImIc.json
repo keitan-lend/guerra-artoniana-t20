@@ -1,0 +1,66 @@
+{
+  "name": "Sede de Batalha",
+  "type": "poder",
+  "img": "icons/svg/combat.svg",
+  "effects": [],
+  "flags": {},
+  "system": {
+    "description": {
+      "value": "<p>Em combate, você ganha 1 PM temporário no início de cada turno seu, até um máximo por cena igual ao seu nível. Combate é qualquer situação de violência real; luta controlada contra um amigo não conta.</p>",
+      "unidentified": ""
+    },
+    "source": "Guerra Artoniana, p. 12",
+    "ativacao": {
+      "execucao": "passive",
+      "custo": 0,
+      "qtd": "",
+      "condicao": "",
+      "special": ""
+    },
+    "duracao": {
+      "value": 0,
+      "units": "inst",
+      "special": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+      "pericia": "",
+      "atributo": "",
+      "bonus": 0,
+      "txt": ""
+    },
+    "rolls": [],
+    "tipo": "concedido",
+    "subtipo": "",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [],
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+  },
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "folder": "WoK8hmk2vziM6b8Q",
+  "ownership": {
+    "default": 0
+  },
+  "sort": 390000,
+  "_id": "O41t0eAPo76ZImIc",
+  "_key": "!items!O41t0eAPo76ZImIc"
+}

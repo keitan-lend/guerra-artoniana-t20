@@ -50,7 +50,7 @@
           }
         },
         "attributes": {
-          "cd": 20,
+          "cd": 52,
           "pv": {
             "value": 1150,
             "min": -500,
@@ -485,7 +485,7 @@
           },
           "luta": {
             "atributo": "for",
-            "outros": 7,
+            "outros": 27,
             "treinado": true,
             "st": false,
             "pda": false,
@@ -734,7 +734,7 @@
                     ""
                   ],
                   [
-                    null,
+                    "0",
                     "",
                     ""
                   ]
@@ -882,7 +882,7 @@
                     ""
                   ],
                   [
-                    null,
+                    "-2",
                     "",
                     ""
                   ]
@@ -910,7 +910,7 @@
                 "adaptavel": ""
               }
             ],
-            "criticoM": 19,
+            "criticoM": 20,
             "criticoX": 3,
             "alcance": "short",
             "tipoUso": "sim",
@@ -1033,7 +1033,7 @@
                     ""
                   ],
                   [
-                    null,
+                    "-2",
                     "",
                     ""
                   ]
@@ -1047,7 +1047,7 @@
                 "type": "dano",
                 "parts": [
                   [
-                    "4d12+30x3",
+                    "4d12+30",
                     "perfuracao",
                     "weapon"
                   ],
@@ -1062,7 +1062,7 @@
                 "adaptavel": ""
               }
             ],
-            "criticoM": 19,
+            "criticoM": 20,
             "criticoX": 2,
             "alcance": "short",
             "tipoUso": "sim",
@@ -1492,10 +1492,10 @@
             "alcance": "none",
             "area": "",
             "resistencia": {
-              "pericia": "",
+              "pericia": "fort",
               "atributo": "",
               "bonus": 0,
-              "txt": ""
+              "txt": "Fort CD 52 reduz para 1 rodada"
             },
             "rolls": [],
             "tipo": "ability",
@@ -1508,7 +1508,11 @@
             "automationtags": []
           },
           "effects": [],
-          "flags": {},
+          "flags": {
+            "tormenta20-correcoes": {
+              "cd": 52
+            }
+          },
           "_stats": {
             "coreVersion": "14.370",
             "systemId": "tormenta20",
@@ -1592,15 +1596,20 @@
         "sight": {
           "angle": 360,
           "enabled": true,
-          "range": 30,
+          "range": 9,
           "brightness": 1,
-          "visionMode": "basic",
+          "visionMode": "darkvision",
           "color": null,
           "attenuation": 0.1,
           "saturation": 0,
           "contrast": 0
         },
-        "detectionModes": {},
+        "detectionModes": {
+          "senseAll": {
+            "enabled": true,
+            "range": 9
+          }
+        },
         "appendNumber": false,
         "prependAdjective": false,
         "occludable": {
@@ -1684,7 +1693,7 @@
           }
         },
         "attributes": {
-          "cd": 20,
+          "cd": 24,
           "pv": {
             "value": 58,
             "min": -500,
@@ -2124,7 +2133,7 @@
           },
           "luta": {
             "atributo": "for",
-            "outros": 7,
+            "outros": 13,
             "treinado": true,
             "st": false,
             "pda": false,
@@ -2377,7 +2386,7 @@
                     ""
                   ],
                   [
-                    null,
+                    "0",
                     "",
                     ""
                   ]
@@ -2525,7 +2534,7 @@
                     ""
                   ],
                   [
-                    null,
+                    "0",
                     "",
                     ""
                   ]
@@ -2553,7 +2562,7 @@
                 "adaptavel": ""
               }
             ],
-            "criticoM": 19,
+            "criticoM": 20,
             "criticoX": 2,
             "alcance": "short",
             "tipoUso": "sim",
@@ -2676,7 +2685,7 @@
                     ""
                   ],
                   [
-                    null,
+                    "0",
                     "",
                     ""
                   ]
@@ -2705,7 +2714,7 @@
                 "adaptavel": ""
               }
             ],
-            "criticoM": 19,
+            "criticoM": 20,
             "criticoX": 2,
             "alcance": "short",
             "tipoUso": "sim",
@@ -2783,12 +2792,12 @@
           "_id": "6f0Pq6xCyGjiCpSX"
         },
         {
-          "name": "Agarrar Aprimorado Pinças",
+          "name": "Agarrar Aprimorado",
           "type": "poder",
           "img": "systems/tormenta20/icons/poderes/combate.webp",
           "system": {
             "description": {
-              "value": "<p>.</p>",
+              "value": "<p>Pinças.</p>",
               "unidentified": ""
             },
             "source": "",
@@ -2877,10 +2886,10 @@
             "alcance": "none",
             "area": "",
             "resistencia": {
-              "pericia": "",
+              "pericia": "fort",
               "atributo": "",
               "bonus": 0,
-              "txt": ""
+              "txt": "Fort CD 24 reduz a duração para uma rodada"
             },
             "rolls": [],
             "tipo": "ability",
@@ -2893,7 +2902,11 @@
             "automationtags": []
           },
           "effects": [],
-          "flags": {},
+          "flags": {
+            "tormenta20-correcoes": {
+              "cd": 24
+            }
+          },
           "_stats": {
             "coreVersion": "14.370",
             "systemId": "tormenta20",
@@ -2977,9 +2990,9 @@
         "sight": {
           "angle": 360,
           "enabled": true,
-          "range": 30,
+          "range": 9,
           "brightness": 1,
-          "visionMode": "basic",
+          "visionMode": "darkvision",
           "color": null,
           "attenuation": 0.1,
           "saturation": 0,
@@ -3069,7 +3082,7 @@
           }
         },
         "attributes": {
-          "cd": 20,
+          "cd": 44,
           "pv": {
             "value": 1010,
             "min": -500,
@@ -3508,7 +3521,7 @@
           },
           "luta": {
             "atributo": "for",
-            "outros": 7,
+            "outros": 24,
             "treinado": true,
             "st": false,
             "pda": false,
@@ -3753,7 +3766,7 @@
                     ""
                   ],
                   [
-                    null,
+                    "0",
                     "",
                     ""
                   ]
@@ -3781,7 +3794,7 @@
                 "adaptavel": ""
               }
             ],
-            "criticoM": 19,
+            "criticoM": 20,
             "criticoX": 3,
             "alcance": "short",
             "tipoUso": "sim",
@@ -4143,10 +4156,10 @@
             "alcance": "none",
             "area": "",
             "resistencia": {
-              "pericia": "",
+              "pericia": "fort",
               "atributo": "",
               "bonus": 0,
-              "txt": ""
+              "txt": "Fort CD 44 reduz à metade e evita a condição"
             },
             "rolls": [],
             "tipo": "ability",
@@ -4159,7 +4172,11 @@
             "automationtags": []
           },
           "effects": [],
-          "flags": {},
+          "flags": {
+            "tormenta20-correcoes": {
+              "cd": 44
+            }
+          },
           "_stats": {
             "coreVersion": "14.370",
             "systemId": "tormenta20",
@@ -4243,7 +4260,7 @@
         "sight": {
           "angle": 360,
           "enabled": true,
-          "range": 30,
+          "range": 0,
           "brightness": 1,
           "visionMode": "basic",
           "color": null,
@@ -4769,7 +4786,7 @@
           },
           "luta": {
             "atributo": "for",
-            "outros": 7,
+            "outros": 30,
             "treinado": true,
             "st": false,
             "pda": false,
@@ -5010,7 +5027,7 @@
                     ""
                   ],
                   [
-                    null,
+                    "0",
                     "",
                     ""
                   ]
@@ -7633,9 +7650,9 @@
         "sight": {
           "angle": 360,
           "enabled": true,
-          "range": 30,
+          "range": 9,
           "brightness": 1,
-          "visionMode": "basic",
+          "visionMode": "darkvision",
           "color": null,
           "attenuation": 0.1,
           "saturation": 0,
@@ -8169,7 +8186,7 @@
           },
           "luta": {
             "atributo": "for",
-            "outros": 7,
+            "outros": 19,
             "treinado": true,
             "st": false,
             "pda": false,
@@ -8418,7 +8435,7 @@
                     ""
                   ],
                   [
-                    null,
+                    "0",
                     "",
                     ""
                   ]
@@ -8569,7 +8586,7 @@
                     ""
                   ],
                   [
-                    null,
+                    "0",
                     "",
                     ""
                   ]
@@ -8597,7 +8614,7 @@
                 "adaptavel": ""
               }
             ],
-            "criticoM": 19,
+            "criticoM": 20,
             "criticoX": 3,
             "alcance": "short",
             "tipoUso": "sim",
@@ -8949,15 +8966,20 @@
         "sight": {
           "angle": 360,
           "enabled": true,
-          "range": 30,
+          "range": 9,
           "brightness": 1,
-          "visionMode": "basic",
+          "visionMode": "darkvision",
           "color": null,
           "attenuation": 0.1,
           "saturation": 0,
           "contrast": 0
         },
-        "detectionModes": {},
+        "detectionModes": {
+          "senseAll": {
+            "enabled": true,
+            "range": 9
+          }
+        },
         "appendNumber": false,
         "prependAdjective": false,
         "occludable": {
@@ -9471,7 +9493,7 @@
           },
           "luta": {
             "atributo": "for",
-            "outros": 7,
+            "outros": 29,
             "treinado": true,
             "st": false,
             "pda": false,
@@ -9716,7 +9738,7 @@
                     ""
                   ],
                   [
-                    null,
+                    "0",
                     "",
                     ""
                   ]
@@ -9745,7 +9767,7 @@
               }
             ],
             "criticoM": 20,
-            "criticoX": 3,
+            "criticoX": 2,
             "alcance": "",
             "tipoUso": "sim",
             "propriedades": {
@@ -9864,7 +9886,7 @@
                     ""
                   ],
                   [
-                    null,
+                    "-2",
                     "",
                     ""
                   ]
@@ -10270,10 +10292,10 @@
             "alcance": "none",
             "area": "",
             "resistencia": {
-              "pericia": "",
+              "pericia": "refl",
               "atributo": "",
-              "bonus": 0,
-              "txt": ""
+              "bonus": 3,
+              "txt": "Ref CD 47 reduz à metade"
             },
             "rolls": [],
             "tipo": "ability",
@@ -10286,7 +10308,11 @@
             "automationtags": []
           },
           "effects": [],
-          "flags": {},
+          "flags": {
+            "tormenta20-correcoes": {
+              "cd": 47
+            }
+          },
           "_stats": {
             "coreVersion": "14.370",
             "systemId": "tormenta20",
@@ -11876,7 +11902,7 @@
         "sight": {
           "angle": 360,
           "enabled": true,
-          "range": 30,
+          "range": 0,
           "brightness": 1,
           "visionMode": "basic",
           "color": null,

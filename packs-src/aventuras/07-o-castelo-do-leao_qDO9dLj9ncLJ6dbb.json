@@ -489,7 +489,7 @@
           },
           "luta": {
             "atributo": "for",
-            "outros": 7,
+            "outros": 12,
             "treinado": true,
             "st": false,
             "pda": false,
@@ -738,7 +738,7 @@
                     ""
                   ],
                   [
-                    null,
+                    "0",
                     "",
                     ""
                   ]
@@ -766,7 +766,7 @@
                 "adaptavel": ""
               }
             ],
-            "criticoM": 19,
+            "criticoM": 20,
             "criticoX": 2,
             "alcance": "short",
             "tipoUso": "sim",
@@ -1053,9 +1053,9 @@
         "sight": {
           "angle": 360,
           "enabled": true,
-          "range": 30,
+          "range": 9,
           "brightness": 1,
-          "visionMode": "basic",
+          "visionMode": "darkvision",
           "color": null,
           "attenuation": 0.1,
           "saturation": 0,
@@ -1225,7 +1225,7 @@
             "value": "",
             "public": ""
           },
-          "raca": "Média",
+          "raca": "Elfa",
           "tipo": "hum",
           "divindade": "",
           "equipamento": "",
@@ -1238,7 +1238,7 @@
           "ataquesad": "Mosquete +22 (2d8+12, 19/x3, mais 3d6 perfuração)."
         },
         "tracos": {
-          "tamanho": "gra",
+          "tamanho": "med",
           "resistencias": {
             "perda": {
               "value": 0,
@@ -1559,7 +1559,7 @@
           },
           "luta": {
             "atributo": "for",
-            "outros": 7,
+            "outros": 15,
             "treinado": true,
             "st": false,
             "pda": false,
@@ -1621,8 +1621,7 @@
             "pda": false,
             "size": false,
             "custom": false,
-            "label": "",
-            "value": 10
+            "label": ""
           },
           "refl": {
             "value": 10,
@@ -1760,72 +1759,6 @@
       },
       "items": [
         {
-          "name": "Humanoide",
-          "type": "poder",
-          "img": "systems/tormenta20/icons/poderes/classes/conjuradores/alta-arcana.webp",
-          "effects": [],
-          "folder": null,
-          "sort": 100000,
-          "flags": {},
-          "system": {
-            "description": {
-              "value": "Média",
-              "unidentified": ""
-            },
-            "source": "Tormenta20 — Edição Jogo do Ano, p. 39",
-            "ativacao": {
-              "custo": 0,
-              "qtd": "",
-              "condicao": "",
-              "special": ""
-            },
-            "duracao": {
-              "value": 0,
-              "units": "inst",
-              "special": ""
-            },
-            "range": {
-              "value": null,
-              "units": ""
-            },
-            "efeito": "",
-            "alcance": "none",
-            "area": "",
-            "resistencia": {
-              "pericia": "",
-              "atributo": "sab",
-              "bonus": 0,
-              "txt": ""
-            },
-            "rolls": [],
-            "tipo": "ability",
-            "subtipo": "Arcanista",
-            "chatFlavor": "",
-            "tags": [
-              "Arcanista"
-            ],
-            "origin": "",
-            "chatGif": "",
-            "rolltags": [],
-            "automationtags": []
-          },
-          "ownership": {
-            "default": 0
-          },
-          "_stats": {
-            "coreVersion": "14.370",
-            "systemId": "tormenta20",
-            "systemVersion": "1.6.7",
-            "createdTime": null,
-            "modifiedTime": null,
-            "lastModifiedBy": null,
-            "compendiumSource": null,
-            "duplicateSource": null,
-            "exportSource": null
-          },
-          "_id": "ELKvEDM8cKTEzxHY"
-        },
-        {
           "name": "Adaga",
           "type": "arma",
           "img": "systems/tormenta20/icons/itens/equipamentos/adaga.webp",
@@ -1871,7 +1804,7 @@
                     ""
                   ],
                   [
-                    null,
+                    "0",
                     "",
                     ""
                   ]
@@ -2756,8 +2689,8 @@
         "flags": {},
         "name": "Lady Alyssa",
         "displayName": 0,
-        "width": 2,
-        "height": 2,
+        "width": 1,
+        "height": 1,
         "lockRotation": false,
         "rotation": 0,
         "actorLink": false,
@@ -2809,7 +2742,7 @@
         "sight": {
           "angle": 360,
           "enabled": true,
-          "range": 30,
+          "range": 0,
           "brightness": 1,
           "visionMode": "basic",
           "color": null,
@@ -2901,7 +2834,7 @@
           }
         },
         "attributes": {
-          "cd": 20,
+          "cd": 22,
           "pv": {
             "value": 250,
             "min": -500,
@@ -2981,8 +2914,8 @@
             "value": "",
             "public": ""
           },
-          "raca": "Morto-vivo",
-          "tipo": "mon",
+          "raca": "",
+          "tipo": "mor",
           "divindade": "",
           "equipamento": "",
           "resistencias": "redução de corte, frio e perfuração 5",
@@ -3099,7 +3032,7 @@
               "value": 0,
               "base": 0,
               "bonus": [],
-              "imunidade": false,
+              "imunidade": true,
               "vulnerabilidade": false,
               "excecao": 0,
               "danoPorDado": false
@@ -3115,7 +3048,12 @@
             }
           },
           "ic": {
-            "value": [],
+            "value": [
+              "cansaco",
+              "metabolismo",
+              "trevas",
+              "veneno"
+            ],
             "custom": ""
           },
           "idiomas": {
@@ -3343,7 +3281,7 @@
           },
           "luta": {
             "atributo": "for",
-            "outros": 7,
+            "outros": 11,
             "treinado": true,
             "st": false,
             "pda": false,
@@ -3592,7 +3530,7 @@
                     ""
                   ],
                   [
-                    null,
+                    "0",
                     "",
                     ""
                   ]
@@ -3740,7 +3678,7 @@
                     ""
                   ],
                   [
-                    null,
+                    "0",
                     "",
                     ""
                   ]
@@ -3768,7 +3706,7 @@
                 "adaptavel": ""
               }
             ],
-            "criticoM": 19,
+            "criticoM": 20,
             "criticoX": 2,
             "alcance": "short",
             "tipoUso": "sim",
@@ -3875,10 +3813,10 @@
             "alcance": "none",
             "area": "",
             "resistencia": {
-              "pericia": "",
+              "pericia": "vont",
               "atributo": "",
               "bonus": 0,
-              "txt": ""
+              "txt": "Von CD 22 evita"
             },
             "rolls": [],
             "tipo": "ability",
@@ -3891,7 +3829,11 @@
             "automationtags": []
           },
           "effects": [],
-          "flags": {},
+          "flags": {
+            "tormenta20-correcoes": {
+              "cd": 22
+            }
+          },
           "_stats": {
             "coreVersion": "14.370",
             "systemId": "tormenta20",
@@ -4040,9 +3982,9 @@
         "sight": {
           "angle": 360,
           "enabled": true,
-          "range": 30,
+          "range": 9,
           "brightness": 1,
-          "visionMode": "basic",
+          "visionMode": "darkvision",
           "color": null,
           "attenuation": 0.1,
           "saturation": 0,
@@ -4562,7 +4504,7 @@
           },
           "luta": {
             "atributo": "for",
-            "outros": 7,
+            "outros": 8,
             "treinado": true,
             "st": false,
             "pda": false,
@@ -4618,8 +4560,8 @@
           },
           "pont": {
             "atributo": "des",
-            "outros": 0,
-            "treinado": false,
+            "outros": 11,
+            "treinado": true,
             "st": false,
             "pda": false,
             "size": false,
@@ -4811,7 +4753,7 @@
                     ""
                   ],
                   [
-                    null,
+                    "0",
                     "",
                     ""
                   ]
@@ -4962,7 +4904,7 @@
                     ""
                   ],
                   [
-                    null,
+                    "0",
                     "",
                     ""
                   ]
@@ -5545,6 +5487,157 @@
           "ownership": {
             "default": 0
           }
+        },
+        {
+          "name": "Doutrinadora",
+          "type": "arma",
+          "img": "systems/tormenta20/icons/itens/equipamentos/adaga.webp",
+          "effects": [],
+          "folder": null,
+          "sort": 100000,
+          "flags": {},
+          "system": {
+            "description": {
+              "value": "<section class=\"secret\">Doutrinadora</section>",
+              "unidentified": ""
+            },
+            "source": "Tormenta20 — Edição Jogo do Ano, p. 146",
+            "equipado": 1,
+            "equipado2": {
+              "slot": 0,
+              "type": "hand"
+            },
+            "carregado": true,
+            "peso": 0.5,
+            "espacos": 1,
+            "qtd": 1,
+            "preco": 2,
+            "pv": {
+              "value": 0,
+              "max": 0
+            },
+            "rd": 0,
+            "rolls": [
+              {
+                "name": "Ataque",
+                "key": "ataque0",
+                "type": "ataque",
+                "parts": [
+                  [
+                    "1d20",
+                    "",
+                    ""
+                  ],
+                  [
+                    "pont",
+                    "",
+                    ""
+                  ],
+                  [
+                    "0",
+                    "",
+                    ""
+                  ]
+                ],
+                "adaptavel": "",
+                "versatil": ""
+              },
+              {
+                "name": "Dano",
+                "key": "dano1",
+                "type": "dano",
+                "parts": [
+                  [
+                    "4d8+10",
+                    "perfuracao",
+                    "weapon"
+                  ],
+                  [
+                    "",
+                    "",
+                    ""
+                  ]
+                ],
+                "versatil": "",
+                "adaptavel": ""
+              }
+            ],
+            "criticoM": 19,
+            "criticoX": 3,
+            "alcance": "short",
+            "tipoUso": "sim",
+            "propriedades": {
+              "ada": false,
+              "agi": false,
+              "alo": false,
+              "arr": true,
+              "dst": false,
+              "dup": false,
+              "mun": false,
+              "ver": false,
+              "adaptavel": false,
+              "agil": false,
+              "alongada": false,
+              "arremesso": true,
+              "ataqueDistancia": false,
+              "duasMaos": false,
+              "dupla": false,
+              "leve": true,
+              "municao": false,
+              "versatil": false,
+              "des": false
+            },
+            "ativacao": {
+              "custo": null,
+              "condicao": "",
+              "execucao": "",
+              "qtd": "",
+              "special": ""
+            },
+            "chatFlavor": "",
+            "consume": {
+              "type": "",
+              "target": "",
+              "amount": null,
+              "mpMultiplier": false
+            },
+            "proposito": "corpo-a-corpo",
+            "origin": "",
+            "tags": [],
+            "chatGif": "",
+            "upgrades": {
+              "melhoria1": "",
+              "melhoria2": "",
+              "melhoria3": "",
+              "melhoria4": "",
+              "material": "",
+              "encanto1": "",
+              "encanto2": "",
+              "encanto3": ""
+            },
+            "ataques": 0,
+            "proficiencia": "simples",
+            "empunhadura": "leve",
+            "size": "normal",
+            "rolltags": [],
+            "automationtags": [],
+            "enableAutoUpgrades": true
+          },
+          "ownership": {
+            "default": 0
+          },
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          },
+          "_id": "6bc9fc7843b701b8"
         }
       ],
       "effects": [],
@@ -5611,9 +5704,9 @@
         "sight": {
           "angle": 360,
           "enabled": true,
-          "range": 30,
+          "range": 9,
           "brightness": 1,
-          "visionMode": "basic",
+          "visionMode": "darkvision",
           "color": null,
           "attenuation": 0.1,
           "saturation": 0,
@@ -6143,7 +6236,7 @@
           },
           "luta": {
             "atributo": "for",
-            "outros": 7,
+            "outros": 4,
             "treinado": true,
             "st": false,
             "pda": false,
@@ -6205,8 +6298,7 @@
             "pda": false,
             "size": false,
             "custom": false,
-            "label": "",
-            "value": 3
+            "label": ""
           },
           "refl": {
             "value": 3,
@@ -6393,7 +6485,7 @@
                     ""
                   ],
                   [
-                    null,
+                    "0",
                     "",
                     ""
                   ]
@@ -7176,7 +7268,7 @@
         "sight": {
           "angle": 360,
           "enabled": true,
-          "range": 30,
+          "range": 0,
           "brightness": 1,
           "visionMode": "basic",
           "color": null,
@@ -7706,7 +7798,7 @@
           },
           "luta": {
             "atributo": "for",
-            "outros": 7,
+            "outros": 6,
             "treinado": true,
             "st": false,
             "pda": false,
@@ -7947,7 +8039,7 @@
                     ""
                   ],
                   [
-                    null,
+                    "0",
                     "",
                     ""
                   ]
@@ -9511,7 +9603,7 @@
         "sight": {
           "angle": 360,
           "enabled": true,
-          "range": 30,
+          "range": 0,
           "brightness": 1,
           "visionMode": "basic",
           "color": null,
@@ -9682,7 +9774,7 @@
             "public": ""
           },
           "raca": "",
-          "tipo": "mon",
+          "tipo": "hum",
           "divindade": "",
           "equipamento": "",
           "resistencias": "",
@@ -9694,7 +9786,7 @@
           "ataquesad": ""
         },
         "tracos": {
-          "tamanho": "gra",
+          "tamanho": "med",
           "resistencias": {
             "perda": {
               "value": 0,
@@ -9961,7 +10053,7 @@
           },
           "fort": {
             "atributo": "con",
-            "outros": 2,
+            "outros": 0,
             "treinado": false,
             "st": false,
             "pda": false,
@@ -9992,7 +10084,7 @@
           "inic": {
             "atributo": "des",
             "outros": 0,
-            "treinado": true,
+            "treinado": false,
             "st": false,
             "pda": false,
             "size": false,
@@ -10051,8 +10143,8 @@
           },
           "luta": {
             "atributo": "for",
-            "outros": 7,
-            "treinado": true,
+            "outros": 0,
+            "treinado": false,
             "st": false,
             "pda": false,
             "size": false,
@@ -10091,8 +10183,8 @@
           },
           "perc": {
             "atributo": "sab",
-            "outros": 2,
-            "treinado": true,
+            "outros": 0,
+            "treinado": false,
             "st": false,
             "pda": false,
             "size": false,
@@ -10121,7 +10213,7 @@
           },
           "refl": {
             "atributo": "des",
-            "outros": 13,
+            "outros": 0,
             "treinado": false,
             "st": false,
             "pda": false,
@@ -10151,7 +10243,7 @@
           },
           "vont": {
             "atributo": "sab",
-            "outros": 2,
+            "outros": 0,
             "treinado": false,
             "st": false,
             "pda": false,
@@ -10277,8 +10369,8 @@
         "flags": {},
         "name": "Juliallihanna",
         "displayName": 0,
-        "width": 2,
-        "height": 2,
+        "width": 1,
+        "height": 1,
         "lockRotation": false,
         "rotation": 0,
         "actorLink": false,
@@ -10330,7 +10422,7 @@
         "sight": {
           "angle": 360,
           "enabled": true,
-          "range": 30,
+          "range": 0,
           "brightness": 1,
           "visionMode": "basic",
           "color": null,

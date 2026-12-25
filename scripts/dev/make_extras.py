@@ -117,6 +117,14 @@ docs += [
  equip('Braço Metálico de Ivan Zogarov', '<p>Prótese mágica que pode substituir o braço esquerdo de um personagem, por meio de uma cirurgia (teste de Cura, ou Ofício [artesão] para um recipiente golem, CD 30). Concede redução de dano 5, +2 em testes de ataque e rolagens de dano corpo a corpo e aumenta o dano desarmado em um passo. É um item vestido e ocupa 2 espaços.</p>'
   '<p><strong>Sinergia Braçal:</strong> se o mesmo personagem tiver também o braço de gelo eterno do Coronel Reggar Wortric (direito), o bônus em Força do braço de gelo sobe para +4 e o aumento do dano desarmado passa a dois passos.</p>', 'Guerra Artoniana, p. 184', 'icons/svg/item-bag.svg', espacos=2, sort=720000),
 ]
+def keenn(nome, texto, sort, **kw):
+    return poder(nome, texto, 'Guerra Artoniana, p. 12', 'concedido', '', fq, 'icons/svg/combat.svg', sort=sort, **kw)
+docs += [
+ keenn('Aura Bélica', '<p>Gastando 2 PM, você cria uma aura de 9m de raio que dura até o fim da cena. Quem entra nela ou começa o turno dentro dela faz um teste de Vontade (CD Car; +5 para quem segue um código de não violência). Se falhar, deve fazer ao menos uma ação hostil, se puder, contra a criatura de atitude mais baixa em relação a ela (em empate, a mais próxima). Quem passa percebe o que houve e fica imune por um dia.</p>', 360000, custo=2, units='scene'),
+ keenn('Cura Desafiadora', '<p>Ao lançar uma magia de cura, você pode gastar +2 PM para que isso não viole suas Obrigações &amp; Restrições.</p>', 370000),
+ keenn('Desprezar Cura', '<p>Você recebe +2 em testes de ataque e rolagens de dano com armas e redução de dano 2; os valores aumentam em +1 a cada patamar acima de iniciante. Você não recupera PV por nenhum efeito, exceto descanso. Os bônus não são automáticos.</p>', 380000),
+ keenn('Sede de Batalha', '<p>Em combate, você ganha 1 PM temporário no início de cada turno seu, até um máximo por cena igual ao seu nível. Combate é qualquer situação de violência real; luta controlada contra um amigo não conta.</p>', 390000),
+]
 for old in list(OUT.glob('item-*.json')) + list(OUT.glob('pasta-*.json')): old.unlink()
 for d in docs:
     p = ('pasta-' if d['_key'].startswith('!folders!') else 'item-') + slug(d['name']) + f"_{d['_id']}.json"

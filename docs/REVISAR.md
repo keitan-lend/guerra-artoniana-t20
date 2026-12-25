@@ -52,3 +52,9 @@ Feita com `scripts/dev/revisar.py` e o CLI oficial do Foundry (leitura de volta 
 - **Atores do quadro da aventura 3** estão com PV 0 (o quadro não traz PV).
 - **Tokens sem uso:** `docs/TOKENS-SEM-USO.md` e `docs/tokens-sem-uso.png`.
 - **Restos conhecidos:** Falange (poder "Bando") e magias fora do compêndio (Soco de Arsenal, Açoite Flamejante) só no texto; Klunc sem linha de Tesouro (como no livro); habilidade "Ou Não" do Avatar de Nimb ficou com o título cortado.
+
+## Versão 0.6.2
+- **Testar no Foundry:** o ataque de uma arma corpo a corpo e uma à distância, e a CD no cartão de um poder (a soma "CD da ficha + bônus do item" não foi testada no sistema).
+- **Tamanho dos NPCs sem ficha e do quadro da p. 49:** o livro não informa; ficaram Médios (goblin Pequeno).
+- **Gerador:** modelo de NPC neutralizado, mas `build.mjs` não foi executado depois da mudança (falta a pasta do sistema).
+- **Condições:** habilidades que aplicam condições ainda não têm efeito de uso.

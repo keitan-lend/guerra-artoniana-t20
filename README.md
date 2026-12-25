@@ -12,7 +12,7 @@ Módulo para o sistema [Tormenta20](https://gitlab.com/vizael/Tormenta20/) no [F
 > **Caso solicitado pela editora esse módulo será tirado do ar imediatamente!**
 
 ## Versão
-Versão atual: **0.6.1** (veja o `CHANGELOG.md`).
+Versão atual: **0.6.2** (veja o `CHANGELOG.md`).
 
 ## Instalação
 
@@ -107,6 +107,7 @@ python scripts/extract-images.py livro.pdf docs/capitulos-blocos-detectados.json
 python scripts/dev/prep_adventure.py scripts/dev/specs/specNN.json                        # recorta as fichas do PDF (blocksNN.json, cfgNN.json)
 node scripts/dev/statblock-harness/build.mjs blocksNN.json actorsNN.json NN               # fichas pelo parser do Tormenta20 1.6.7 (ajuste SYS em env.mjs)
 python scripts/dev/make_adventure.py cfgNN.json && python scripts/dev/normalize_ids.py    # documento Adventure e ids únicos
+python scripts/dev/corrigir_fichas.py    # ataques, CD, tamanho, tipo, visão e imunidades conforme o texto do livro (usa os blocksNN.json)
 python scripts/dev/make_extras.py                                                         # parceiros, poderes e itens (Extras)
 python scripts/build-packs.py   # packs-src/  ->  packs/   (compila os compêndios; sem Node)
 # alternativa com a CLI oficial:  npm install && npm run pack

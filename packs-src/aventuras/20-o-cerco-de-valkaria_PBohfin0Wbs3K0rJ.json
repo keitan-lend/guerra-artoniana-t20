@@ -50,7 +50,7 @@
           }
         },
         "attributes": {
-          "cd": 20,
+          "cd": 49,
           "pv": {
             "value": 1111,
             "min": -500,
@@ -851,10 +851,10 @@
             "alcance": "none",
             "area": "",
             "resistencia": {
-              "pericia": "",
+              "pericia": "fort",
               "atributo": "",
               "bonus": 0,
-              "txt": ""
+              "txt": "Fort CD 49 reduz à metade e evita a condição"
             },
             "rolls": [],
             "tipo": "ability",
@@ -867,7 +867,11 @@
             "automationtags": []
           },
           "effects": [],
-          "flags": {},
+          "flags": {
+            "tormenta20-correcoes": {
+              "cd": 49
+            }
+          },
           "_stats": {
             "coreVersion": "14.370",
             "systemId": "tormenta20",
@@ -916,10 +920,10 @@
             "alcance": "none",
             "area": "",
             "resistencia": {
-              "pericia": "",
+              "pericia": "vont",
               "atributo": "",
               "bonus": 0,
-              "txt": ""
+              "txt": "Von CD 49 reduz à metade e evita a restrição de ações"
             },
             "rolls": [],
             "tipo": "ability",
@@ -932,7 +936,11 @@
             "automationtags": []
           },
           "effects": [],
-          "flags": {},
+          "flags": {
+            "tormenta20-correcoes": {
+              "cd": 49
+            }
+          },
           "_stats": {
             "coreVersion": "14.370",
             "systemId": "tormenta20",
@@ -1081,7 +1089,7 @@
         "sight": {
           "angle": 360,
           "enabled": true,
-          "range": 30,
+          "range": 0,
           "brightness": 1,
           "visionMode": "basic",
           "color": null,
@@ -1609,7 +1617,7 @@
           },
           "luta": {
             "atributo": "for",
-            "outros": 7,
+            "outros": 30,
             "treinado": true,
             "st": false,
             "pda": false,
@@ -1854,7 +1862,7 @@
                     ""
                   ],
                   [
-                    null,
+                    "0",
                     "",
                     ""
                   ]
@@ -1882,7 +1890,7 @@
                 "adaptavel": ""
               }
             ],
-            "criticoM": 19,
+            "criticoM": 20,
             "criticoX": 2,
             "alcance": "short",
             "tipoUso": "sim",
@@ -2054,10 +2062,10 @@
             "alcance": "none",
             "area": "",
             "resistencia": {
-              "pericia": "",
+              "pericia": "refl",
               "atributo": "",
-              "bonus": 0,
-              "txt": ""
+              "bonus": -6,
+              "txt": "Ref CD 45 reduz à metade"
             },
             "rolls": [],
             "tipo": "ability",
@@ -2070,7 +2078,11 @@
             "automationtags": []
           },
           "effects": [],
-          "flags": {},
+          "flags": {
+            "tormenta20-correcoes": {
+              "cd": 45
+            }
+          },
           "_stats": {
             "coreVersion": "14.370",
             "systemId": "tormenta20",
@@ -2248,10 +2260,10 @@
             "alcance": "none",
             "area": "",
             "resistencia": {
-              "pericia": "",
+              "pericia": "fort",
               "atributo": "",
               "bonus": 0,
-              "txt": ""
+              "txt": "Fort CD 51 reduz à metade e evita a condição; este é um efeito de veneno"
             },
             "rolls": [],
             "tipo": "ability",
@@ -2264,7 +2276,11 @@
             "automationtags": []
           },
           "effects": [],
-          "flags": {},
+          "flags": {
+            "tormenta20-correcoes": {
+              "cd": 51
+            }
+          },
           "_stats": {
             "coreVersion": "14.370",
             "systemId": "tormenta20",
@@ -2313,10 +2329,10 @@
             "alcance": "none",
             "area": "",
             "resistencia": {
-              "pericia": "",
+              "pericia": "fort",
               "atributo": "",
               "bonus": 0,
-              "txt": ""
+              "txt": "Fort CD 51 reduz à metade"
             },
             "rolls": [],
             "tipo": "ability",
@@ -2329,7 +2345,11 @@
             "automationtags": []
           },
           "effects": [],
-          "flags": {},
+          "flags": {
+            "tormenta20-correcoes": {
+              "cd": 51
+            }
+          },
           "_stats": {
             "coreVersion": "14.370",
             "systemId": "tormenta20",
@@ -3427,9 +3447,9 @@
         "sight": {
           "angle": 360,
           "enabled": true,
-          "range": 30,
+          "range": 9,
           "brightness": 1,
-          "visionMode": "basic",
+          "visionMode": "darkvision",
           "color": null,
           "attenuation": 0.1,
           "saturation": 0,
@@ -3519,7 +3539,7 @@
           }
         },
         "attributes": {
-          "cd": 20,
+          "cd": 51,
           "pv": {
             "value": 750,
             "min": -500,
@@ -3935,7 +3955,7 @@
           },
           "luta": {
             "atributo": "for",
-            "outros": 7,
+            "outros": 36,
             "treinado": true,
             "st": false,
             "pda": false,
@@ -3983,8 +4003,8 @@
           },
           "pont": {
             "atributo": "des",
-            "outros": 0,
-            "treinado": false,
+            "outros": 37,
+            "treinado": true,
             "st": false,
             "pda": false,
             "size": false,
@@ -4176,7 +4196,7 @@
                     ""
                   ],
                   [
-                    null,
+                    "0",
                     "",
                     ""
                   ]
@@ -4319,12 +4339,12 @@
                     ""
                   ],
                   [
-                    "luta",
+                    "pont",
                     "",
                     ""
                   ],
                   [
-                    null,
+                    "0",
                     "",
                     ""
                   ]
@@ -4747,7 +4767,7 @@
           "img": "systems/tormenta20/icons/poderes/combate.webp",
           "system": {
             "description": {
-              "value": "<p>Uma vez por rodada, Von Krauser profere uma ordem da lista a seguir a uma criatura inteligente em alcance médio. Se o alvo falhar no teste de resistência (Von CD 51), deve obedecer à ordem em seu próximo turno da melhor maneira possível. • Ataque: o alvo ataca outra criatura à escolha de Von Krauser, usando suas melhores habilidades para isso. • Fuja: o alvo gasta seu turno se afastando de Von Krauser (usando todas as suas ações). • Submeta-se: o alvo solta quaisquer itens que esteja empunhando e fica pasmo. • Venha: o alvo gasta o turno se aproximando de Von</p>",
+              "value": "<p>Uma vez por rodada, Von Krauser profere uma ordem da lista a seguir a uma criatura inteligente em alcance médio. Se o alvo falhar no teste de resistência (Von CD 51), deve obedecer à ordem em seu próximo turno da melhor maneira possível. • Ataque: o alvo ataca outra criatura à escolha de Von Krauser, usando suas melhores habilidades para isso. • Fuja: o alvo gasta seu turno se afastando de Von Krauser (usando todas as suas ações). • Submeta-se: o alvo solta quaisquer itens que esteja empunhando e fica pasmo. • Venha: o alvo gasta o turno se aproximando de Von Krauser (usando todas as ações dele para isso).</p>",
               "unidentified": ""
             },
             "source": "",
@@ -4771,10 +4791,10 @@
             "alcance": "none",
             "area": "",
             "resistencia": {
-              "pericia": "",
+              "pericia": "vont",
               "atributo": "",
               "bonus": 0,
-              "txt": ""
+              "txt": "Von CD 51"
             },
             "rolls": [],
             "tipo": "ability",
@@ -4787,7 +4807,11 @@
             "automationtags": []
           },
           "effects": [],
-          "flags": {},
+          "flags": {
+            "tormenta20-correcoes": {
+              "cd": 51
+            }
+          },
           "_stats": {
             "coreVersion": "14.370",
             "systemId": "tormenta20",
@@ -4802,71 +4826,6 @@
           "_id": "afNmz184ZTRMOGjE",
           "folder": null,
           "sort": 700000,
-          "ownership": {
-            "default": 0
-          }
-        },
-        {
-          "name": "Krauser",
-          "type": "poder",
-          "img": "systems/tormenta20/icons/poderes/combate.webp",
-          "system": {
-            "description": {
-              "value": "<p>.</p>",
-              "unidentified": ""
-            },
-            "source": "",
-            "ativacao": {
-              "execucao": "",
-              "custo": 0,
-              "qtd": "",
-              "condicao": "",
-              "special": ""
-            },
-            "duracao": {
-              "value": 0,
-              "units": "inst",
-              "special": ""
-            },
-            "range": {
-              "value": null,
-              "units": ""
-            },
-            "efeito": "",
-            "alcance": "none",
-            "area": "",
-            "resistencia": {
-              "pericia": "",
-              "atributo": "",
-              "bonus": 0,
-              "txt": ""
-            },
-            "rolls": [],
-            "tipo": "ability",
-            "subtipo": "",
-            "origin": "",
-            "tags": [],
-            "chatFlavor": "",
-            "chatGif": "",
-            "rolltags": [],
-            "automationtags": []
-          },
-          "effects": [],
-          "flags": {},
-          "_stats": {
-            "coreVersion": "14.370",
-            "systemId": "tormenta20",
-            "systemVersion": "1.6.7",
-            "createdTime": null,
-            "modifiedTime": null,
-            "lastModifiedBy": null,
-            "compendiumSource": null,
-            "duplicateSource": null,
-            "exportSource": null
-          },
-          "_id": "8pZU8T1Ogj7EvSQz",
-          "folder": null,
-          "sort": 800000,
           "ownership": {
             "default": 0
           }
@@ -5131,7 +5090,7 @@
         "sight": {
           "angle": 360,
           "enabled": true,
-          "range": 30,
+          "range": 0,
           "brightness": 1,
           "visionMode": "basic",
           "color": null,
@@ -5223,7 +5182,7 @@
           }
         },
         "attributes": {
-          "cd": 20,
+          "cd": 51,
           "pv": {
             "value": 750,
             "min": -500,
@@ -5663,7 +5622,7 @@
           },
           "luta": {
             "atributo": "for",
-            "outros": 7,
+            "outros": 37,
             "treinado": true,
             "st": false,
             "pda": false,
@@ -5867,7 +5826,7 @@
       },
       "items": [
         {
-          "name": "Maça",
+          "name": "Maças embutidas x3",
           "type": "arma",
           "img": "systems/tormenta20/icons/itens/equipamentos/maca.webp",
           "effects": [],
@@ -5912,7 +5871,7 @@
                     ""
                   ],
                   [
-                    null,
+                    "0",
                     "",
                     ""
                   ]
@@ -6044,10 +6003,10 @@
             "alcance": "none",
             "area": "",
             "resistencia": {
-              "pericia": "",
+              "pericia": "refl",
               "atributo": "",
               "bonus": 0,
-              "txt": ""
+              "txt": "Ref CD 51 reduz à metade e evita a condição"
             },
             "rolls": [],
             "tipo": "ability",
@@ -6060,7 +6019,11 @@
             "automationtags": []
           },
           "effects": [],
-          "flags": {},
+          "flags": {
+            "tormenta20-correcoes": {
+              "cd": 51
+            }
+          },
           "_stats": {
             "coreVersion": "14.370",
             "systemId": "tormenta20",
@@ -6109,10 +6072,10 @@
             "alcance": "none",
             "area": "",
             "resistencia": {
-              "pericia": "",
+              "pericia": "refl",
               "atributo": "",
               "bonus": 0,
-              "txt": ""
+              "txt": "Ref CD 51 reduz à metade"
             },
             "rolls": [],
             "tipo": "ability",
@@ -6125,7 +6088,11 @@
             "automationtags": []
           },
           "effects": [],
-          "flags": {},
+          "flags": {
+            "tormenta20-correcoes": {
+              "cd": 51
+            }
+          },
           "_stats": {
             "coreVersion": "14.370",
             "systemId": "tormenta20",
@@ -6239,10 +6206,10 @@
             "alcance": "none",
             "area": "",
             "resistencia": {
-              "pericia": "",
+              "pericia": "fort",
               "atributo": "",
               "bonus": 0,
-              "txt": ""
+              "txt": "Fort CD 51 evita"
             },
             "rolls": [],
             "tipo": "ability",
@@ -6255,7 +6222,11 @@
             "automationtags": []
           },
           "effects": [],
-          "flags": {},
+          "flags": {
+            "tormenta20-correcoes": {
+              "cd": 51
+            }
+          },
           "_stats": {
             "coreVersion": "14.370",
             "systemId": "tormenta20",
@@ -6404,7 +6375,7 @@
         "sight": {
           "angle": 360,
           "enabled": true,
-          "range": 30,
+          "range": 0,
           "brightness": 1,
           "visionMode": "basic",
           "color": null,

@@ -50,7 +50,7 @@
           }
         },
         "attributes": {
-          "cd": 20,
+          "cd": 50,
           "pv": {
             "value": 650,
             "min": -500,
@@ -128,8 +128,8 @@
             "value": "",
             "public": ""
           },
-          "raca": "19",
-          "tipo": "mon",
+          "raca": "Humano",
+          "tipo": "hum",
           "divindade": "",
           "equipamento": "",
           "resistencias": "resistência a magia +5",
@@ -141,7 +141,7 @@
           "ataquesad": "Pistola-tambor x2 +55 (4d8+40, 15/x3, mais 4d8 contra humanoides não humanos)."
         },
         "tracos": {
-          "tamanho": "gra",
+          "tamanho": "med",
           "resistencias": {
             "perda": {
               "value": 0,
@@ -466,7 +466,7 @@
           },
           "luta": {
             "atributo": "for",
-            "outros": 7,
+            "outros": 33,
             "treinado": true,
             "st": false,
             "pda": false,
@@ -514,8 +514,8 @@
           },
           "pont": {
             "atributo": "des",
-            "outros": 0,
-            "treinado": false,
+            "outros": 34,
+            "treinado": true,
             "st": false,
             "pda": false,
             "size": false,
@@ -707,7 +707,7 @@
                     ""
                   ],
                   [
-                    null,
+                    "0",
                     "",
                     ""
                   ]
@@ -850,12 +850,12 @@
                     ""
                   ],
                   [
-                    "luta",
+                    "pont",
                     "",
                     ""
                   ],
                   [
-                    null,
+                    "0",
                     "",
                     ""
                   ]
@@ -1359,7 +1359,7 @@
           "img": "systems/tormenta20/icons/poderes/combate.webp",
           "system": {
             "description": {
-              "value": "<p>Uma vez por rodada, Von Krauser profere uma ordem da lista a seguir a uma criatura inteligente em alcance médio. Se o alvo falhar no teste de resistência (Von CD 50), deve obedecer à ordem em seu próximo turno da melhor maneira possível. • Ataque: o alvo ataca outra criatura à escolha de Von ” Krauser, usando suas melhores habilidades para isso. • Fuja: o alvo gasta seu turno se afastando de Von Krauser (usando todas as suas ações). • Submeta-se: o alvo solta quaisquer itens que esteja empunhando e fica pasmo. • Venha: o alvo gasta o turno se aproximando de Von</p>",
+              "value": "<p>Uma vez por rodada, Von Krauser profere uma ordem da lista a seguir a uma criatura inteligente em alcance médio. Se o alvo falhar no teste de resistência (Von CD 50), deve obedecer à ordem em seu próximo turno da melhor maneira possível. • Ataque: o alvo ataca outra criatura à escolha de Von ” Krauser, usando suas melhores habilidades para isso. • Fuja: o alvo gasta seu turno se afastando de Von Krauser (usando todas as suas ações). • Submeta-se: o alvo solta quaisquer itens que esteja empunhando e fica pasmo. • Venha: o alvo gasta o turno se aproximando de Von Krauser (usando todas as ações dele para isso).</p>",
               "unidentified": ""
             },
             "source": "",
@@ -1383,10 +1383,10 @@
             "alcance": "none",
             "area": "",
             "resistencia": {
-              "pericia": "",
+              "pericia": "vont",
               "atributo": "",
               "bonus": 0,
-              "txt": ""
+              "txt": "Von CD 50"
             },
             "rolls": [],
             "tipo": "ability",
@@ -1399,7 +1399,11 @@
             "automationtags": []
           },
           "effects": [],
-          "flags": {},
+          "flags": {
+            "tormenta20-correcoes": {
+              "cd": 50
+            }
+          },
           "_stats": {
             "coreVersion": "14.370",
             "systemId": "tormenta20",
@@ -1414,71 +1418,6 @@
           "_id": "u8yHC92S78jxQkEk",
           "folder": null,
           "sort": 800000,
-          "ownership": {
-            "default": 0
-          }
-        },
-        {
-          "name": "Krauser",
-          "type": "poder",
-          "img": "systems/tormenta20/icons/poderes/combate.webp",
-          "system": {
-            "description": {
-              "value": "<p>.</p>",
-              "unidentified": ""
-            },
-            "source": "",
-            "ativacao": {
-              "execucao": "",
-              "custo": 0,
-              "qtd": "",
-              "condicao": "",
-              "special": ""
-            },
-            "duracao": {
-              "value": 0,
-              "units": "inst",
-              "special": ""
-            },
-            "range": {
-              "value": null,
-              "units": ""
-            },
-            "efeito": "",
-            "alcance": "none",
-            "area": "",
-            "resistencia": {
-              "pericia": "",
-              "atributo": "",
-              "bonus": 0,
-              "txt": ""
-            },
-            "rolls": [],
-            "tipo": "ability",
-            "subtipo": "",
-            "origin": "",
-            "tags": [],
-            "chatFlavor": "",
-            "chatGif": "",
-            "rolltags": [],
-            "automationtags": []
-          },
-          "effects": [],
-          "flags": {},
-          "_stats": {
-            "coreVersion": "14.370",
-            "systemId": "tormenta20",
-            "systemVersion": "1.6.7",
-            "createdTime": null,
-            "modifiedTime": null,
-            "lastModifiedBy": null,
-            "compendiumSource": null,
-            "duplicateSource": null,
-            "exportSource": null
-          },
-          "_id": "X5ab9XCyP7TEzj3U",
-          "folder": null,
-          "sort": 900000,
           "ownership": {
             "default": 0
           }
@@ -1625,8 +1564,8 @@
         "flags": {},
         "name": "Hermann Von Krauser",
         "displayName": 0,
-        "width": 2,
-        "height": 2,
+        "width": 1,
+        "height": 1,
         "lockRotation": false,
         "rotation": 0,
         "actorLink": false,
@@ -1678,7 +1617,7 @@
         "sight": {
           "angle": 360,
           "enabled": true,
-          "range": 30,
+          "range": 0,
           "brightness": 1,
           "visionMode": "basic",
           "color": null,
@@ -1848,7 +1787,7 @@
             "value": "",
             "public": ""
           },
-          "raca": "Purista",
+          "raca": "Humano purista",
           "tipo": "hum",
           "divindade": "",
           "equipamento": "",
@@ -2192,7 +2131,7 @@
           },
           "luta": {
             "atributo": "for",
-            "outros": 7,
+            "outros": 17,
             "treinado": true,
             "st": false,
             "pda": false,
@@ -2437,7 +2376,7 @@
                     ""
                   ],
                   [
-                    null,
+                    "0",
                     "",
                     ""
                   ]
@@ -2746,7 +2685,7 @@
         "sight": {
           "angle": 360,
           "enabled": true,
-          "range": 30,
+          "range": 0,
           "brightness": 1,
           "visionMode": "basic",
           "color": null,
@@ -2838,7 +2777,7 @@
           }
         },
         "attributes": {
-          "cd": 20,
+          "cd": 31,
           "pv": {
             "value": 510,
             "min": -500,
@@ -2916,7 +2855,7 @@
             "value": "",
             "public": ""
           },
-          "raca": "Purista",
+          "raca": "Humano purista",
           "tipo": "hum",
           "divindade": "",
           "equipamento": "",
@@ -3270,7 +3209,7 @@
           },
           "luta": {
             "atributo": "for",
-            "outros": 7,
+            "outros": 22,
             "treinado": true,
             "st": false,
             "pda": false,
@@ -3519,7 +3458,7 @@
                     ""
                   ],
                   [
-                    null,
+                    "0",
                     "",
                     ""
                   ]
@@ -3667,7 +3606,7 @@
                     ""
                   ],
                   [
-                    null,
+                    "0",
                     "",
                     ""
                   ]
@@ -3695,7 +3634,7 @@
                 "adaptavel": ""
               }
             ],
-            "criticoM": 19,
+            "criticoM": 20,
             "criticoX": 4,
             "alcance": "short",
             "tipoUso": "sim",
@@ -4215,10 +4154,10 @@
             "alcance": "none",
             "area": "",
             "resistencia": {
-              "pericia": "",
+              "pericia": "vont",
               "atributo": "",
               "bonus": 0,
-              "txt": ""
+              "txt": "Von CD 31 evita e a criatura não pode mais ser e afetada por esta habilidade por um dia"
             },
             "rolls": [],
             "tipo": "ability",
@@ -4231,7 +4170,11 @@
             "automationtags": []
           },
           "effects": [],
-          "flags": {},
+          "flags": {
+            "tormenta20-correcoes": {
+              "cd": 31
+            }
+          },
           "_stats": {
             "coreVersion": "14.370",
             "systemId": "tormenta20",
@@ -4315,7 +4258,7 @@
         "sight": {
           "angle": 360,
           "enabled": true,
-          "range": 30,
+          "range": 0,
           "brightness": 1,
           "visionMode": "basic",
           "color": null,
@@ -4407,7 +4350,7 @@
           }
         },
         "attributes": {
-          "cd": 20,
+          "cd": 40,
           "pv": {
             "value": 455,
             "min": -500,
@@ -4485,7 +4428,7 @@
             "value": "",
             "public": ""
           },
-          "raca": "Purista",
+          "raca": "Humano purista",
           "tipo": "hum",
           "divindade": "",
           "equipamento": "",
@@ -4819,7 +4762,7 @@
           },
           "luta": {
             "atributo": "for",
-            "outros": 7,
+            "outros": 22,
             "treinado": true,
             "st": false,
             "pda": false,
@@ -5064,7 +5007,7 @@
                     ""
                   ],
                   [
-                    null,
+                    "0",
                     "",
                     ""
                   ]
@@ -5273,10 +5216,10 @@
             "alcance": "none",
             "area": "",
             "resistencia": {
-              "pericia": "",
+              "pericia": "vont",
               "atributo": "",
               "bonus": 0,
-              "txt": ""
+              "txt": "Von CD 40 reduz à metade e evita a condição"
             },
             "rolls": [],
             "tipo": "ability",
@@ -5289,7 +5232,11 @@
             "automationtags": []
           },
           "effects": [],
-          "flags": {},
+          "flags": {
+            "tormenta20-correcoes": {
+              "cd": 40
+            }
+          },
           "_stats": {
             "coreVersion": "14.370",
             "systemId": "tormenta20",
@@ -5503,7 +5450,7 @@
         "sight": {
           "angle": 360,
           "enabled": true,
-          "range": 30,
+          "range": 0,
           "brightness": 1,
           "visionMode": "basic",
           "color": null,
@@ -6035,7 +5982,7 @@
           },
           "luta": {
             "atributo": "for",
-            "outros": 7,
+            "outros": 4,
             "treinado": true,
             "st": false,
             "pda": false,
@@ -6097,8 +6044,7 @@
             "pda": false,
             "size": false,
             "custom": false,
-            "label": "",
-            "value": 3
+            "label": ""
           },
           "refl": {
             "value": 3,
@@ -6285,7 +6231,7 @@
                     ""
                   ],
                   [
-                    null,
+                    "0",
                     "",
                     ""
                   ]
@@ -7068,7 +7014,7 @@
         "sight": {
           "angle": 360,
           "enabled": true,
-          "range": 30,
+          "range": 0,
           "brightness": 1,
           "visionMode": "basic",
           "color": null,
@@ -7594,7 +7540,7 @@
           },
           "luta": {
             "atributo": "for",
-            "outros": 7,
+            "outros": 15,
             "treinado": true,
             "st": false,
             "pda": false,
@@ -7984,7 +7930,7 @@
                     ""
                   ],
                   [
-                    null,
+                    "0",
                     "",
                     ""
                   ]
@@ -8374,7 +8320,7 @@
         "sight": {
           "angle": 360,
           "enabled": true,
-          "range": 30,
+          "range": 0,
           "brightness": 1,
           "visionMode": "basic",
           "color": null,
@@ -8904,7 +8850,7 @@
           },
           "luta": {
             "atributo": "for",
-            "outros": 7,
+            "outros": 6,
             "treinado": true,
             "st": false,
             "pda": false,
@@ -9145,7 +9091,7 @@
                     ""
                   ],
                   [
-                    null,
+                    "0",
                     "",
                     ""
                   ]
@@ -10709,7 +10655,7 @@
         "sight": {
           "angle": 360,
           "enabled": true,
-          "range": 30,
+          "range": 0,
           "brightness": 1,
           "visionMode": "basic",
           "color": null,
@@ -10879,7 +10825,7 @@
             "value": "",
             "public": ""
           },
-          "raca": "Purista",
+          "raca": "Humano purista",
           "tipo": "hum",
           "divindade": "",
           "equipamento": "",
@@ -11235,7 +11181,7 @@
           },
           "luta": {
             "atributo": "for",
-            "outros": 7,
+            "outros": 11,
             "treinado": true,
             "st": false,
             "pda": false,
@@ -11484,7 +11430,7 @@
                     ""
                   ],
                   [
-                    null,
+                    "0",
                     "",
                     ""
                   ]
@@ -11922,7 +11868,7 @@
         "sight": {
           "angle": 360,
           "enabled": true,
-          "range": 30,
+          "range": 0,
           "brightness": 1,
           "visionMode": "basic",
           "color": null,
@@ -12092,7 +12038,7 @@
             "value": "",
             "public": ""
           },
-          "raca": "Purista",
+          "raca": "Humano purista",
           "tipo": "hum",
           "divindade": "",
           "equipamento": "",
@@ -12454,7 +12400,7 @@
           },
           "luta": {
             "atributo": "for",
-            "outros": 7,
+            "outros": 16,
             "treinado": true,
             "st": false,
             "pda": false,
@@ -12703,7 +12649,7 @@
                     ""
                   ],
                   [
-                    null,
+                    "0",
                     "",
                     ""
                   ]
@@ -13235,7 +13181,7 @@
         "sight": {
           "angle": 360,
           "enabled": true,
-          "range": 30,
+          "range": 0,
           "brightness": 1,
           "visionMode": "basic",
           "color": null,

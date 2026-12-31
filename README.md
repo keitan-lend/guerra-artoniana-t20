@@ -1,6 +1,6 @@
 # ⚔️ Guerra Artoniana — Jornada Heroica para Tormenta20
 
-\<em>Arton está em guerra. Reúna seus heróis, prepare os dados e deixe o trabalho de bastidores por nossa conta!\</em>
+<em>Arton está em guerra. Reúna seus heróis, prepare os dados e deixe o trabalho de bastidores por nossa conta!</em>
 
 A **Guerra Artoniana** é uma campanha grandiosa, cheia de batalhas, personagens marcantes e acontecimentos que podem mudar o destino de todo o Reinado. E, para ajudar você a levar essa jornada para o Foundry VTT, este módulo reúne uma boa parte do material necessário para preparar suas sessões.
 
@@ -12,11 +12,17 @@ São **20 aventuras divididas em 23 capítulos**, com fichas de personagens e cr
 
 A campanha está organizada em um compêndio de aventuras. Cada capítulo reúne os elementos preparados para ajudar na montagem dos encontros e na condução da história.
 
-\<text weight="semibold">O conteúdo da campanha:\</text>
+**Uma campanha inteira pronta para você preparar:**
 
-\<grid columns={3} gap={2}>   \<grid-item>     \<box background="surface-secondary" radius="lg" padding={3} align="center" gap={1}>       \<title size="2xl" color="default" tabularNums>20\</title>       \*\*Aventuras\*\*       \<caption>da campanha\</caption>     \</box>   \</grid-item>   \<grid-item>     \<box background="surface-secondary" radius="lg" padding={3} align="center" gap={1}>       \<title size="2xl" color="default" tabularNums>23\</title>       \*\*Capítulos\*\*       \<caption>organizados\</caption>     \</box>   \</grid-item>   \<grid-item>     \<box background="surface-secondary" radius="lg" padding={3} align="center" gap={1}>       \<title size="2xl" color="default" tabularNums>190\</title>       \*\*Atores\*\*       \<caption>preparados\</caption>     \</box>   \</grid-item> \</grid>
+| ⚔️ Aventuras | 📖 Capítulos | 🧙 Atores |
+|:---:|:---:|:---:|
+| **20** | **23** | **190** |
 
-Além disso, você encontrará **93 cenas** e **37 handouts** com ilustrações do livro.
+| 🗺️ Cenas | 🖼️ Handouts |
+|:---:|:---:|
+| **93** | **37** |
+
+Além disso, você encontrará conteúdos extras para enriquecer suas campanhas, incluindo parceiros, poderes, itens, raças, distinções e magias.
 
 ### ⚔️ Aventuras prontas para preparar
 
@@ -72,29 +78,23 @@ Esses pontos não impedem o uso do módulo, mas é importante conferi-los durant
 ### Instalação pelo Foundry VTT
 
 1. Na tela inicial do Foundry, acesse **Add-on Modules**.
-
 2. Clique em **Install Module**.
-
 3. No campo **Manifest URL**, cole o endereço abaixo:
 
    `https://github.com/keitan-lend/guerra-artoniana-t20/releases/latest/download/module.json`
 
 4. Clique em **Install** e aguarde a instalação.
-
 5. Entre no seu mundo de Tormenta20 e ative o módulo em **Manage Modules**.
 
 ### Instalação manual
 
 1. Acesse a página de [Releases](https://github.com/keitan-lend/guerra-artoniana-t20/releases).
-
 2. Baixe o arquivo `module.zip` da versão desejada.
-
 3. Extraia o conteúdo para a pasta:
 
    `Data/modules/guerra-artoniana-t20/`
 
 4. Reinicie o Foundry, se necessário.
-
 5. Entre no mundo e ative o módulo em **Manage Modules**.
 
 ## 🔧 Compatibilidade

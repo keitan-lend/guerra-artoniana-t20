@@ -24,3 +24,6 @@
 - CD própria em cada habilidade, imunidades de construtos e mortos-vivos, visão no escuro e percepção às cegas nos tokens.
 - Removidos "poderes" falsos criados pela leitura do PDF.
 - Extras: Aura Bélica, Cura Desafiadora, Desprezar Cura e Sede de Batalha (Keenn, p. 12).
+
+## 0.6.2
+- Ajuste do Readme

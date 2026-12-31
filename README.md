@@ -1,123 +1,122 @@
-# Guerra Artoniana (Jornada Heroica Tormenta20) para Foundry VTT
+# ⚔️ Guerra Artoniana — Jornada Heroica para Tormenta20
 
-![Foundry v14](https://img.shields.io/badge/foundry-v14-green)
+\<em>Arton está em guerra. Reúna seus heróis, prepare os dados e deixe o trabalho de bastidores por nossa conta!\</em>
 
-Módulo para o sistema [Tormenta20](https://gitlab.com/vizael/Tormenta20/) no [Foundry Virtual Tabletop](https://foundryvtt.com/) com o material de apoio da campanha **Guerra Artoniana**, publicada pela Jambô no livro *Jornada Heroica: Guerra Artoniana*: atores (NPCs e criaturas), tokens, cenas e handouts, organizados por aventura.
+A **Guerra Artoniana** é uma campanha grandiosa, cheia de batalhas, personagens marcantes e acontecimentos que podem mudar o destino de todo o Reinado. E, para ajudar você a levar essa jornada para o Foundry VTT, este módulo reúne uma boa parte do material necessário para preparar suas sessões.
 
-> [!IMPORTANT]
-> **Projeto de fã, sem fins lucrativos e sem vínculo com a editora.**
-> Tormenta 20 é propriedade da [Jambô Editora](https://jamboeditora.com.br/).
-> Este módulo não substitui o livro.
->
-> **Caso solicitado pela editora esse módulo será tirado do ar imediatamente!**
+São **20 aventuras divididas em 23 capítulos**, com fichas de personagens e criaturas, tokens, cenas de batalha e ilustrações extraídas do livro. Tudo organizado para que você passe menos tempo cadastrando conteúdo e mais tempo preparando as próximas enrascadas dos seus jogadores!
 
-## Versão
-Versão atual: **0.6.2** (veja o `CHANGELOG.md`).
+> **Atenção, Mestre!** Este módulo é um material de apoio para quem já possui o livro *Jornada Heroica: Guerra Artoniana*. Ele não contém o texto narrativo, as descrições completas das aventuras ou as instruções para conduzi-las. Você também precisará do Livro Básico de Tormenta20 para utilizar o sistema e suas regras.
 
-## Instalação
+## 🐉 O que espera por você?
 
-1. Na tela inicial do Foundry, abra **Add-on Modules** e clique em **Install Module**.
-2. Cole a URL do manifesto no campo **Manifest URL**:
+A campanha está organizada em um compêndio de aventuras. Cada capítulo reúne os elementos preparados para ajudar na montagem dos encontros e na condução da história.
 
-   ```
-   https://github.com/keitan-lend/guerra-artoniana-t20/releases/latest/download/module.json
-   ```
+\<text weight="semibold">O conteúdo da campanha:\</text>
 
-3. Clique em **Install**, abra o seu mundo de Tormenta20 e ative o módulo em **Manage Modules**.
+\<grid columns={3} gap={2}>   \<grid-item>     \<box background="surface-secondary" radius="lg" padding={3} align="center" gap={1}>       \<title size="2xl" color="default" tabularNums>20\</title>       \*\*Aventuras\*\*       \<caption>da campanha\</caption>     \</box>   \</grid-item>   \<grid-item>     \<box background="surface-secondary" radius="lg" padding={3} align="center" gap={1}>       \<title size="2xl" color="default" tabularNums>23\</title>       \*\*Capítulos\*\*       \<caption>organizados\</caption>     \</box>   \</grid-item>   \<grid-item>     \<box background="surface-secondary" radius="lg" padding={3} align="center" gap={1}>       \<title size="2xl" color="default" tabularNums>190\</title>       \*\*Atores\*\*       \<caption>preparados\</caption>     \</box>   \</grid-item> \</grid>
 
-Instalação manual: baixe o `module.zip` da [última release](https://github.com/keitan-lend/guerra-artoniana-t20/releases/latest) e descompacte em `Data/modules/guerra-artoniana-t20/`.
+Além disso, você encontrará **93 cenas** e **37 handouts** com ilustrações do livro.
 
-## Compatibilidade
+### ⚔️ Aventuras prontas para preparar
 
-- Foundry VTT: v14.
-- Sistema: Tormenta20 1.6.7 (que também só roda no Foundry v14).
+De Olhos na Escuridão ao Cerco de Valkaria, os capítulos estão organizados individualmente. Assim, você pode importar apenas a aventura que está mestrando, sem precisar trazer a campanha inteira de uma vez.
 
-## O que tem aqui
+Cada aventura pode incluir:
 
-O módulo traz três compêndios, agrupados na pasta **Guerra Artoniana** da barra de compêndios:
+- **NPCs e criaturas:** fichas preparadas para representar os personagens e adversários encontrados durante a jornada.
+- **Tokens:** imagens associadas às fichas para facilitar a identificação dos participantes dos encontros.
+- **Cenas de batalha:** uma cena preparada para cada local de combate identificado durante a organização da aventura.
+- **Ilustrações:** imagens do livro disponibilizadas como diários, para consultar e apresentar durante a sessão.
 
-| Compêndio | Tipo | Conteúdo |
-|---|---|---|
-| Guerra Artoniana - Aventuras | Adventure | uma entrada por aventura, com atores, cenas e handouts |
-| Extras: Raças, Distinções, Poderes, Itens, Magias e Parceiros | Item | o que o livro traz para os jogadores usarem (parceiros, poderes, acessórios e armas) |
-| Extras: Melhorias e Materiais | Efeito | reservado para melhorias de arma e materiais especiais (ainda vazio) |
+As aventuras 08 e 09 são capítulos de ambientação e regras de domínio, sem encontros de combate. Já a aventura 10, *A Trinca*, reúne três histórias em um único capítulo.
 
-### Como fica depois de importar uma aventura
+### 📖 Uma coleção de extras para sua mesa
 
-As pastas do Foundry são separadas por tipo de documento, então a mesma árvore aparece em cada aba:
+Nem tudo precisa ficar restrito à Guerra Artoniana! O módulo também traz um compêndio independente com conteúdos que podem ser aproveitados em outras campanhas.
 
-- **Atores:** Guerra Artoniana / 01 - Olhos na Escuridão / *(fichas)*
-- **Cenas:** Guerra Artoniana / 01 - Olhos na Escuridão / *(uma cena por local de batalha)*
-- **Diários:** Guerra Artoniana / 01 - Olhos na Escuridão / *(ilustrações do livro)*
+Entre os materiais preparados estão:
 
-Os tokens ficam nos arquivos do módulo (`assets/aventura-NN/tokens/`) e são usados pelas fichas.
+- **Parceiros:** personagens como Almuth, Loras, Isilgro, Phryxos, Lasus, Nargom, Lothar, Senhor Porrada e Iskandor.
+- **Novos parceiros da campanha:** Knox Quíron, Hippion, Shivara I, Dondala, Aeripharian e Drannor Divinauta.
+- **Poderes:** opções como Ginete Altivo, Aura Bélica, Cura Desafiadora, Desprezar Cura e Sede de Batalha.
+- **Itens e acessórios:** Pistola-Tambor, Vassoura do Contra, Madeixa de Hippion e Braço Metálico de Ivan Zogarov.
+- **Raças, distinções, magias e outros conteúdos:** organizados no compêndio para facilitar a consulta e o aproveitamento nas fichas.
 
-As **cenas vêm vazias**, sem imagem de fundo e com a grade padrão de 300 px: o livro não traz mapas de batalha como imagem, então o mestre adiciona o fundo depois. As fichas de criaturas e NPCs do livro básico do Tormenta20 citadas pelas aventuras (Troll das Cavernas, Soldado Purista, Ogro etc.) também estão incluídas. NPCs sem ficha no livro entram só com nome e imagem.
+Basta abrir o compêndio e arrastar os documentos desejados para a ficha do personagem. Você também pode usar a opção **Importar tudo**.
 
-### Extras para quem mestra outras aventuras
+## 🗺️ Como usar o módulo?
 
-Os Extras são compêndios independentes das aventuras. Para usar só eles, abra o compêndio, arraste o que quiser para a ficha ou use **Importar tudo**, e não importe nenhuma aventura. Subpastas: Parceiros, Poderes e Itens.
+Depois de ativar o módulo, abra a aba de Compêndios. Você encontrará a pasta **Guerra Artoniana**, com os materiais separados em duas partes principais:
 
-### Aventuras
+- **Aventuras:** escolha o capítulo que deseja preparar e importe-o. Os atores, as cenas e os diários serão adicionados ao mundo, organizados em suas respectivas pastas.
+- **Extras:** abra o compêndio de itens e aproveite os conteúdos em qualquer campanha, sem precisar importar as aventuras.
 
-A campanha tem 20 aventuras, em 23 capítulos (13a, 13b, 13c, 19a e 19b são variantes). As aventuras 08, 09 e 10 fazem parte do Interlúdio e a 10 reúne as três histórias de *A Trinca*.
+O Foundry separa os documentos por categoria. Portanto, depois da importação, você encontrará as fichas na aba de Atores, as cenas na aba de Cenas e as ilustrações na aba de Diários.
 
-| # | Aventura | Situação |
-|---|---|---|
-| 01 | Olhos na Escuridão | 9 atores, 3 cenas, 2 handouts |
-| 02 | O Gabinete do Coronel Wortric | 4 atores, 2 cenas, 2 handouts |
-| 03 | A Batalha de Karst | 9 atores, 5 cenas, 1 handouts |
-| 04 | O Torneio dos Lordes | 10 atores, 3 cenas, 2 handouts |
-| 05 | Confusão na Grande Valkaria | 13 atores, 4 cenas, 2 handouts |
-| 06 | O Retorno da Rainha | 8 atores, 3 cenas, 2 handouts |
-| 07 | O Castelo do Leão | 7 atores, 4 cenas, 3 handouts |
-| 08 | Nós Somos os Campeões | 0 atores, 0 cenas, 1 handouts |
-| 09 | Viva Svalas Livre! | 0 atores, 0 cenas, 2 handouts |
-| 10 | A Trinca | 16 atores, 6 cenas, 0 handouts |
-| 11 | A Queda de Shivara | 7 atores, 5 cenas, 2 handouts |
-| 12 | A Batalha de Svalas | 9 atores, 4 cenas, 1 handouts |
-| 13a | A Batalha de Norm | 16 atores, 5 cenas, 1 handouts |
-| 13b | A Batalha de Hippiontar | 17 atores, 6 cenas, 1 handouts |
-| 13c | A Batalha de Zakharin | 13 atores, 4 cenas, 1 handouts |
-| 14 | Entre o Cetro e a Fogueira | 10 atores, 8 cenas, 1 handouts |
-| 15 | Malditos Nobres! | 8 atores, 3 cenas, 3 handouts |
-| 16 | A Batalha do Iörvaen | 9 atores, 5 cenas, 3 handouts |
-| 17 | Ecos do Passado | 6 atores, 4 cenas, 1 handouts |
-| 18 | Fantasma de Aço | 2 atores, 2 cenas, 1 handouts |
-| 19a | Reino dos Monstros | 6 atores, 5 cenas, 2 handouts |
-| 19b | Reino Sombrio | 8 atores, 7 cenas, 1 handouts |
-| 20 | O Cerco de Valkaria | 4 atores, 5 cenas, 2 handouts |
+## ⚠️ Alguns avisos antes de partir para a guerra
 
-Total: 191 atores, 93 cenas, 37 handouts.
+O objetivo é facilitar sua preparação, mas alguns detalhes ainda precisam da atenção do Mestre:
 
-## O que NÃO tem aqui
+- **Mapas de batalha:** as cenas são criadas sem imagem de fundo, com grade padrão de 300 px. O livro não disponibiliza os mapas de batalha como imagens prontas para o Foundry, então será necessário adicionar o mapa desejado manualmente.
+- **Tokens:** algumas imagens foram escolhidas pelo visual ou pelas legendas do livro. Vale conferir se representam corretamente cada personagem.
+- **Fichas:** alguns personagens aparecem apenas com nome e imagem, enquanto determinados inimigos possuem fichas com informações limitadas, conforme o material publicado.
+- **Parceiros:** alguns bônus precisam ser ajustados manualmente. Há efeitos que vêm desativados para que você escolha qual utilizar.
+- **Habilidades:** nem todas as habilidades aplicam automaticamente suas condições ou efeitos durante o uso.
+- **Itens e magias:** nem todos os itens e magias mencionados na narrativa foram transformados em documentos do Foundry. Alguns permanecem apenas no texto do livro.
 
-O texto das aventuras. Este módulo é só o apoio de VTT: **é necessário ter o livro** *Jornada Heroica: Guerra Artoniana* para mestrar a campanha. Considere apoiar a [Jambô Editora](https://jamboeditora.com.br/), e é preciso ter o Livro Básico de Tormenta20.
+Esses pontos não impedem o uso do módulo, mas é importante conferi-los durante a preparação das sessões.
 
-Tokens e ilustrações são extraídos do livro da Jambô Editora. Este é um projeto independente de fãs, não afiliado à Jambô nem à equipe do sistema Tormenta20 para Foundry.
+## 📥 Instalação
 
-## Créditos
+### Instalação pelo Foundry VTT
 
-Estrutura, scripts e processo de criação derivados do módulo [duelo-de-dragoes-t20](https://github.com/keitan-lend/duelo-de-dragoes-t20). O processo está descrito em `docs/GUIA-CRIACAO-DE-CAMPANHAS.md`.
+1. Na tela inicial do Foundry, acesse **Add-on Modules**.
 
-## Desenvolvimento
+2. Clique em **Install Module**.
 
-```bash
-python scripts/extract-images.py livro.pdf docs/capitulos-blocos-detectados.json assets   # tokens e ilustrações do PDF; requer poppler e pillow
-python scripts/dev/prep_adventure.py scripts/dev/specs/specNN.json                        # recorta as fichas do PDF (blocksNN.json, cfgNN.json)
-node scripts/dev/statblock-harness/build.mjs blocksNN.json actorsNN.json NN               # fichas pelo parser do Tormenta20 1.6.7 (ajuste SYS em env.mjs)
-python scripts/dev/make_adventure.py cfgNN.json && python scripts/dev/normalize_ids.py    # documento Adventure e ids únicos
-python scripts/dev/corrigir_fichas.py    # ataques, CD, tamanho, tipo, visão e imunidades conforme o texto do livro (usa os blocksNN.json)
-python scripts/dev/make_extras.py                                                         # parceiros, poderes e itens (Extras)
-python scripts/build-packs.py   # packs-src/  ->  packs/   (compila os compêndios; sem Node)
-# alternativa com a CLI oficial:  npm install && npm run pack
-python scripts/check-assets.py   # confere se todas as imagens usadas pelas aventuras existem em assets/
-python scripts/dev/revisar.py    # revisão: integridade, imagens, ids e cobertura dos encontros
-npm run unpack    # packs/      ->  packs-src/   (extrai depois de editar no Foundry)
-```
+3. No campo **Manifest URL**, cole o endereço abaixo:
 
-- `packs-src/` guarda o compêndio em JSON, para o Git mostrar o que mudou.
-- `assets/` guarda tokens e ilustrações em WebP.
-- `docs/REVISAR.md` lista o que ficou para conferir; `docs/CONTEUDO.md` e `docs/TOKENS-SEM-USO.md` resumem o conteúdo.
-- `originais/` é para o PDF do livro e está no `.gitignore`: **não deve ir para o Git**.
-- Para publicar: `git tag v0.5.1 && git push --tags`. O GitHub Actions compila o compêndio e cria a release com `module.json` e `module.zip`.
+   `https://github.com/keitan-lend/guerra-artoniana-t20/releases/latest/download/module.json`
+
+4. Clique em **Install** e aguarde a instalação.
+
+5. Entre no seu mundo de Tormenta20 e ative o módulo em **Manage Modules**.
+
+### Instalação manual
+
+1. Acesse a página de [Releases](https://github.com/keitan-lend/guerra-artoniana-t20/releases).
+
+2. Baixe o arquivo `module.zip` da versão desejada.
+
+3. Extraia o conteúdo para a pasta:
+
+   `Data/modules/guerra-artoniana-t20/`
+
+4. Reinicie o Foundry, se necessário.
+
+5. Entre no mundo e ative o módulo em **Manage Modules**.
+
+## 🔧 Compatibilidade
+
+- **Foundry VTT:** versão 14.
+- **Sistema Tormenta20:** versão 1.6.7.
+- **Versão do módulo:** 0.6.3.
+
+## ❤️ Créditos e agradecimentos
+
+Este projeto aproveita a estrutura, os scripts e o processo de criação desenvolvidos originalmente para o módulo [Duelo de Dragões T20](https://github.com/keitan-lend/duelo-de-dragoes-t20).
+
+O conteúdo foi preparado a partir do livro *Jornada Heroica: Guerra Artoniana*, publicado pela **Jambô Editora**.
+
+Agradecimento a todos que desenvolvem e compartilham ferramentas para tornar as mesas de Tormenta20 no Foundry cada vez melhores!
+
+## 📜 Aviso legal
+
+Este é um projeto independente, criado por fãs, sem fins lucrativos e sem vínculo oficial com a Jambô Editora ou com a equipe responsável pelo sistema Tormenta20 para Foundry VTT.
+
+Tormenta20, Guerra Artoniana, seus personagens, ilustrações e demais elementos do universo de Arton pertencem aos seus respectivos detentores de direitos.
+
+Este módulo não distribui o texto narrativo da campanha e não substitui os livros originais. Para utilizá-lo, é necessário possuir *Jornada Heroica: Guerra Artoniana* e o Livro Básico de Tormenta20.
+
+**Caso solicitado pela editora, o projeto será retirado do ar imediatamente.**
